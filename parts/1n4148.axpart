@@ -1,0 +1,22 @@
+(axpart
+ (format axpart 1)
+ (part "starter-1n4148-pt")
+ (name "1N4148 (DO-35)")
+ (tag "axiode-starter")
+ (category "Semiconductors/Diodes")
+ (unit
+  (symbol "starter-diode-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-d-do-35-p7.62-fp")
+ (mpn "1N4148")
+ (param "Datasheet" "https://www.onsemi.com/pdf/datasheet/1n914-d.pdf")
+ (param "MPN" "1N4148")
+ (param "Manufacturer" "onsemi")
+ (param "RefDes" "D")
+ (param "Value" "1N4148"))

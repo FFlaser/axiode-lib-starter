@@ -1,0 +1,77 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-fiducial-0.5mm-fp")
+ (name "Fiducial 0.5 mm")
+ (tag "Fiducial_0.5mm_Mask1.0mm")
+ (tag "axiode-starter")
+ (category "Mechanical/Fiducials")
+ (pad "")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-000000000000000043fef5b7f6b1141c"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-43fef5b7f6b1141c-0")
+  (sym:kind "footprint")
+  (sym:name "Fiducial 0.5 mm"))
+ (obj 22439 4 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (pad:name "")
+  (pcb:fab "fiducial")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 5 path
+  (parent 22439 0 "}#$#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m 750000 0)
+    (c 750000 414214 414214 750000 0 750000)
+    (c -414214 750000 -750000 414214 -750000 0)
+    (c -750000 -414214 -414214 -750000 0 -750000)
+    (c 414214 -750000 750000 -414214 750000 0)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 6 path
+  (parent 22439 0 "}#%#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -1010000 -1010000)
+    (l 1010000 -1010000)
+    (l 1010000 1010000)
+    (l -1010000 1010000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 7 text
+  (parent 22439 0 "}#&#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000d002ecffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-43fef5b7f6b1141c-1")
+  (sym:kind "padstack")
+  (sym:name "fiducial 0.50/1.00"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0101c0843dc0843d0080f92b00")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "010180897a80897a0080f92b00"))))

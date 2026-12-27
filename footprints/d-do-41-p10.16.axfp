@@ -1,0 +1,262 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-d-do-41-p10.16-fp")
+ (name "Diode DO-41 (pitch 10.16 mm)")
+ (tag "D_DO-41_P10.16mm")
+ (tag "axiode-starter")
+ (category "THT/Axial")
+ (pad "1")
+ (pad "2")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-0000000000000000bcfcd2515a90ae16"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-bcfcd2515a90ae16-0")
+  (sym:kind "footprint")
+  (sym:name "Diode DO-41 (pitch 10.16 mm)"))
+ (obj 22439 7 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -5080000 0))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 14 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 5080000 0))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 15 path
+  (parent 22439 0 "}#%#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -2600000 -1350000)
+    (l 2600000 -1350000)
+    (l 2600000 1350000)
+    (l -2600000 1350000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 16 path
+  (parent 22439 0 "}#&#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -5080000 0)
+    (l -2600000 0)))
+  (pcb:width 100000))
+ (obj 22439 17 path
+  (parent 22439 0 "}#'#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m 2600000 0)
+    (l 5080000 0)))
+  (pcb:width 100000))
+ (obj 22439 18 path
+  (parent 22439 0 "}#(#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -1820000 -1350000)
+    (l -1820000 1350000)))
+  (pcb:width 100000))
+ (obj 22439 19 path
+  (parent 22439 0 "}#)#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2720000 -1470000)
+    (l 2720000 -1470000)
+    (l 2720000 1470000)
+    (l -2720000 1470000)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 20 path
+  (parent 22439 0 "}#*#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3780000 0)
+    (l -2720000 0)))
+  (pcb:width 120000))
+ (obj 22439 21 path
+  (parent 22439 0 "}#+#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 2720000 0)
+    (l 3780000 0)))
+  (pcb:width 120000))
+ (obj 22439 22 path
+  (parent 22439 0 "}#,#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1820000 -1470000)
+    (l -1820000 1470000)))
+  (pcb:width 120000))
+ (obj 22439 23 path
+  (parent 22439 0 "}#-#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -6340000 -1610000)
+    (l 6340000 -1610000)
+    (l 6340000 1610000)
+    (l -6340000 1610000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 24 text
+  (parent 22439 0 "}#.#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "000000000000000010dbe2ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 25 body
+  (parent 22439 0 "}#/#Xd%")
+  (body:color 858993663)
+  (body:height 2700000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "D_DO-41_P10.16mm body")
+  (geom
+   (path
+    (m -2600000 -1350000)
+    (l 2600000 -1350000)
+    (l 2600000 1350000)
+    (l -2600000 1350000)
+    (z))))
+ (obj 22439 26 body
+  (parent 22439 0 "}#0#Xd%")
+  (body:color 3217014783)
+  (body:height 2710000)
+  (body:kind "extruded")
+  (body:standoff 2700000)
+  (doc:name "D_DO-41_P10.16mm band")
+  (geom
+   (path
+    (m -2080000 -1350000)
+    (l -1560000 -1350000)
+    (l -1560000 1350000)
+    (l -2080000 1350000)
+    (z))))
+ (obj 22439 27 body
+  (parent 22439 0 "}#1#Xd%")
+  (body:color 3368600831)
+  (body:height 1600000)
+  (body:kind "extruded")
+  (body:standoff 1100000)
+  (doc:name "D_DO-41_P10.16mm lead 1")
+  (geom
+   (path
+    (m -5080000 -250000)
+    (l -2600000 -250000)
+    (l -2600000 250000)
+    (l -5080000 250000)
+    (z))))
+ (obj 22439 28 body
+  (parent 22439 0 "}#2#Xd%")
+  (body:color 3368600831)
+  (body:height 1600000)
+  (body:kind "extruded")
+  (body:standoff 1100000)
+  (doc:name "D_DO-41_P10.16mm lead 2")
+  (geom
+   (path
+    (m 2600000 -250000)
+    (l 5080000 -250000)
+    (l 5080000 250000)
+    (l 2600000 250000)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-bcfcd2515a90ae16-1")
+  (ps:drill 1000000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht square 2.00x2.00/1.00"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1000000 -1000000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "01008092f4018092f4010000000000")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1000000 -1000000))
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "01008092f4018092f4010000000000")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1000000 -1000000))
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "01008092f4018092f4010000000000")))
+ (obj 22439 5 shape
+  (parent 22439 1 "}#&#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1000000 -1000000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "01008092f4018092f4010000000000")))
+ (obj 22439 6 shape
+  (parent 22439 1 "}#'#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1000000 -1000000))
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "01008092f4018092f4010000000000")))
+ (obj 22439 8 symbol
+  (parent 0 0 "}#%#Xd%")
+  (doc:uid "000057a7-bcfcd2515a90ae16-2")
+  (ps:drill 1000000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht round 2.00x2.00/1.00"))
+ (obj 22439 9 shape
+  (parent 22439 8 "}###Xd%")
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "01018092f4018092f4010080f92b00")))
+ (obj 22439 10 shape
+  (parent 22439 8 "}#$#Xd%")
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "01018092f4018092f4010080f92b00")))
+ (obj 22439 11 shape
+  (parent 22439 8 "}#%#Xd%")
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "01018092f4018092f4010080f92b00")))
+ (obj 22439 12 shape
+  (parent 22439 8 "}#&#Xd%")
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "01018092f4018092f4010080f92b00")))
+ (obj 22439 13 shape
+  (parent 22439 8 "}#'#Xd%")
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "01018092f4018092f4010080f92b00"))))

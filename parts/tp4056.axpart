@@ -1,0 +1,39 @@
+(axpart
+ (format axpart 1)
+ (part "starter-tp4056-pt")
+ (name "TP4056 Li-ion charger (ESOP-8)")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Chargers")
+ (unit
+  (symbol "starter-tp4056-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "input")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "power_in")
+  (pads "3" "9"))
+ (pin "A" "4"
+  (kind "power_in")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "power_out")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "open_collector")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "open_collector")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "input")
+  (pads "8"))
+ (footprint "starter-esop-8-3.9x4.9-p1.27-ep-fp")
+ (mpn "TP4056")
+ (param "MPN" "TP4056")
+ (param "Manufacturer" "NanJing Top Power ASIC")
+ (param "RefDes" "U")
+ (param "Value" "TP4056"))

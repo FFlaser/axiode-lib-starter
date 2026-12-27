@@ -1,0 +1,26 @@
+(axpart
+ (format axpart 1)
+ (part "starter-crystal-12mhz-3225-pt")
+ (name "Crystal 12 MHz (3225)")
+ (tag "axiode-starter")
+ (category "Passives/Crystals")
+ (unit
+  (symbol "starter-crystal-4pin-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2" "4"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (footprint "starter-crystal-smd-3225-4pin-fp")
+ (mpn "X322512MSB4SI")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C9002.html")
+ (param "LCSC" "C9002")
+ (param "MPN" "X322512MSB4SI")
+ (param "Manufacturer" "YXC")
+ (param "RefDes" "Y")
+ (param "Value" "12MHz"))

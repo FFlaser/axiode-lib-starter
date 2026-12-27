@@ -1,0 +1,57 @@
+(axpower
+ (format axpower 1)
+ (power "starter-supply-vcc-pw")
+ (name "Supply VCC")
+ (tag "axiode-starter")
+ (category "Power")
+ (net-name "VCC")
+ (drawings "symbol"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "0000ba5e-0000000000000000a174ef895a3b2029"))
+ (obj 47710 0 path
+  (parent 0 0 "}###=i(")
+  (geom
+   (path
+    (m -2500000 -2500000)
+    (l 2500000 -2500000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 1 group
+  (parent 0 0 "}#$#=i(")
+  (doc:name "Pin 1")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "1")
+  (sym:params
+   (params
+    (number "1"))))
+ (obj 47710 2 path
+  (parent 47710 1 "}###=i(")
+  (geom
+   (path
+    (m 0 0)
+    (l 0 -2500000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 3 text
+  (parent 47710 1 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "4008efffffffffff84b5f3ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720131")))
+ (obj 47710 4 text
+  (parent 0 0 "}#%#=i(")
+  (doc:name "net_name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "9066ebffffffffff002ccfffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300c08db701000000010d73656c662e6e65745f6e616d6503564343"))))

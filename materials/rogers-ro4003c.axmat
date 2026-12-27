@@ -1,0 +1,10 @@
+(axmat
+ (format axmat 1)
+ (material "starter-rogers-ro4003c-mt")
+ (name "Rogers RO4003C")
+ (tag "axiode-starter")
+ (tag "laminate")
+ (category "Laminates/Rogers")
+ (er "3.55")
+ (df "0.0027")
+ (freq "10000000000"))

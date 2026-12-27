@@ -1,0 +1,88 @@
+(axpart
+ (format axpart 1)
+ (part "starter-socket-1x24-pt")
+ (name "Socket 1x24, 2.54 mm")
+ (tag "axiode-starter")
+ (category "Connectors/Sockets")
+ (unit
+  (symbol "starter-conn-1x24-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "10"
+  (kind "passive")
+  (pads "10"))
+ (pin "A" "11"
+  (kind "passive")
+  (pads "11"))
+ (pin "A" "12"
+  (kind "passive")
+  (pads "12"))
+ (pin "A" "13"
+  (kind "passive")
+  (pads "13"))
+ (pin "A" "14"
+  (kind "passive")
+  (pads "14"))
+ (pin "A" "15"
+  (kind "passive")
+  (pads "15"))
+ (pin "A" "16"
+  (kind "passive")
+  (pads "16"))
+ (pin "A" "17"
+  (kind "passive")
+  (pads "17"))
+ (pin "A" "18"
+  (kind "passive")
+  (pads "18"))
+ (pin "A" "19"
+  (kind "passive")
+  (pads "19"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "20"
+  (kind "passive")
+  (pads "20"))
+ (pin "A" "21"
+  (kind "passive")
+  (pads "21"))
+ (pin "A" "22"
+  (kind "passive")
+  (pads "22"))
+ (pin "A" "23"
+  (kind "passive")
+  (pads "23"))
+ (pin "A" "24"
+  (kind "passive")
+  (pads "24"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "passive")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "passive")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "passive")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "passive")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "passive")
+  (pads "8"))
+ (pin "A" "9"
+  (kind "passive")
+  (pads "9"))
+ (footprint "starter-socket-1x24-p2.54-fp")
+ (mpn "SSW-124-01-T-S")
+ (param "Datasheet" "https://www.samtec.com/products/ssw")
+ (param "MPN" "SSW-124-01-T-S")
+ (param "Manufacturer" "Samtec")
+ (param "RefDes" "J")
+ (param "Value" "1x24"))

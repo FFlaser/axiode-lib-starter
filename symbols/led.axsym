@@ -1,0 +1,152 @@
+(axsym
+ (format axsym 1)
+ (symbol "starter-led-sy")
+ (name "LED")
+ (tag "axiode-starter")
+ (category "Semiconductors/LEDs")
+ (drawings "symbol"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "0000ba5e-0000000000000000e407a3214a19059c"))
+ (obj 47710 0 path
+  (parent 0 0 "}###=i(")
+  (fill 3874814719)
+  (geom
+   (path
+    (m -2000000 -2500000)
+    (l 2000000 0)
+    (l -2000000 2500000)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 1 path
+  (parent 0 0 "}#$#=i(")
+  (geom
+   (path
+    (m 2000000 -2500000)
+    (l 2000000 2500000)))
+  (stroke 640827903)
+  (stroke_w 600000))
+ (obj 47710 2 path
+  (parent 0 0 "}#%#=i(")
+  (geom
+   (path
+    (m -600000 -3000000)
+    (l 900000 -4500000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 3 path
+  (parent 0 0 "}#&#=i(")
+  (fill 640827903)
+  (geom
+   (path
+    (m 1400000 -5000000)
+    (l 1011091 -3974695)
+    (l 374695 -4611091)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 4 path
+  (parent 0 0 "}#'#=i(")
+  (geom
+   (path
+    (m 1000000 -3000000)
+    (l 2500000 -4500000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 5 path
+  (parent 0 0 "}#(#=i(")
+  (fill 640827903)
+  (geom
+   (path
+    (m 3000000 -5000000)
+    (l 2611091 -3974695)
+    (l 1974695 -4611091)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 6 group
+  (parent 0 0 "}#)#=i(")
+  (doc:name "Pin 2")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "2")
+  (sym:params
+   (params
+    (number "2"))))
+ (obj 47710 7 path
+  (parent 47710 6 "}###=i(")
+  (geom
+   (path
+    (m -5000000 0)
+    (l -2000000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 8 text
+  (parent 47710 6 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "d8c7c4ffffffffffd0a8faffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720132")))
+ (obj 47710 9 group
+  (parent 0 0 "}#*#=i(")
+  (doc:name "Pin 1")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "1")
+  (sym:params
+   (params
+    (number "1"))))
+ (obj 47710 10 path
+  (parent 47710 9 "}###=i(")
+  (geom
+   (path
+    (m 5000000 0)
+    (l 2000000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 11 text
+  (parent 47710 9 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "98972f0000000000d0a8faffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720131")))
+ (obj 47710 12 text
+  (parent 0 0 "}#+#=i(")
+  (doc:name "RefDes")
+  (fill 640827903)
+  (text:anchor
+   (bytes "00000000000000004065a1ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "03010300c096b102000000010b73656c662e5265664465730144")))
+ (obj 47710 13 text
+  (parent 0 0 "}#,#=i(")
+  (doc:name "Value")
+  (fill 1533771007)
+  (text:anchor
+   (bytes "0000000000000000808d5b0000000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "03010300c096b102000000010a73656c662e56616c7565034c4544"))))

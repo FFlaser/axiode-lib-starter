@@ -1,0 +1,25 @@
+(axpart
+ (format axpart 1)
+ (part "starter-bc557-pt")
+ (name "BC557 PNP (TO-92)")
+ (tag "axiode-starter")
+ (category "Semiconductors/Transistors")
+ (unit
+  (symbol "starter-bc557-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (footprint "starter-to-92-inline-fp")
+ (mpn "BC557BTA")
+ (param "Datasheet" "https://www.onsemi.com/pdf/datasheet/bc556b-d.pdf")
+ (param "MPN" "BC557BTA")
+ (param "Manufacturer" "onsemi")
+ (param "RefDes" "Q")
+ (param "Value" "BC557"))

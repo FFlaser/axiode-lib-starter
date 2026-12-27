@@ -1,0 +1,27 @@
+(axpart
+ (format axpart 1)
+ (part "starter-mcp1700-3.3-sot23-pt")
+ (name "MCP1700-3.3 (SOT-23)")
+ (tag "3.3V")
+ (tag "LDO")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Regulators")
+ (unit
+  (symbol "starter-mcp1700-3.3-sot23-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "power_in")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "power_out")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "power_in")
+  (pads "3"))
+ (footprint "starter-sot-23-fp")
+ (mpn "MCP1700T-3302E/TT")
+ (param "Datasheet" "https://www.microchip.com/en-us/product/MCP1700")
+ (param "MPN" "MCP1700T-3302E/TT")
+ (param "Manufacturer" "Microchip Technology")
+ (param "RefDes" "U")
+ (param "Value" "MCP1700-3.3"))

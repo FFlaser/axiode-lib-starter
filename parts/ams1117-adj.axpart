@@ -1,0 +1,26 @@
+(axpart
+ (format axpart 1)
+ (part "starter-ams1117-adj-pt")
+ (name "AMS1117-ADJ (SOT-223)")
+ (tag "LDO")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Regulators")
+ (unit
+  (symbol "starter-ams1117-adj-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "input")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "power_out")
+  (pads "2" "4"))
+ (pin "A" "3"
+  (kind "power_in")
+  (pads "3"))
+ (footprint "starter-sot-223-fp")
+ (mpn "AMS1117-ADJ")
+ (param "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf")
+ (param "MPN" "AMS1117-ADJ")
+ (param "Manufacturer" "Advanced Monolithic Systems")
+ (param "RefDes" "U")
+ (param "Value" "AMS1117-ADJ"))

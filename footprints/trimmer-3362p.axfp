@@ -1,0 +1,300 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-trimmer-3362p-fp")
+ (name "Trimmer potentiometer 3362P, 6.6x7 mm (through-hole)")
+ (tag "3362P")
+ (tag "axiode-starter")
+ (category "THT/Potentiometers")
+ (pad "1")
+ (pad "2")
+ (pad "3")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-0000000000000000bfca773a2e78baf0"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-bfca773a2e78baf0-0")
+  (sym:kind "footprint")
+  (sym:name "Trimmer potentiometer 3362P, 6.6x7 mm (through-hole)"))
+ (obj 22439 7 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2540000 1270000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 14 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -1270000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 15 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2540000 1270000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 16 path
+  (parent 22439 0 "}#&#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -3300000 -2190000)
+    (l 3300000 -2190000)
+    (l 3300000 4800000)
+    (l -3300000 4800000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 17 path
+  (parent 22439 0 "}#'#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m 1385000 960000)
+    (c 1385000 1724914 764914 2345000 0 2345000)
+    (c -764914 2345000 -1385000 1724914 -1385000 960000)
+    (c -1385000 195086 -764914 -425000 0 -425000)
+    (c 764914 -425000 1385000 195086 1385000 960000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 18 path
+  (parent 22439 0 "}#(#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -1385000 960000)
+    (l 1385000 960000)))
+  (pcb:width 100000))
+ (obj 22439 19 path
+  (parent 22439 0 "}#)#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m 0 -425000)
+    (l 0 2345000)))
+  (pcb:width 100000))
+ (obj 22439 20 path
+  (parent 22439 0 "}#*#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3410000 -2300000)
+    (l 3410000 -2300000)))
+  (pcb:width 120000))
+ (obj 22439 21 path
+  (parent 22439 0 "}#+#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3410000 4910000)
+    (l 3410000 4910000)))
+  (pcb:width 120000))
+ (obj 22439 22 path
+  (parent 22439 0 "}#,#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3410000 -2300000)
+    (l -3410000 260000)))
+  (pcb:width 120000))
+ (obj 22439 23 path
+  (parent 22439 0 "}#-#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3410000 2280000)
+    (l -3410000 4910000)))
+  (pcb:width 120000))
+ (obj 22439 24 path
+  (parent 22439 0 "}#.#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 3410000 -2300000)
+    (l 3410000 260000)))
+  (pcb:width 120000))
+ (obj 22439 25 path
+  (parent 22439 0 "}#/#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 3410000 2280000)
+    (l 3410000 4910000)))
+  (pcb:width 120000))
+ (obj 22439 26 path
+  (parent 22439 0 "}#0#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3873138 1747713)
+    (c -3873138 1802941 -3917910 1847713 -3973138 1847713)
+    (c -4028367 1847713 -4073138 1802941 -4073138 1747713)
+    (c -4073138 1692484 -4028367 1647713 -3973138 1647713)
+    (c -3917910 1647713 -3873138 1692484 -3873138 1747713)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 27 path
+  (parent 22439 0 "}#1#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -3560000 -2450000)
+    (l 3560000 -2450000)
+    (l 3560000 5060000)
+    (l -3560000 5060000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 28 text
+  (parent 22439 0 "}#2#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000d009d6ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 29 body
+  (parent 22439 0 "}#3#Xd%")
+  (body:color 779077887)
+  (body:height 4860000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Trimmer potentiometer 3362P, 6.6x7 mm (through-hole) housing")
+  (geom
+   (path
+    (m -3300000 -2190000)
+    (l 3300000 -2190000)
+    (l 3300000 4800000)
+    (l -3300000 4800000)
+    (z))))
+ (obj 22439 30 body
+  (parent 22439 0 "}#4#Xd%")
+  (body:color 3991659519)
+  (body:height 4880000)
+  (body:kind "extruded")
+  (body:standoff 4860000)
+  (doc:name "Trimmer potentiometer 3362P, 6.6x7 mm (through-hole) rotor")
+  (geom
+   (path
+    (m 1385000 960000)
+    (l 1358388 1230200)
+    (l 1279573 1490017)
+    (l 1151585 1729465)
+    (l 979343 1939343)
+    (l 769465 2111585)
+    (l 530017 2239573)
+    (l 270200 2318388)
+    (l 0 2345000)
+    (l -270200 2318388)
+    (l -530017 2239573)
+    (l -769465 2111585)
+    (l -979343 1939343)
+    (l -1151585 1729465)
+    (l -1279573 1490017)
+    (l -1358388 1230200)
+    (l -1385000 960000)
+    (l -1358388 689800)
+    (l -1279573 429983)
+    (l -1151585 190535)
+    (l -979343 -19343)
+    (l -769465 -191585)
+    (l -530017 -319573)
+    (l -270200 -398388)
+    (l 0 -425000)
+    (l 270200 -398388)
+    (l 530017 -319573)
+    (l 769465 -191585)
+    (l 979343 -19343)
+    (l 1151585 190535)
+    (l 1279573 429983)
+    (l 1358388 689800)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-bfca773a2e78baf0-1")
+  (ps:drill 800000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht square 1.50x1.50/0.80"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -750000 -750000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100c08db701c08db7010000000000")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -750000 -750000))
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "0100c08db701c08db7010000000000")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -750000 -750000))
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "0100c08db701c08db7010000000000")))
+ (obj 22439 5 shape
+  (parent 22439 1 "}#&#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -750000 -750000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100c08db701c08db7010000000000")))
+ (obj 22439 6 shape
+  (parent 22439 1 "}#'#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -750000 -750000))
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "0100c08db701c08db7010000000000")))
+ (obj 22439 8 symbol
+  (parent 0 0 "}#%#Xd%")
+  (doc:uid "000057a7-bfca773a2e78baf0-2")
+  (ps:drill 800000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht round 1.50x1.50/0.80"))
+ (obj 22439 9 shape
+  (parent 22439 8 "}###Xd%")
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0101c08db701c08db7010080f92b00")))
+ (obj 22439 10 shape
+  (parent 22439 8 "}#$#Xd%")
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "0101c08db701c08db7010080f92b00")))
+ (obj 22439 11 shape
+  (parent 22439 8 "}#%#Xd%")
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "0101c08db701c08db7010080f92b00")))
+ (obj 22439 12 shape
+  (parent 22439 8 "}#&#Xd%")
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0101c08db701c08db7010080f92b00")))
+ (obj 22439 13 shape
+  (parent 22439 8 "}#'#Xd%")
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "0101c08db701c08db7010080f92b00"))))

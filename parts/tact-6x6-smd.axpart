@@ -1,0 +1,24 @@
+(axpart
+ (format axpart 1)
+ (part "starter-tact-6x6-smd-pt")
+ (name "Tactile switch 6x6 mm (SMD)")
+ (tag "axiode-starter")
+ (tag "button")
+ (tag "push button")
+ (category "Electromechanical/Switches")
+ (unit
+  (symbol "starter-tact-6x6-smd-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1" "3"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2" "4"))
+ (footprint "starter-sw-push-6x6-smd-fp")
+ (mpn "TS04-66-73-BK-160-SMT")
+ (param "Datasheet" "https://www.sameskydevices.com/product/resource/ts04.pdf")
+ (param "MPN" "TS04-66-73-BK-160-SMT")
+ (param "Manufacturer" "Same Sky")
+ (param "RefDes" "SW")
+ (param "Value" "Button"))

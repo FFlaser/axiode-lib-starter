@@ -1,0 +1,21 @@
+(axpart
+ (format axpart 1)
+ (part "starter-buzzer-12mm-pt")
+ (name "Buzzer 5 V (12 mm)")
+ (tag "axiode-starter")
+ (category "Electromechanical/Buzzers")
+ (unit
+  (symbol "starter-buzzer-12mm-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-buzzer-12x9.5-p7.6-fp")
+ (mpn "TMB12A05")
+ (param "MPN" "TMB12A05")
+ (param "Manufacturer" "Jiangsu Huaneng")
+ (param "RefDes" "BZ")
+ (param "Value" "Buzzer"))

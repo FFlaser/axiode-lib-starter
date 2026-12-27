@@ -1,0 +1,145 @@
+(axsym
+ (format axsym 1)
+ (symbol "starter-tact-6x6-tht-sy")
+ (name "Tactile switch 6x6 mm (through-hole)")
+ (tag "axiode-starter")
+ (tag "button")
+ (tag "push button")
+ (category "Electromechanical/Switches")
+ (drawings "symbol"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "0000ba5e-0000000000000000bf8db671f2b281f3"))
+ (obj 47710 0 path
+  (parent 0 0 "}###=i(")
+  (geom
+   (path
+    (m -3800000 0)
+    (c -3800000 331371 -4068629 600000 -4400000 600000)
+    (c -4731371 600000 -5000000 331371 -5000000 0)
+    (c -5000000 -331371 -4731371 -600000 -4400000 -600000)
+    (c -4068629 -600000 -3800000 -331371 -3800000 0)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 1 path
+  (parent 0 0 "}#$#=i(")
+  (geom
+   (path
+    (m 5000000 0)
+    (c 5000000 331371 4731371 600000 4400000 600000)
+    (c 4068629 600000 3800000 331371 3800000 0)
+    (c 3800000 -331371 4068629 -600000 4400000 -600000)
+    (c 4731371 -600000 5000000 -331371 5000000 0)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 2 path
+  (parent 0 0 "}#%#=i(")
+  (geom
+   (path
+    (m -5000000 -2000000)
+    (l 5000000 -2000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 3 path
+  (parent 0 0 "}#&#=i(")
+  (geom
+   (path
+    (m 0 -2000000)
+    (l 0 -4500000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 4 path
+  (parent 0 0 "}#'#=i(")
+  (geom
+   (path
+    (m -2000000 -4500000)
+    (l 2000000 -4500000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 5 group
+  (parent 0 0 "}#(#=i(")
+  (doc:name "Pin 1")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "1")
+  (sym:params
+   (params
+    (number "1"))))
+ (obj 47710 6 path
+  (parent 47710 5 "}###=i(")
+  (geom
+   (path
+    (m -10000000 0)
+    (l -5000000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 7 text
+  (parent 47710 5 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "d8be87ffffffffffd0a8faffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720131")))
+ (obj 47710 8 group
+  (parent 0 0 "}#)#=i(")
+  (doc:name "Pin 3")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "3")
+  (sym:params
+   (params
+    (number "3"))))
+ (obj 47710 9 path
+  (parent 47710 8 "}###=i(")
+  (geom
+   (path
+    (m 10000000 0)
+    (l 5000000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 10 text
+  (parent 47710 8 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "98a06c0000000000d0a8faffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720133")))
+ (obj 47710 11 text
+  (parent 0 0 "}#*#=i(")
+  (doc:name "RefDes")
+  (fill 640827903)
+  (text:anchor
+   (bytes "000000000000000060d19cffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "03010300c096b102000000010b73656c662e526566446573025357")))
+ (obj 47710 12 text
+  (parent 0 0 "}#+#=i(")
+  (doc:name "Value")
+  (fill 1533771007)
+  (text:anchor
+   (bytes "0000000000000000404b4c0000000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "03010300c096b102000000010a73656c662e56616c756506427574746f6e"))))

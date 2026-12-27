@@ -1,0 +1,12 @@
+(axpart
+ (format axpart 1)
+ (part "starter-fiducial-1.0mm-pt")
+ (name "Fiducial 1.0 mm")
+ (tag "axiode-starter")
+ (category "Mechanical/Fiducials")
+ (unit
+  (symbol "starter-fiducial-sy")
+  (letters "A"))
+ (footprint "starter-fiducial-1.0mm-fp")
+ (param "RefDes" "FID")
+ (param "Value" "Fiducial"))

@@ -1,0 +1,28 @@
+(axpart
+ (format axpart 1)
+ (part "starter-pc817-pt")
+ (name "PC817 optocoupler (DIP-4)")
+ (tag "axiode-starter")
+ (category "Semiconductors/Optocouplers")
+ (unit
+  (symbol "starter-pc817-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "passive")
+  (pads "4"))
+ (footprint "starter-dip-4-w7.62-fp")
+ (mpn "PC817")
+ (param "Datasheet" "https://global.sharp/products/device/lineup/data/pdf/datasheet/PC817XxNSZ1B_e.pdf")
+ (param "MPN" "PC817")
+ (param "Manufacturer" "Sharp")
+ (param "RefDes" "U")
+ (param "Value" "PC817"))

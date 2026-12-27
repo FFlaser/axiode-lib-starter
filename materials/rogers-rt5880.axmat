@@ -1,0 +1,10 @@
+(axmat
+ (format axmat 1)
+ (material "starter-rogers-rt5880-mt")
+ (name "Rogers RT/duroid 5880")
+ (tag "axiode-starter")
+ (tag "laminate")
+ (category "Laminates/Rogers")
+ (er "2.2")
+ (df "0.0009")
+ (freq "10000000000"))

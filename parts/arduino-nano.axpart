@@ -1,0 +1,100 @@
+(axpart
+ (format axpart 1)
+ (part "starter-arduino-nano-pt")
+ (name "Arduino Nano")
+ (tag "axiode-starter")
+ (category "Modules/Development boards")
+ (unit
+  (symbol "starter-arduino-nano-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "bidirectional")
+  (pads "1"))
+ (pin "A" "10"
+  (kind "bidirectional")
+  (pads "10"))
+ (pin "A" "11"
+  (kind "bidirectional")
+  (pads "11"))
+ (pin "A" "12"
+  (kind "bidirectional")
+  (pads "12"))
+ (pin "A" "13"
+  (kind "bidirectional")
+  (pads "13"))
+ (pin "A" "14"
+  (kind "bidirectional")
+  (pads "14"))
+ (pin "A" "15"
+  (kind "bidirectional")
+  (pads "15"))
+ (pin "A" "16"
+  (kind "bidirectional")
+  (pads "16"))
+ (pin "A" "17"
+  (kind "power_out")
+  (pads "17"))
+ (pin "A" "18"
+  (kind "passive")
+  (pads "18"))
+ (pin "A" "19"
+  (kind "bidirectional")
+  (pads "19"))
+ (pin "A" "2"
+  (kind "bidirectional")
+  (pads "2"))
+ (pin "A" "20"
+  (kind "bidirectional")
+  (pads "20"))
+ (pin "A" "21"
+  (kind "bidirectional")
+  (pads "21"))
+ (pin "A" "22"
+  (kind "bidirectional")
+  (pads "22"))
+ (pin "A" "23"
+  (kind "bidirectional")
+  (pads "23"))
+ (pin "A" "24"
+  (kind "bidirectional")
+  (pads "24"))
+ (pin "A" "25"
+  (kind "input")
+  (pads "25"))
+ (pin "A" "26"
+  (kind "input")
+  (pads "26"))
+ (pin "A" "27"
+  (kind "passive")
+  (pads "27"))
+ (pin "A" "3"
+  (kind "input")
+  (pads "28" "3"))
+ (pin "A" "30"
+  (kind "power_in")
+  (pads "30"))
+ (pin "A" "4"
+  (kind "power_in")
+  (pads "29" "4"))
+ (pin "A" "5"
+  (kind "bidirectional")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "bidirectional")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "bidirectional")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "bidirectional")
+  (pads "8"))
+ (pin "A" "9"
+  (kind "bidirectional")
+  (pads "9"))
+ (footprint "starter-arduino-nano-fp")
+ (mpn "A000005")
+ (param "Datasheet" "https://docs.arduino.cc/hardware/nano")
+ (param "MPN" "A000005")
+ (param "Manufacturer" "Arduino")
+ (param "RefDes" "A")
+ (param "Value" "Arduino Nano"))

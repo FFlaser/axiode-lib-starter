@@ -1,0 +1,27 @@
+(axpart
+ (format axpart 1)
+ (part "starter-r-10k-0603-pt")
+ (name "Resistor 10 kΩ 1% (0603)")
+ (tag "10000Ω")
+ (tag "10k")
+ (tag "10kΩ")
+ (tag "axiode-starter")
+ (tag "ohm")
+ (category "Passives/Resistors")
+ (unit
+  (symbol "starter-resistor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-r-0603-fp")
+ (mpn "0603WAF1002T5E")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C25804.html")
+ (param "LCSC" "C25804")
+ (param "MPN" "0603WAF1002T5E")
+ (param "Manufacturer" "UNI-ROYAL (Uniroyal Elec)")
+ (param "RefDes" "R")
+ (param "Value" "10k"))

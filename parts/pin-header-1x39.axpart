@@ -1,0 +1,129 @@
+(axpart
+ (format axpart 1)
+ (part "starter-pin-header-1x39-pt")
+ (name "Pin header 1x39, 2.54 mm")
+ (tag "axiode-starter")
+ (category "Connectors/Pin headers")
+ (unit
+  (symbol "starter-conn-1x39-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "10"
+  (kind "passive")
+  (pads "10"))
+ (pin "A" "11"
+  (kind "passive")
+  (pads "11"))
+ (pin "A" "12"
+  (kind "passive")
+  (pads "12"))
+ (pin "A" "13"
+  (kind "passive")
+  (pads "13"))
+ (pin "A" "14"
+  (kind "passive")
+  (pads "14"))
+ (pin "A" "15"
+  (kind "passive")
+  (pads "15"))
+ (pin "A" "16"
+  (kind "passive")
+  (pads "16"))
+ (pin "A" "17"
+  (kind "passive")
+  (pads "17"))
+ (pin "A" "18"
+  (kind "passive")
+  (pads "18"))
+ (pin "A" "19"
+  (kind "passive")
+  (pads "19"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "20"
+  (kind "passive")
+  (pads "20"))
+ (pin "A" "21"
+  (kind "passive")
+  (pads "21"))
+ (pin "A" "22"
+  (kind "passive")
+  (pads "22"))
+ (pin "A" "23"
+  (kind "passive")
+  (pads "23"))
+ (pin "A" "24"
+  (kind "passive")
+  (pads "24"))
+ (pin "A" "25"
+  (kind "passive")
+  (pads "25"))
+ (pin "A" "26"
+  (kind "passive")
+  (pads "26"))
+ (pin "A" "27"
+  (kind "passive")
+  (pads "27"))
+ (pin "A" "28"
+  (kind "passive")
+  (pads "28"))
+ (pin "A" "29"
+  (kind "passive")
+  (pads "29"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "30"
+  (kind "passive")
+  (pads "30"))
+ (pin "A" "31"
+  (kind "passive")
+  (pads "31"))
+ (pin "A" "32"
+  (kind "passive")
+  (pads "32"))
+ (pin "A" "33"
+  (kind "passive")
+  (pads "33"))
+ (pin "A" "34"
+  (kind "passive")
+  (pads "34"))
+ (pin "A" "35"
+  (kind "passive")
+  (pads "35"))
+ (pin "A" "36"
+  (kind "passive")
+  (pads "36"))
+ (pin "A" "37"
+  (kind "passive")
+  (pads "37"))
+ (pin "A" "38"
+  (kind "passive")
+  (pads "38"))
+ (pin "A" "39"
+  (kind "passive")
+  (pads "39"))
+ (pin "A" "4"
+  (kind "passive")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "passive")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "passive")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "passive")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "passive")
+  (pads "8"))
+ (pin "A" "9"
+  (kind "passive")
+  (pads "9"))
+ (footprint "starter-pin-header-1x39-p2.54-fp")
+ (param "RefDes" "J")
+ (param "Value" "1x39"))

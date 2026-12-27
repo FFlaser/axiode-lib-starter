@@ -1,0 +1,562 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-soic-8-5.3x5.3-p1.27-fp")
+ (name "SOIC-8 wide (5.3 mm, 208 mil, pitch 1.27 mm)")
+ (tag "SOIC-8_5.3x5.3mm_P1.27mm")
+ (tag "axiode-starter")
+ (category "SMD/SOIC")
+ (pad "1")
+ (pad "2")
+ (pad "3")
+ (pad "4")
+ (pad "5")
+ (pad "6")
+ (pad "7")
+ (pad "8")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-000000000000000035f5ab3cb4d54972"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-35f5ab3cb4d54972-0")
+  (sym:kind "footprint")
+  (sym:name "SOIC-8 wide (5.3 mm, 208 mil, pitch 1.27 mm)"))
+ (obj 22439 5 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -3600000 -1905000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 6 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -3600000 -635000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 7 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -3600000 635000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 8 pad
+  (parent 22439 0 "}#&#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -3600000 1905000))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 9 pad
+  (parent 22439 0 "}#'#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 3600000 1905000))
+  (pad:name "5")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 10 pad
+  (parent 22439 0 "}#(#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 3600000 635000))
+  (pad:name "6")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 11 pad
+  (parent 22439 0 "}#)#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 3600000 -635000))
+  (pad:name "7")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 12 pad
+  (parent 22439 0 "}#*#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 3600000 -1905000))
+  (pad:name "8")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 13 path
+  (parent 22439 0 "}#+#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -1640000 -2615000)
+    (l 2640000 -2615000)
+    (l 2640000 2615000)
+    (l -2640000 2615000)
+    (l -2640000 -1615000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 14 path
+  (parent 22439 0 "}#,#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2750000 -2725000)
+    (l 2750000 -2725000)))
+  (pcb:width 120000))
+ (obj 22439 15 path
+  (parent 22439 0 "}#-#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2750000 2725000)
+    (l 2750000 2725000)))
+  (pcb:width 120000))
+ (obj 22439 16 path
+  (parent 22439 0 "}#.#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2750000 -2725000)
+    (l -2750000 -2465000)))
+  (pcb:width 120000))
+ (obj 22439 17 path
+  (parent 22439 0 "}#/#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2750000 2465000)
+    (l -2750000 2725000)))
+  (pcb:width 120000))
+ (obj 22439 18 path
+  (parent 22439 0 "}#0#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 2750000 -2725000)
+    (l 2750000 -2465000)))
+  (pcb:width 120000))
+ (obj 22439 19 path
+  (parent 22439 0 "}#1#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 2750000 2465000)
+    (l 2750000 2725000)))
+  (pcb:width 120000))
+ (obj 22439 20 path
+  (parent 22439 0 "}#2#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -4652930 -2515092)
+    (c -4652930 -2459864 -4697702 -2415092 -4752930 -2415092)
+    (c -4808159 -2415092 -4852930 -2459864 -4852930 -2515092)
+    (c -4852930 -2570321 -4808159 -2615092 -4752930 -2615092)
+    (c -4697702 -2615092 -4652930 -2570321 -4652930 -2515092)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 21 path
+  (parent 22439 0 "}#3#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -4660000 -2870000)
+    (l 4660000 -2870000)
+    (l 4660000 2870000)
+    (l -4660000 2870000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 22 text
+  (parent 22439 0 "}#4#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "000000000000000030a1cfffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 23 body
+  (parent 22439 0 "}#5#Xd%")
+  (body:color 707406591)
+  (body:height 1950000)
+  (body:kind "extruded")
+  (body:standoff 150000)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm body")
+  (geom
+   (path
+    (m -2640000 -2615000)
+    (l 2640000 -2615000)
+    (l 2640000 2615000)
+    (l -2640000 2615000)
+    (z))))
+ (obj 22439 24 body
+  (parent 22439 0 "}#6#Xd%")
+  (body:color 3368600831)
+  (body:height 220000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 1 foot")
+  (geom
+   (path
+    (m -3950000 -2115000)
+    (l -3300000 -2115000)
+    (l -3300000 -1695000)
+    (l -3950000 -1695000)
+    (z))))
+ (obj 22439 25 body
+  (parent 22439 0 "}#7#Xd%")
+  (body:color 3368600831)
+  (body:height 1160000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 1 riser")
+  (geom
+   (path
+    (m -3520000 -2115000)
+    (l -3300000 -2115000)
+    (l -3300000 -1695000)
+    (l -3520000 -1695000)
+    (z))))
+ (obj 22439 26 body
+  (parent 22439 0 "}#8#Xd%")
+  (body:color 3368600831)
+  (body:height 1160000)
+  (body:kind "extruded")
+  (body:standoff 940000)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 1 shoulder")
+  (geom
+   (path
+    (m -3300000 -2115000)
+    (l -2640000 -2115000)
+    (l -2640000 -1695000)
+    (l -3300000 -1695000)
+    (z))))
+ (obj 22439 27 body
+  (parent 22439 0 "}#9#Xd%")
+  (body:color 3368600831)
+  (body:height 220000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 2 foot")
+  (geom
+   (path
+    (m -3950000 -845000)
+    (l -3300000 -845000)
+    (l -3300000 -425000)
+    (l -3950000 -425000)
+    (z))))
+ (obj 22439 28 body
+  (parent 22439 0 "}#:#Xd%")
+  (body:color 3368600831)
+  (body:height 1160000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 2 riser")
+  (geom
+   (path
+    (m -3520000 -845000)
+    (l -3300000 -845000)
+    (l -3300000 -425000)
+    (l -3520000 -425000)
+    (z))))
+ (obj 22439 29 body
+  (parent 22439 0 "}#;#Xd%")
+  (body:color 3368600831)
+  (body:height 1160000)
+  (body:kind "extruded")
+  (body:standoff 940000)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 2 shoulder")
+  (geom
+   (path
+    (m -3300000 -845000)
+    (l -2640000 -845000)
+    (l -2640000 -425000)
+    (l -3300000 -425000)
+    (z))))
+ (obj 22439 30 body
+  (parent 22439 0 "}#<#Xd%")
+  (body:color 3368600831)
+  (body:height 220000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 3 foot")
+  (geom
+   (path
+    (m -3950000 425000)
+    (l -3300000 425000)
+    (l -3300000 845000)
+    (l -3950000 845000)
+    (z))))
+ (obj 22439 31 body
+  (parent 22439 0 "}#=#Xd%")
+  (body:color 3368600831)
+  (body:height 1160000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 3 riser")
+  (geom
+   (path
+    (m -3520000 425000)
+    (l -3300000 425000)
+    (l -3300000 845000)
+    (l -3520000 845000)
+    (z))))
+ (obj 22439 32 body
+  (parent 22439 0 "}#>#Xd%")
+  (body:color 3368600831)
+  (body:height 1160000)
+  (body:kind "extruded")
+  (body:standoff 940000)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 3 shoulder")
+  (geom
+   (path
+    (m -3300000 425000)
+    (l -2640000 425000)
+    (l -2640000 845000)
+    (l -3300000 845000)
+    (z))))
+ (obj 22439 33 body
+  (parent 22439 0 "}#?#Xd%")
+  (body:color 3368600831)
+  (body:height 220000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 4 foot")
+  (geom
+   (path
+    (m -3950000 1695000)
+    (l -3300000 1695000)
+    (l -3300000 2115000)
+    (l -3950000 2115000)
+    (z))))
+ (obj 22439 34 body
+  (parent 22439 0 "}#@#Xd%")
+  (body:color 3368600831)
+  (body:height 1160000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 4 riser")
+  (geom
+   (path
+    (m -3520000 1695000)
+    (l -3300000 1695000)
+    (l -3300000 2115000)
+    (l -3520000 2115000)
+    (z))))
+ (obj 22439 35 body
+  (parent 22439 0 "}#A#Xd%")
+  (body:color 3368600831)
+  (body:height 1160000)
+  (body:kind "extruded")
+  (body:standoff 940000)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 4 shoulder")
+  (geom
+   (path
+    (m -3300000 1695000)
+    (l -2640000 1695000)
+    (l -2640000 2115000)
+    (l -3300000 2115000)
+    (z))))
+ (obj 22439 36 body
+  (parent 22439 0 "}#B#Xd%")
+  (body:color 3368600831)
+  (body:height 220000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 5 foot")
+  (geom
+   (path
+    (m 3300000 1695000)
+    (l 3950000 1695000)
+    (l 3950000 2115000)
+    (l 3300000 2115000)
+    (z))))
+ (obj 22439 37 body
+  (parent 22439 0 "}#C#Xd%")
+  (body:color 3368600831)
+  (body:height 1160000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 5 riser")
+  (geom
+   (path
+    (m 3300000 1695000)
+    (l 3520000 1695000)
+    (l 3520000 2115000)
+    (l 3300000 2115000)
+    (z))))
+ (obj 22439 38 body
+  (parent 22439 0 "}#D#Xd%")
+  (body:color 3368600831)
+  (body:height 1160000)
+  (body:kind "extruded")
+  (body:standoff 940000)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 5 shoulder")
+  (geom
+   (path
+    (m 2640000 1695000)
+    (l 3300000 1695000)
+    (l 3300000 2115000)
+    (l 2640000 2115000)
+    (z))))
+ (obj 22439 39 body
+  (parent 22439 0 "}#E#Xd%")
+  (body:color 3368600831)
+  (body:height 220000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 6 foot")
+  (geom
+   (path
+    (m 3300000 425000)
+    (l 3950000 425000)
+    (l 3950000 845000)
+    (l 3300000 845000)
+    (z))))
+ (obj 22439 40 body
+  (parent 22439 0 "}#F#Xd%")
+  (body:color 3368600831)
+  (body:height 1160000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 6 riser")
+  (geom
+   (path
+    (m 3300000 425000)
+    (l 3520000 425000)
+    (l 3520000 845000)
+    (l 3300000 845000)
+    (z))))
+ (obj 22439 41 body
+  (parent 22439 0 "}#G#Xd%")
+  (body:color 3368600831)
+  (body:height 1160000)
+  (body:kind "extruded")
+  (body:standoff 940000)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 6 shoulder")
+  (geom
+   (path
+    (m 2640000 425000)
+    (l 3300000 425000)
+    (l 3300000 845000)
+    (l 2640000 845000)
+    (z))))
+ (obj 22439 42 body
+  (parent 22439 0 "}#H#Xd%")
+  (body:color 3368600831)
+  (body:height 220000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 7 foot")
+  (geom
+   (path
+    (m 3300000 -845000)
+    (l 3950000 -845000)
+    (l 3950000 -425000)
+    (l 3300000 -425000)
+    (z))))
+ (obj 22439 43 body
+  (parent 22439 0 "}#I#Xd%")
+  (body:color 3368600831)
+  (body:height 1160000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 7 riser")
+  (geom
+   (path
+    (m 3300000 -845000)
+    (l 3520000 -845000)
+    (l 3520000 -425000)
+    (l 3300000 -425000)
+    (z))))
+ (obj 22439 44 body
+  (parent 22439 0 "}#J#Xd%")
+  (body:color 3368600831)
+  (body:height 1160000)
+  (body:kind "extruded")
+  (body:standoff 940000)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 7 shoulder")
+  (geom
+   (path
+    (m 2640000 -845000)
+    (l 3300000 -845000)
+    (l 3300000 -425000)
+    (l 2640000 -425000)
+    (z))))
+ (obj 22439 45 body
+  (parent 22439 0 "}#K#Xd%")
+  (body:color 3368600831)
+  (body:height 220000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 8 foot")
+  (geom
+   (path
+    (m 3300000 -2115000)
+    (l 3950000 -2115000)
+    (l 3950000 -1695000)
+    (l 3300000 -1695000)
+    (z))))
+ (obj 22439 46 body
+  (parent 22439 0 "}#L#Xd%")
+  (body:color 3368600831)
+  (body:height 1160000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 8 riser")
+  (geom
+   (path
+    (m 3300000 -2115000)
+    (l 3520000 -2115000)
+    (l 3520000 -1695000)
+    (l 3300000 -1695000)
+    (z))))
+ (obj 22439 47 body
+  (parent 22439 0 "}#M#Xd%")
+  (body:color 3368600831)
+  (body:height 1160000)
+  (body:kind "extruded")
+  (body:standoff 940000)
+  (doc:name "SOIC-8_5.3x5.3mm_P1.27mm pin 8 shoulder")
+  (geom
+   (path
+    (m 2640000 -2115000)
+    (l 3300000 -2115000)
+    (l 3300000 -1695000)
+    (l 2640000 -1695000)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-35f5ab3cb4d54972-1")
+  (sym:kind "padstack")
+  (sym:name "smd 1.60x0.60"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -800000 -300000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "010080a8c301809f49e0a712e0a712e0a712e0a71200")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -800000 -300000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "010080a8c301809f49e0a712e0a712e0a712e0a71200")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -800000 -300000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "010080a8c301809f49e0a712e0a712e0a712e0a71200"))))

@@ -1,0 +1,78 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-mounting-hole-m3-fp")
+ (name "Mounting hole M3")
+ (tag "MountingHole_3.2mm_M3")
+ (tag "axiode-starter")
+ (category "Mechanical/Mounting holes")
+ (pad "")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-000000000000000044683eae1642a706"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-44683eae1642a706-0")
+  (sym:kind "footprint")
+  (sym:name "Mounting hole M3"))
+ (obj 22439 4 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (pad:name "")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 5 path
+  (parent 22439 0 "}#$#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m 3000000 0)
+    (c 3000000 1656854 1656854 3000000 0 3000000)
+    (c -1656854 3000000 -3000000 1656854 -3000000 0)
+    (c -3000000 -1656854 -1656854 -3000000 0 -3000000)
+    (c 1656854 -3000000 3000000 -1656854 3000000 0)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 6 path
+  (parent 22439 0 "}#%#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -3260000 -3260000)
+    (l 3260000 -3260000)
+    (l 3260000 3260000)
+    (l -3260000 3260000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 7 text
+  (parent 22439 0 "}#&#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000c0adc9ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-44683eae1642a706-1")
+  (ps:drill 3200000)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "npth 3.20"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "010180d0860380d086030080f92b00")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "010180d0860380d086030080f92b00"))))

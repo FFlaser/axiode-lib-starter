@@ -1,0 +1,1419 @@
+(axsym
+ (format axsym 1)
+ (symbol "starter-conn-2x19-sy")
+ (name "Connector 2x19")
+ (tag "axiode-starter")
+ (category "Connectors/Generic")
+ (drawings "symbol"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "0000ba5e-000000000000000015ad20297ff33888"))
+ (obj 47710 0 path
+  (parent 0 0 "}###=i(")
+  (fill 3874814719)
+  (geom
+   (path
+    (m -5000000 -47500000)
+    (l 5000000 -47500000)
+    (l 5000000 47500000)
+    (l -5000000 47500000)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 1 path
+  (parent 0 0 "}#$#=i(")
+  (geom
+   (path
+    (m -5000000 -45000000)
+    (l -2500000 -45000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 2 path
+  (parent 0 0 "}#%#=i(")
+  (geom
+   (path
+    (m 2500000 -45000000)
+    (l 5000000 -45000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 3 path
+  (parent 0 0 "}#&#=i(")
+  (geom
+   (path
+    (m -5000000 -40000000)
+    (l -2500000 -40000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 4 path
+  (parent 0 0 "}#'#=i(")
+  (geom
+   (path
+    (m 2500000 -40000000)
+    (l 5000000 -40000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 5 path
+  (parent 0 0 "}#(#=i(")
+  (geom
+   (path
+    (m -5000000 -35000000)
+    (l -2500000 -35000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 6 path
+  (parent 0 0 "}#)#=i(")
+  (geom
+   (path
+    (m 2500000 -35000000)
+    (l 5000000 -35000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 7 path
+  (parent 0 0 "}#*#=i(")
+  (geom
+   (path
+    (m -5000000 -30000000)
+    (l -2500000 -30000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 8 path
+  (parent 0 0 "}#+#=i(")
+  (geom
+   (path
+    (m 2500000 -30000000)
+    (l 5000000 -30000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 9 path
+  (parent 0 0 "}#,#=i(")
+  (geom
+   (path
+    (m -5000000 -25000000)
+    (l -2500000 -25000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 10 path
+  (parent 0 0 "}#-#=i(")
+  (geom
+   (path
+    (m 2500000 -25000000)
+    (l 5000000 -25000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 11 path
+  (parent 0 0 "}#.#=i(")
+  (geom
+   (path
+    (m -5000000 -20000000)
+    (l -2500000 -20000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 12 path
+  (parent 0 0 "}#/#=i(")
+  (geom
+   (path
+    (m 2500000 -20000000)
+    (l 5000000 -20000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 13 path
+  (parent 0 0 "}#0#=i(")
+  (geom
+   (path
+    (m -5000000 -15000000)
+    (l -2500000 -15000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 14 path
+  (parent 0 0 "}#1#=i(")
+  (geom
+   (path
+    (m 2500000 -15000000)
+    (l 5000000 -15000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 15 path
+  (parent 0 0 "}#2#=i(")
+  (geom
+   (path
+    (m -5000000 -10000000)
+    (l -2500000 -10000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 16 path
+  (parent 0 0 "}#3#=i(")
+  (geom
+   (path
+    (m 2500000 -10000000)
+    (l 5000000 -10000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 17 path
+  (parent 0 0 "}#4#=i(")
+  (geom
+   (path
+    (m -5000000 -5000000)
+    (l -2500000 -5000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 18 path
+  (parent 0 0 "}#5#=i(")
+  (geom
+   (path
+    (m 2500000 -5000000)
+    (l 5000000 -5000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 19 path
+  (parent 0 0 "}#6#=i(")
+  (geom
+   (path
+    (m -5000000 0)
+    (l -2500000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 20 path
+  (parent 0 0 "}#7#=i(")
+  (geom
+   (path
+    (m 2500000 0)
+    (l 5000000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 21 path
+  (parent 0 0 "}#8#=i(")
+  (geom
+   (path
+    (m -5000000 5000000)
+    (l -2500000 5000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 22 path
+  (parent 0 0 "}#9#=i(")
+  (geom
+   (path
+    (m 2500000 5000000)
+    (l 5000000 5000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 23 path
+  (parent 0 0 "}#:#=i(")
+  (geom
+   (path
+    (m -5000000 10000000)
+    (l -2500000 10000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 24 path
+  (parent 0 0 "}#;#=i(")
+  (geom
+   (path
+    (m 2500000 10000000)
+    (l 5000000 10000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 25 path
+  (parent 0 0 "}#<#=i(")
+  (geom
+   (path
+    (m -5000000 15000000)
+    (l -2500000 15000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 26 path
+  (parent 0 0 "}#=#=i(")
+  (geom
+   (path
+    (m 2500000 15000000)
+    (l 5000000 15000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 27 path
+  (parent 0 0 "}#>#=i(")
+  (geom
+   (path
+    (m -5000000 20000000)
+    (l -2500000 20000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 28 path
+  (parent 0 0 "}#?#=i(")
+  (geom
+   (path
+    (m 2500000 20000000)
+    (l 5000000 20000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 29 path
+  (parent 0 0 "}#@#=i(")
+  (geom
+   (path
+    (m -5000000 25000000)
+    (l -2500000 25000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 30 path
+  (parent 0 0 "}#A#=i(")
+  (geom
+   (path
+    (m 2500000 25000000)
+    (l 5000000 25000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 31 path
+  (parent 0 0 "}#B#=i(")
+  (geom
+   (path
+    (m -5000000 30000000)
+    (l -2500000 30000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 32 path
+  (parent 0 0 "}#C#=i(")
+  (geom
+   (path
+    (m 2500000 30000000)
+    (l 5000000 30000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 33 path
+  (parent 0 0 "}#D#=i(")
+  (geom
+   (path
+    (m -5000000 35000000)
+    (l -2500000 35000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 34 path
+  (parent 0 0 "}#E#=i(")
+  (geom
+   (path
+    (m 2500000 35000000)
+    (l 5000000 35000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 35 path
+  (parent 0 0 "}#F#=i(")
+  (geom
+   (path
+    (m -5000000 40000000)
+    (l -2500000 40000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 36 path
+  (parent 0 0 "}#G#=i(")
+  (geom
+   (path
+    (m 2500000 40000000)
+    (l 5000000 40000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 37 path
+  (parent 0 0 "}#H#=i(")
+  (geom
+   (path
+    (m -5000000 45000000)
+    (l -2500000 45000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 38 path
+  (parent 0 0 "}#I#=i(")
+  (geom
+   (path
+    (m 2500000 45000000)
+    (l 5000000 45000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 39 group
+  (parent 0 0 "}#J#=i(")
+  (doc:name "Pin 1")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "1")
+  (sym:params
+   (params
+    (number "1"))))
+ (obj 47710 40 path
+  (parent 47710 39 "}###=i(")
+  (geom
+   (path
+    (m -10000000 -45000000)
+    (l -5000000 -45000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 41 text
+  (parent 47710 39 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "d8be87ffffffffff90034cfdffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720131")))
+ (obj 47710 42 group
+  (parent 0 0 "}#K#=i(")
+  (doc:name "Pin 2")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "2")
+  (sym:params
+   (params
+    (number "2"))))
+ (obj 47710 43 path
+  (parent 47710 42 "}###=i(")
+  (geom
+   (path
+    (m 10000000 -45000000)
+    (l 5000000 -45000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 44 text
+  (parent 47710 42 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "98a06c000000000090034cfdffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720132")))
+ (obj 47710 45 group
+  (parent 0 0 "}#L#=i(")
+  (doc:name "Pin 3")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "3")
+  (sym:params
+   (params
+    (number "3"))))
+ (obj 47710 46 path
+  (parent 47710 45 "}###=i(")
+  (geom
+   (path
+    (m -10000000 -40000000)
+    (l -5000000 -40000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 47 text
+  (parent 47710 45 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "d8be87ffffffffffd04e98fdffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720133")))
+ (obj 47710 48 group
+  (parent 0 0 "}#M#=i(")
+  (doc:name "Pin 4")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "4")
+  (sym:params
+   (params
+    (number "4"))))
+ (obj 47710 49 path
+  (parent 47710 48 "}###=i(")
+  (geom
+   (path
+    (m 10000000 -40000000)
+    (l 5000000 -40000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 50 text
+  (parent 47710 48 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "98a06c0000000000d04e98fdffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720134")))
+ (obj 47710 51 group
+  (parent 0 0 "}#N#=i(")
+  (doc:name "Pin 5")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "5")
+  (sym:params
+   (params
+    (number "5"))))
+ (obj 47710 52 path
+  (parent 47710 51 "}###=i(")
+  (geom
+   (path
+    (m -10000000 -35000000)
+    (l -5000000 -35000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 53 text
+  (parent 47710 51 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "d8be87ffffffffff109ae4fdffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720135")))
+ (obj 47710 54 group
+  (parent 0 0 "}#O#=i(")
+  (doc:name "Pin 6")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "6")
+  (sym:params
+   (params
+    (number "6"))))
+ (obj 47710 55 path
+  (parent 47710 54 "}###=i(")
+  (geom
+   (path
+    (m 10000000 -35000000)
+    (l 5000000 -35000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 56 text
+  (parent 47710 54 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "98a06c0000000000109ae4fdffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720136")))
+ (obj 47710 57 group
+  (parent 0 0 "}#P#=i(")
+  (doc:name "Pin 7")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "7")
+  (sym:params
+   (params
+    (number "7"))))
+ (obj 47710 58 path
+  (parent 47710 57 "}###=i(")
+  (geom
+   (path
+    (m -10000000 -30000000)
+    (l -5000000 -30000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 59 text
+  (parent 47710 57 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "d8be87ffffffffff50e530feffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720137")))
+ (obj 47710 60 group
+  (parent 0 0 "}#Q#=i(")
+  (doc:name "Pin 8")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "8")
+  (sym:params
+   (params
+    (number "8"))))
+ (obj 47710 61 path
+  (parent 47710 60 "}###=i(")
+  (geom
+   (path
+    (m 10000000 -30000000)
+    (l 5000000 -30000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 62 text
+  (parent 47710 60 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "98a06c000000000050e530feffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720138")))
+ (obj 47710 63 group
+  (parent 0 0 "}#R#=i(")
+  (doc:name "Pin 9")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "9")
+  (sym:params
+   (params
+    (number "9"))))
+ (obj 47710 64 path
+  (parent 47710 63 "}###=i(")
+  (geom
+   (path
+    (m -10000000 -25000000)
+    (l -5000000 -25000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 65 text
+  (parent 47710 63 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "d8be87ffffffffff90307dfeffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720139")))
+ (obj 47710 66 group
+  (parent 0 0 "}#S#=i(")
+  (doc:name "Pin 10")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "10")
+  (sym:params
+   (params
+    (number "10"))))
+ (obj 47710 67 path
+  (parent 47710 66 "}###=i(")
+  (geom
+   (path
+    (m 10000000 -25000000)
+    (l 5000000 -25000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 68 text
+  (parent 47710 66 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "50d066000000000090307dfeffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023130")))
+ (obj 47710 69 group
+  (parent 0 0 "}#T#=i(")
+  (doc:name "Pin 11")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "11")
+  (sym:params
+   (params
+    (number "11"))))
+ (obj 47710 70 path
+  (parent 47710 69 "}###=i(")
+  (geom
+   (path
+    (m -10000000 -20000000)
+    (l -5000000 -20000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 71 text
+  (parent 47710 69 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "90ee81ffffffffffd07bc9feffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023131")))
+ (obj 47710 72 group
+  (parent 0 0 "}#U#=i(")
+  (doc:name "Pin 12")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "12")
+  (sym:params
+   (params
+    (number "12"))))
+ (obj 47710 73 path
+  (parent 47710 72 "}###=i(")
+  (geom
+   (path
+    (m 10000000 -20000000)
+    (l 5000000 -20000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 74 text
+  (parent 47710 72 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "50d0660000000000d07bc9feffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023132")))
+ (obj 47710 75 group
+  (parent 0 0 "}#V#=i(")
+  (doc:name "Pin 13")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "13")
+  (sym:params
+   (params
+    (number "13"))))
+ (obj 47710 76 path
+  (parent 47710 75 "}###=i(")
+  (geom
+   (path
+    (m -10000000 -15000000)
+    (l -5000000 -15000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 77 text
+  (parent 47710 75 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "90ee81ffffffffff10c715ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023133")))
+ (obj 47710 78 group
+  (parent 0 0 "}#W#=i(")
+  (doc:name "Pin 14")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "14")
+  (sym:params
+   (params
+    (number "14"))))
+ (obj 47710 79 path
+  (parent 47710 78 "}###=i(")
+  (geom
+   (path
+    (m 10000000 -15000000)
+    (l 5000000 -15000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 80 text
+  (parent 47710 78 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "50d066000000000010c715ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023134")))
+ (obj 47710 81 group
+  (parent 0 0 "}#X#=i(")
+  (doc:name "Pin 15")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "15")
+  (sym:params
+   (params
+    (number "15"))))
+ (obj 47710 82 path
+  (parent 47710 81 "}###=i(")
+  (geom
+   (path
+    (m -10000000 -10000000)
+    (l -5000000 -10000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 83 text
+  (parent 47710 81 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "90ee81ffffffffff501262ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023135")))
+ (obj 47710 84 group
+  (parent 0 0 "}#Y#=i(")
+  (doc:name "Pin 16")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "16")
+  (sym:params
+   (params
+    (number "16"))))
+ (obj 47710 85 path
+  (parent 47710 84 "}###=i(")
+  (geom
+   (path
+    (m 10000000 -10000000)
+    (l 5000000 -10000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 86 text
+  (parent 47710 84 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "50d0660000000000501262ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023136")))
+ (obj 47710 87 group
+  (parent 0 0 "}#Z#=i(")
+  (doc:name "Pin 17")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "17")
+  (sym:params
+   (params
+    (number "17"))))
+ (obj 47710 88 path
+  (parent 47710 87 "}###=i(")
+  (geom
+   (path
+    (m -10000000 -5000000)
+    (l -5000000 -5000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 89 text
+  (parent 47710 87 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "90ee81ffffffffff905daeffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023137")))
+ (obj 47710 90 group
+  (parent 0 0 "}#[#=i(")
+  (doc:name "Pin 18")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "18")
+  (sym:params
+   (params
+    (number "18"))))
+ (obj 47710 91 path
+  (parent 47710 90 "}###=i(")
+  (geom
+   (path
+    (m 10000000 -5000000)
+    (l 5000000 -5000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 92 text
+  (parent 47710 90 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "50d0660000000000905daeffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023138")))
+ (obj 47710 93 group
+  (parent 0 0 "}#]#=i(")
+  (doc:name "Pin 19")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "19")
+  (sym:params
+   (params
+    (number "19"))))
+ (obj 47710 94 path
+  (parent 47710 93 "}###=i(")
+  (geom
+   (path
+    (m -10000000 0)
+    (l -5000000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 95 text
+  (parent 47710 93 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "90ee81ffffffffffd0a8faffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023139")))
+ (obj 47710 96 group
+  (parent 0 0 "}#^#=i(")
+  (doc:name "Pin 20")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "20")
+  (sym:params
+   (params
+    (number "20"))))
+ (obj 47710 97 path
+  (parent 47710 96 "}###=i(")
+  (geom
+   (path
+    (m 10000000 0)
+    (l 5000000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 98 text
+  (parent 47710 96 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "50d0660000000000d0a8faffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023230")))
+ (obj 47710 99 group
+  (parent 0 0 "}#_#=i(")
+  (doc:name "Pin 21")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "21")
+  (sym:params
+   (params
+    (number "21"))))
+ (obj 47710 100 path
+  (parent 47710 99 "}###=i(")
+  (geom
+   (path
+    (m -10000000 5000000)
+    (l -5000000 5000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 101 text
+  (parent 47710 99 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "90ee81ffffffffff10f4460000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023231")))
+ (obj 47710 102 group
+  (parent 0 0 "}#`#=i(")
+  (doc:name "Pin 22")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "22")
+  (sym:params
+   (params
+    (number "22"))))
+ (obj 47710 103 path
+  (parent 47710 102 "}###=i(")
+  (geom
+   (path
+    (m 10000000 5000000)
+    (l 5000000 5000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 104 text
+  (parent 47710 102 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "50d066000000000010f4460000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023232")))
+ (obj 47710 105 group
+  (parent 0 0 "}#a#=i(")
+  (doc:name "Pin 23")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "23")
+  (sym:params
+   (params
+    (number "23"))))
+ (obj 47710 106 path
+  (parent 47710 105 "}###=i(")
+  (geom
+   (path
+    (m -10000000 10000000)
+    (l -5000000 10000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 107 text
+  (parent 47710 105 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "90ee81ffffffffff503f930000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023233")))
+ (obj 47710 108 group
+  (parent 0 0 "}#b#=i(")
+  (doc:name "Pin 24")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "24")
+  (sym:params
+   (params
+    (number "24"))))
+ (obj 47710 109 path
+  (parent 47710 108 "}###=i(")
+  (geom
+   (path
+    (m 10000000 10000000)
+    (l 5000000 10000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 110 text
+  (parent 47710 108 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "50d0660000000000503f930000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023234")))
+ (obj 47710 111 group
+  (parent 0 0 "}#c#=i(")
+  (doc:name "Pin 25")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "25")
+  (sym:params
+   (params
+    (number "25"))))
+ (obj 47710 112 path
+  (parent 47710 111 "}###=i(")
+  (geom
+   (path
+    (m -10000000 15000000)
+    (l -5000000 15000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 113 text
+  (parent 47710 111 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "90ee81ffffffffff908adf0000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023235")))
+ (obj 47710 114 group
+  (parent 0 0 "}#d#=i(")
+  (doc:name "Pin 26")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "26")
+  (sym:params
+   (params
+    (number "26"))))
+ (obj 47710 115 path
+  (parent 47710 114 "}###=i(")
+  (geom
+   (path
+    (m 10000000 15000000)
+    (l 5000000 15000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 116 text
+  (parent 47710 114 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "50d0660000000000908adf0000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023236")))
+ (obj 47710 117 group
+  (parent 0 0 "}#e#=i(")
+  (doc:name "Pin 27")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "27")
+  (sym:params
+   (params
+    (number "27"))))
+ (obj 47710 118 path
+  (parent 47710 117 "}###=i(")
+  (geom
+   (path
+    (m -10000000 20000000)
+    (l -5000000 20000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 119 text
+  (parent 47710 117 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "90ee81ffffffffffd0d52b0100000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023237")))
+ (obj 47710 120 group
+  (parent 0 0 "}#f#=i(")
+  (doc:name "Pin 28")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "28")
+  (sym:params
+   (params
+    (number "28"))))
+ (obj 47710 121 path
+  (parent 47710 120 "}###=i(")
+  (geom
+   (path
+    (m 10000000 20000000)
+    (l 5000000 20000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 122 text
+  (parent 47710 120 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "50d0660000000000d0d52b0100000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023238")))
+ (obj 47710 123 group
+  (parent 0 0 "}#g#=i(")
+  (doc:name "Pin 29")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "29")
+  (sym:params
+   (params
+    (number "29"))))
+ (obj 47710 124 path
+  (parent 47710 123 "}###=i(")
+  (geom
+   (path
+    (m -10000000 25000000)
+    (l -5000000 25000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 125 text
+  (parent 47710 123 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "90ee81ffffffffff1021780100000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023239")))
+ (obj 47710 126 group
+  (parent 0 0 "}#h#=i(")
+  (doc:name "Pin 30")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "30")
+  (sym:params
+   (params
+    (number "30"))))
+ (obj 47710 127 path
+  (parent 47710 126 "}###=i(")
+  (geom
+   (path
+    (m 10000000 25000000)
+    (l 5000000 25000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 128 text
+  (parent 47710 126 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "50d06600000000001021780100000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023330")))
+ (obj 47710 129 group
+  (parent 0 0 "}#i#=i(")
+  (doc:name "Pin 31")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "31")
+  (sym:params
+   (params
+    (number "31"))))
+ (obj 47710 130 path
+  (parent 47710 129 "}###=i(")
+  (geom
+   (path
+    (m -10000000 30000000)
+    (l -5000000 30000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 131 text
+  (parent 47710 129 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "90ee81ffffffffff506cc40100000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023331")))
+ (obj 47710 132 group
+  (parent 0 0 "}#j#=i(")
+  (doc:name "Pin 32")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "32")
+  (sym:params
+   (params
+    (number "32"))))
+ (obj 47710 133 path
+  (parent 47710 132 "}###=i(")
+  (geom
+   (path
+    (m 10000000 30000000)
+    (l 5000000 30000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 134 text
+  (parent 47710 132 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "50d0660000000000506cc40100000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023332")))
+ (obj 47710 135 group
+  (parent 0 0 "}#k#=i(")
+  (doc:name "Pin 33")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "33")
+  (sym:params
+   (params
+    (number "33"))))
+ (obj 47710 136 path
+  (parent 47710 135 "}###=i(")
+  (geom
+   (path
+    (m -10000000 35000000)
+    (l -5000000 35000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 137 text
+  (parent 47710 135 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "90ee81ffffffffff90b7100200000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023333")))
+ (obj 47710 138 group
+  (parent 0 0 "}#l#=i(")
+  (doc:name "Pin 34")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "34")
+  (sym:params
+   (params
+    (number "34"))))
+ (obj 47710 139 path
+  (parent 47710 138 "}###=i(")
+  (geom
+   (path
+    (m 10000000 35000000)
+    (l 5000000 35000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 140 text
+  (parent 47710 138 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "50d066000000000090b7100200000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023334")))
+ (obj 47710 141 group
+  (parent 0 0 "}#m#=i(")
+  (doc:name "Pin 35")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "35")
+  (sym:params
+   (params
+    (number "35"))))
+ (obj 47710 142 path
+  (parent 47710 141 "}###=i(")
+  (geom
+   (path
+    (m -10000000 40000000)
+    (l -5000000 40000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 143 text
+  (parent 47710 141 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "90ee81ffffffffffd0025d0200000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023335")))
+ (obj 47710 144 group
+  (parent 0 0 "}#n#=i(")
+  (doc:name "Pin 36")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "36")
+  (sym:params
+   (params
+    (number "36"))))
+ (obj 47710 145 path
+  (parent 47710 144 "}###=i(")
+  (geom
+   (path
+    (m 10000000 40000000)
+    (l 5000000 40000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 146 text
+  (parent 47710 144 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "50d0660000000000d0025d0200000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023336")))
+ (obj 47710 147 group
+  (parent 0 0 "}#o#=i(")
+  (doc:name "Pin 37")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "37")
+  (sym:params
+   (params
+    (number "37"))))
+ (obj 47710 148 path
+  (parent 47710 147 "}###=i(")
+  (geom
+   (path
+    (m -10000000 45000000)
+    (l -5000000 45000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 149 text
+  (parent 47710 147 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "90ee81ffffffffff104ea90200000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023337")))
+ (obj 47710 150 group
+  (parent 0 0 "}#p#=i(")
+  (doc:name "Pin 38")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "38")
+  (sym:params
+   (params
+    (number "38"))))
+ (obj 47710 151 path
+  (parent 47710 150 "}###=i(")
+  (geom
+   (path
+    (m 10000000 45000000)
+    (l 5000000 45000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 152 text
+  (parent 47710 150 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "50d0660000000000104ea90200000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023338")))
+ (obj 47710 153 text
+  (parent 0 0 "}#q#=i(")
+  (doc:name "RefDes")
+  (fill 640827903)
+  (text:anchor
+   (bytes "0000000000000000c05114fdffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "03010300c096b102000000010b73656c662e526566446573014a")))
+ (obj 47710 154 text
+  (parent 0 0 "}#r#=i(")
+  (doc:name "Value")
+  (fill 1533771007)
+  (text:anchor
+   (bytes "0000000000000000c0320a0300000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "03010300c096b102000000010a73656c662e56616c756504436f6e6e"))))

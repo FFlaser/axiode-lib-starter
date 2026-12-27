@@ -1,0 +1,23 @@
+(axpart
+ (format axpart 1)
+ (part "starter-led-yellow-0805-pt")
+ (name "LED yellow (0805)")
+ (tag "axiode-starter")
+ (category "Semiconductors/LEDs")
+ (unit
+  (symbol "starter-led-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-led-0805-fp")
+ (mpn "KT-0805Y")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C2296.html")
+ (param "LCSC" "C2296")
+ (param "MPN" "KT-0805Y")
+ (param "Manufacturer" "Hubei KENTO")
+ (param "RefDes" "D")
+ (param "Value" "Yellow"))

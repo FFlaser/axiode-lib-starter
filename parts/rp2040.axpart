@@ -1,0 +1,170 @@
+(axpart
+ (format axpart 1)
+ (part "starter-rp2040-pt")
+ (name "RP2040 (QFN-56)")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Microcontrollers")
+ (unit
+  (symbol "starter-rp2040-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "power_in")
+  (pads "1" "10" "22" "33" "42" "49"))
+ (pin "A" "11"
+  (kind "bidirectional")
+  (pads "11"))
+ (pin "A" "12"
+  (kind "bidirectional")
+  (pads "12"))
+ (pin "A" "13"
+  (kind "bidirectional")
+  (pads "13"))
+ (pin "A" "14"
+  (kind "bidirectional")
+  (pads "14"))
+ (pin "A" "15"
+  (kind "bidirectional")
+  (pads "15"))
+ (pin "A" "16"
+  (kind "bidirectional")
+  (pads "16"))
+ (pin "A" "17"
+  (kind "bidirectional")
+  (pads "17"))
+ (pin "A" "18"
+  (kind "bidirectional")
+  (pads "18"))
+ (pin "A" "19"
+  (kind "input")
+  (pads "19"))
+ (pin "A" "2"
+  (kind "bidirectional")
+  (pads "2"))
+ (pin "A" "20"
+  (kind "input")
+  (pads "20"))
+ (pin "A" "21"
+  (kind "output")
+  (pads "21"))
+ (pin "A" "23"
+  (kind "power_in")
+  (pads "23" "50"))
+ (pin "A" "24"
+  (kind "input")
+  (pads "24"))
+ (pin "A" "25"
+  (kind "bidirectional")
+  (pads "25"))
+ (pin "A" "26"
+  (kind "input")
+  (pads "26"))
+ (pin "A" "27"
+  (kind "bidirectional")
+  (pads "27"))
+ (pin "A" "28"
+  (kind "bidirectional")
+  (pads "28"))
+ (pin "A" "29"
+  (kind "bidirectional")
+  (pads "29"))
+ (pin "A" "3"
+  (kind "bidirectional")
+  (pads "3"))
+ (pin "A" "30"
+  (kind "bidirectional")
+  (pads "30"))
+ (pin "A" "31"
+  (kind "bidirectional")
+  (pads "31"))
+ (pin "A" "32"
+  (kind "bidirectional")
+  (pads "32"))
+ (pin "A" "34"
+  (kind "bidirectional")
+  (pads "34"))
+ (pin "A" "35"
+  (kind "bidirectional")
+  (pads "35"))
+ (pin "A" "36"
+  (kind "bidirectional")
+  (pads "36"))
+ (pin "A" "37"
+  (kind "bidirectional")
+  (pads "37"))
+ (pin "A" "38"
+  (kind "bidirectional")
+  (pads "38"))
+ (pin "A" "39"
+  (kind "bidirectional")
+  (pads "39"))
+ (pin "A" "4"
+  (kind "bidirectional")
+  (pads "4"))
+ (pin "A" "40"
+  (kind "bidirectional")
+  (pads "40"))
+ (pin "A" "41"
+  (kind "bidirectional")
+  (pads "41"))
+ (pin "A" "43"
+  (kind "power_in")
+  (pads "43"))
+ (pin "A" "44"
+  (kind "power_in")
+  (pads "44"))
+ (pin "A" "45"
+  (kind "power_out")
+  (pads "45"))
+ (pin "A" "46"
+  (kind "bidirectional")
+  (pads "46"))
+ (pin "A" "47"
+  (kind "bidirectional")
+  (pads "47"))
+ (pin "A" "48"
+  (kind "power_in")
+  (pads "48"))
+ (pin "A" "5"
+  (kind "bidirectional")
+  (pads "5"))
+ (pin "A" "51"
+  (kind "bidirectional")
+  (pads "51"))
+ (pin "A" "52"
+  (kind "output")
+  (pads "52"))
+ (pin "A" "53"
+  (kind "bidirectional")
+  (pads "53"))
+ (pin "A" "54"
+  (kind "bidirectional")
+  (pads "54"))
+ (pin "A" "55"
+  (kind "bidirectional")
+  (pads "55"))
+ (pin "A" "56"
+  (kind "bidirectional")
+  (pads "56"))
+ (pin "A" "57"
+  (kind "power_in")
+  (pads "57"))
+ (pin "A" "6"
+  (kind "bidirectional")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "bidirectional")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "bidirectional")
+  (pads "8"))
+ (pin "A" "9"
+  (kind "bidirectional")
+  (pads "9"))
+ (footprint "starter-qfn-56-7x7-p0.4-ep3.2-fp")
+ (mpn "RP2040")
+ (param "Datasheet" "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf")
+ (param "LCSC" "C2040")
+ (param "MPN" "RP2040")
+ (param "Manufacturer" "Raspberry Pi")
+ (param "RefDes" "U")
+ (param "Value" "RP2040"))

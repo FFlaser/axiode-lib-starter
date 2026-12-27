@@ -1,0 +1,26 @@
+(axpart
+ (format axpart 1)
+ (part "starter-mmbt3904-pt")
+ (name "MMBT3904 NPN (SOT-23)")
+ (tag "axiode-starter")
+ (category "Semiconductors/Transistors")
+ (unit
+  (symbol "starter-npn-sot23-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (footprint "starter-sot-23-fp")
+ (mpn "MMBT3904")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C20526.html")
+ (param "LCSC" "C20526")
+ (param "MPN" "MMBT3904")
+ (param "Manufacturer" "CJ (Jiangsu Changjing)")
+ (param "RefDes" "Q")
+ (param "Value" "MMBT3904"))

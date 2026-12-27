@@ -1,0 +1,26 @@
+(axpart
+ (format axpart 1)
+ (part "starter-c-1u-0603-pt")
+ (name "Capacitor 1 µF 50 V X5R (0603)")
+ (tag "1u")
+ (tag "1uF")
+ (tag "1µF")
+ (tag "axiode-starter")
+ (category "Passives/Capacitors")
+ (unit
+  (symbol "starter-capacitor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-c-0603-fp")
+ (mpn "CL10A105KB8NNNC")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C15849.html")
+ (param "LCSC" "C15849")
+ (param "MPN" "CL10A105KB8NNNC")
+ (param "Manufacturer" "Samsung Electro-Mechanics")
+ (param "RefDes" "C")
+ (param "Value" "1u"))

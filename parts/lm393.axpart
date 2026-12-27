@@ -1,0 +1,58 @@
+(axpart
+ (format axpart 1)
+ (part "starter-lm393-pt")
+ (name "LM393 dual comparator")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Comparators")
+ (unit
+  (symbol "starter-comparator-gate-sy")
+  (letters "A" "B"))
+ (unit
+  (symbol "starter-dual-supply-sy")
+  (letters "C"))
+ (pin "A" "1"
+  (kind "open_collector")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "input")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "input")
+  (pads "3"))
+ (pin "B" "1"
+  (kind "open_collector")
+  (pads "7"))
+ (pin "B" "2"
+  (kind "input")
+  (pads "6"))
+ (pin "B" "3"
+  (kind "input")
+  (pads "5"))
+ (pin "C" "4"
+  (kind "power_in")
+  (pads "4"))
+ (pin "C" "8"
+  (kind "power_in")
+  (pads "8"))
+ (footprint "starter-dip-8-w7.62-fp")
+ (footprint "starter-soic-8-3.9x4.9-p1.27-fp")
+ (footprint "starter-tssop-8-3x4.4-p0.65-fp")
+ (footprint "starter-msop-8-3x3-p0.65-fp")
+ (mpn "LM393")
+ (variant "starter-dip-8-w7.62-fp"
+  (mpn "LM393P")
+  (lcsc "C5209"))
+ (variant "starter-msop-8-3x3-p0.65-fp"
+  (mpn "LM393DGKR")
+  (lcsc "C34440"))
+ (variant "starter-soic-8-3.9x4.9-p1.27-fp"
+  (mpn "LM393DR")
+  (lcsc "C67470"))
+ (variant "starter-tssop-8-3x4.4-p0.65-fp"
+  (mpn "LM393PWR")
+  (lcsc "C7956"))
+ (param "Datasheet" "https://www.ti.com/lit/ds/symlink/lm393.pdf")
+ (param "MPN" "LM393")
+ (param "Manufacturer" "Texas Instruments")
+ (param "RefDes" "U")
+ (param "Value" "LM393"))

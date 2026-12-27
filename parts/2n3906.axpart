@@ -1,0 +1,25 @@
+(axpart
+ (format axpart 1)
+ (part "starter-2n3906-pt")
+ (name "2N3906 PNP (TO-92)")
+ (tag "axiode-starter")
+ (category "Semiconductors/Transistors")
+ (unit
+  (symbol "starter-2n3906-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (footprint "starter-to-92-inline-fp")
+ (mpn "2N3906BU")
+ (param "Datasheet" "https://www.onsemi.com/pdf/datasheet/2n3906-d.pdf")
+ (param "MPN" "2N3906BU")
+ (param "Manufacturer" "onsemi")
+ (param "RefDes" "Q")
+ (param "Value" "2N3906"))

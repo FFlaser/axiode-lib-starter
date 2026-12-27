@@ -1,0 +1,46 @@
+(axpart
+ (format axpart 1)
+ (part "starter-swd-2x05-pt")
+ (name "SWD header 2x05, 1.27 mm")
+ (tag "axiode-starter")
+ (category "Connectors/Debug")
+ (unit
+  (symbol "starter-swd-2x05-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "10"
+  (kind "passive")
+  (pads "10"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "passive")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "passive")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "passive")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "passive")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "passive")
+  (pads "8"))
+ (pin "A" "9"
+  (kind "passive")
+  (pads "9"))
+ (footprint "starter-pin-header-2x05-p1.27-fp")
+ (mpn "FTSH-105-01-L-DV-K")
+ (param "Datasheet" "https://www.samtec.com/products/ftsh")
+ (param "MPN" "FTSH-105-01-L-DV-K")
+ (param "Manufacturer" "Samtec")
+ (param "RefDes" "J")
+ (param "Value" "SWD"))

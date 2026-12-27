@@ -1,0 +1,27 @@
+(axpart
+ (format axpart 1)
+ (part "starter-r-2k2-0603-pt")
+ (name "Resistor 2.2 kΩ 1% (0603)")
+ (tag "2.2kΩ")
+ (tag "2200Ω")
+ (tag "2k2")
+ (tag "axiode-starter")
+ (tag "ohm")
+ (category "Passives/Resistors")
+ (unit
+  (symbol "starter-resistor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-r-0603-fp")
+ (mpn "0603WAF2201T5E")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C4190.html")
+ (param "LCSC" "C4190")
+ (param "MPN" "0603WAF2201T5E")
+ (param "Manufacturer" "UNI-ROYAL (Uniroyal Elec)")
+ (param "RefDes" "R")
+ (param "Value" "2k2"))

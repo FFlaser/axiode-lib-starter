@@ -1,0 +1,148 @@
+(axsym
+ (format axsym 1)
+ (symbol "starter-comparator-gate-sy")
+ (name "Comparator gate")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Comparators")
+ (drawings "symbol"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "0000ba5e-00000000000000003ff182ba1dfdb5e5"))
+ (obj 47710 0 path
+  (parent 0 0 "}###=i(")
+  (fill 3874814719)
+  (geom
+   (path
+    (m -5000000 -7500000)
+    (l 7500000 0)
+    (l -5000000 7500000)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 1 path
+  (parent 0 0 "}#$#=i(")
+  (geom
+   (path
+    (m -4000000 -5000000)
+    (l -2500000 -5000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 2 path
+  (parent 0 0 "}#%#=i(")
+  (geom
+   (path
+    (m -3250000 -5750000)
+    (l -3250000 -4250000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 3 path
+  (parent 0 0 "}#&#=i(")
+  (geom
+   (path
+    (m -4000000 5000000)
+    (l -2500000 5000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 4 group
+  (parent 0 0 "}#'#=i(")
+  (doc:name "Pin 3")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "input")
+  (pin:number "3")
+  (sym:params
+   (params
+    (number "3"))))
+ (obj 47710 5 path
+  (parent 47710 4 "}###=i(")
+  (geom
+   (path
+    (m -10000000 -5000000)
+    (l -5000000 -5000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 6 text
+  (parent 47710 4 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "d8be87ffffffffff905daeffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720133")))
+ (obj 47710 7 group
+  (parent 0 0 "}#(#=i(")
+  (doc:name "Pin 2")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "input")
+  (pin:number "2")
+  (sym:params
+   (params
+    (number "2"))))
+ (obj 47710 8 path
+  (parent 47710 7 "}###=i(")
+  (geom
+   (path
+    (m -10000000 5000000)
+    (l -5000000 5000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 9 text
+  (parent 47710 7 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "d8be87ffffffffff10f4460000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720132")))
+ (obj 47710 10 group
+  (parent 0 0 "}#)#=i(")
+  (doc:name "Pin 1")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "open_collector")
+  (pin:number "1")
+  (sym:params
+   (params
+    (number "1"))))
+ (obj 47710 11 path
+  (parent 47710 10 "}###=i(")
+  (geom
+   (path
+    (m 10000000 0)
+    (l 7500000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 12 text
+  (parent 47710 10 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "68b37f0000000000d0a8faffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720131")))
+ (obj 47710 13 text
+  (parent 0 0 "}#*#=i(")
+  (doc:name "RefDes")
+  (fill 640827903)
+  (text:anchor
+   (bytes "c0c62d00000000008072a4ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300c096b102000000010b73656c662e5265664465730155")))
+ (obj 47710 14 text
+  (parent 0 0 "}#+#=i(")
+  (doc:name "Value")
+  (fill 1533771007)
+  (text:anchor
+   (bytes "c0c62d000000000000127a0000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300c096b102000000010a73656c662e56616c7565044475616c"))))

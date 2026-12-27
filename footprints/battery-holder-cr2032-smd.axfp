@@ -1,0 +1,269 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-battery-holder-cr2032-smd-fp")
+ (name "Coin cell holder CR2032 (SMD)")
+ (tag "Keystone 3034")
+ (tag "axiode-starter")
+ (category "SMD/Batteries")
+ (pad "1")
+ (pad "2")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-0000000000000000e9b6a7baa0a1ba69"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-e9b6a7baa0a1ba69-0")
+  (sym:kind "footprint")
+  (sym:name "Coin cell holder CR2032 (SMD)"))
+ (obj 22439 5 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -11250000 0))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 6 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 11250000 0))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 11 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 7)))
+ (obj 22439 12 path
+  (parent 22439 0 "}#&#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -10600000 -7200000)
+    (l -6000000 -8700000)
+    (l 6000000 -8700000)
+    (l 10600000 -7200000)
+    (l 10600000 4400000)
+    (l 8600000 7400000)
+    (l -8600000 7400000)
+    (l -10600000 4400000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 13 path
+  (parent 22439 0 "}#'#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -10710000 -8810000)
+    (l 10710000 -8810000)))
+  (pcb:width 120000))
+ (obj 22439 14 path
+  (parent 22439 0 "}#(#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -10710000 7510000)
+    (l 10710000 7510000)))
+  (pcb:width 120000))
+ (obj 22439 15 path
+  (parent 22439 0 "}#)#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -10710000 -8810000)
+    (l -10710000 -2810000)))
+  (pcb:width 120000))
+ (obj 22439 16 path
+  (parent 22439 0 "}#*#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -10710000 2810000)
+    (l -10710000 7510000)))
+  (pcb:width 120000))
+ (obj 22439 17 path
+  (parent 22439 0 "}#+#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 10710000 -8810000)
+    (l 10710000 -2810000)))
+  (pcb:width 120000))
+ (obj 22439 18 path
+  (parent 22439 0 "}#,#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 10710000 2810000)
+    (l 10710000 7510000)))
+  (pcb:width 120000))
+ (obj 22439 19 path
+  (parent 22439 0 "}#-#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -12760000 -10260000)
+    (l 12760000 -10260000)
+    (l 12760000 10260000)
+    (l -12760000 10260000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 20 text
+  (parent 22439 0 "}#.#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "000000000000000000de5effffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 21 body
+  (parent 22439 0 "}#/#Xd%")
+  (body:color 3217014783)
+  (body:height 3450000)
+  (body:kind "extruded")
+  (body:standoff 250000)
+  (doc:name "Coin cell holder CR2032 (SMD) cell")
+  (geom
+   (path
+    (m 10000000 0)
+    (l 9807853 1950903)
+    (l 9238795 3826834)
+    (l 8314696 5555702)
+    (l 7071068 7071068)
+    (l 5555702 8314696)
+    (l 3826834 9238795)
+    (l 1950903 9807853)
+    (l 0 10000000)
+    (l -1950903 9807853)
+    (l -3826834 9238795)
+    (l -5555702 8314696)
+    (l -7071068 7071068)
+    (l -8314696 5555702)
+    (l -9238795 3826834)
+    (l -9807853 1950903)
+    (l -10000000 0)
+    (l -9807853 -1950903)
+    (l -9238795 -3826834)
+    (l -8314696 -5555702)
+    (l -7071068 -7071068)
+    (l -5555702 -8314696)
+    (l -3826834 -9238795)
+    (l -1950903 -9807853)
+    (l 0 -10000000)
+    (l 1950903 -9807853)
+    (l 3826834 -9238795)
+    (l 5555702 -8314696)
+    (l 7071068 -7071068)
+    (l 8314696 -5555702)
+    (l 9238795 -3826834)
+    (l 9807853 -1950903)
+    (z))))
+ (obj 22439 22 body
+  (parent 22439 0 "}#0#Xd%")
+  (body:color 3099378431)
+  (body:height 4100000)
+  (body:kind "extruded")
+  (body:standoff 3850000)
+  (doc:name "Coin cell holder CR2032 (SMD) retainer")
+  (geom
+   (path
+    (m -10600000 -7200000)
+    (l -6000000 -8700000)
+    (l 6000000 -8700000)
+    (l 10600000 -7200000)
+    (l 10600000 4400000)
+    (l 8600000 7400000)
+    (l -8600000 7400000)
+    (l -10600000 4400000)
+    (z))))
+ (obj 22439 23 body
+  (parent 22439 0 "}#1#Xd%")
+  (body:color 3099378431)
+  (body:height 250000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Coin cell holder CR2032 (SMD) tab left")
+  (geom
+   (path
+    (m -11550000 -1500000)
+    (l -10600000 -1500000)
+    (l -10600000 1500000)
+    (l -11550000 1500000)
+    (z))))
+ (obj 22439 24 body
+  (parent 22439 0 "}#2#Xd%")
+  (body:color 3099378431)
+  (body:height 250000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Coin cell holder CR2032 (SMD) tab right")
+  (geom
+   (path
+    (m 10600000 -1500000)
+    (l 11550000 -1500000)
+    (l 11550000 1500000)
+    (l 10600000 1500000)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-e9b6a7baa0a1ba69-1")
+  (sym:kind "padstack")
+  (sym:name "smd 2.50x5.10"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1250000 -2550000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100c096b102c0c7ee04a0c21ea0c21ea0c21ea0c21e00")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1250000 -2550000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100c096b102c0c7ee04a0c21ea0c21ea0c21ea0c21e00")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1250000 -2550000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "0100c096b102c0c7ee04a0c21ea0c21ea0c21ea0c21e00")))
+ (obj 22439 7 symbol
+  (parent 0 0 "}#%#Xd%")
+  (doc:uid "000057a7-e9b6a7baa0a1ba69-2")
+  (sym:kind "padstack")
+  (sym:name "smd 4.00x4.00"))
+ (obj 22439 8 shape
+  (parent 22439 7 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -2000000 -2000000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "010080a4e80380a4e803a0c21ea0c21ea0c21ea0c21e00")))
+ (obj 22439 9 shape
+  (parent 22439 7 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -2000000 -2000000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "010080a4e80380a4e803a0c21ea0c21ea0c21ea0c21e00")))
+ (obj 22439 10 shape
+  (parent 22439 7 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -2000000 -2000000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "010080a4e80380a4e803a0c21ea0c21ea0c21ea0c21e00"))))

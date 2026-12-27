@@ -1,0 +1,20 @@
+(axpart
+ (format axpart 1)
+ (part "starter-inductor-pt")
+ (name "Inductor")
+ (tag "axiode-starter")
+ (category "Passives/Inductors")
+ (unit
+  (symbol "starter-inductor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-l-0805-fp")
+ (footprint "starter-l-0603-fp")
+ (footprint "starter-l-1206-fp")
+ (param "RefDes" "L")
+ (param "Value" "10u"))

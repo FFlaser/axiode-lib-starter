@@ -1,0 +1,34 @@
+(axpart
+ (format axpart 1)
+ (part "starter-pin-header-2x03-pt")
+ (name "Pin header 2x03, 2.54 mm")
+ (tag "axiode-starter")
+ (category "Connectors/Pin headers")
+ (unit
+  (symbol "starter-conn-2x03-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "passive")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "passive")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "passive")
+  (pads "6"))
+ (footprint "starter-pin-header-2x03-p2.54-fp")
+ (mpn "61300621121")
+ (param "Datasheet" "https://www.we-online.com/components/products/datasheet/61300621121.pdf")
+ (param "MPN" "61300621121")
+ (param "Manufacturer" "Würth Elektronik")
+ (param "RefDes" "J")
+ (param "Value" "2x03"))

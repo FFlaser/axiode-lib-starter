@@ -1,0 +1,124 @@
+(axpart
+ (format axpart 1)
+ (part "starter-esp32-devkitc-pt")
+ (name "ESP32-DevKitC")
+ (tag "axiode-starter")
+ (category "Modules/Development boards")
+ (unit
+  (symbol "starter-esp32-devkitc-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "10"
+  (kind "bidirectional")
+  (pads "10"))
+ (pin "A" "11"
+  (kind "bidirectional")
+  (pads "11"))
+ (pin "A" "12"
+  (kind "bidirectional")
+  (pads "12"))
+ (pin "A" "13"
+  (kind "bidirectional")
+  (pads "13"))
+ (pin "A" "14"
+  (kind "power_in")
+  (pads "14" "32" "38"))
+ (pin "A" "15"
+  (kind "bidirectional")
+  (pads "15"))
+ (pin "A" "16"
+  (kind "bidirectional")
+  (pads "16"))
+ (pin "A" "17"
+  (kind "bidirectional")
+  (pads "17"))
+ (pin "A" "18"
+  (kind "bidirectional")
+  (pads "18"))
+ (pin "A" "19"
+  (kind "passive")
+  (pads "19"))
+ (pin "A" "2"
+  (kind "input")
+  (pads "2"))
+ (pin "A" "20"
+  (kind "bidirectional")
+  (pads "20"))
+ (pin "A" "21"
+  (kind "bidirectional")
+  (pads "21"))
+ (pin "A" "22"
+  (kind "bidirectional")
+  (pads "22"))
+ (pin "A" "23"
+  (kind "bidirectional")
+  (pads "23"))
+ (pin "A" "24"
+  (kind "bidirectional")
+  (pads "24"))
+ (pin "A" "25"
+  (kind "bidirectional")
+  (pads "25"))
+ (pin "A" "26"
+  (kind "bidirectional")
+  (pads "26"))
+ (pin "A" "27"
+  (kind "bidirectional")
+  (pads "27"))
+ (pin "A" "28"
+  (kind "bidirectional")
+  (pads "28"))
+ (pin "A" "29"
+  (kind "bidirectional")
+  (pads "29"))
+ (pin "A" "3"
+  (kind "input")
+  (pads "3"))
+ (pin "A" "30"
+  (kind "bidirectional")
+  (pads "30"))
+ (pin "A" "31"
+  (kind "bidirectional")
+  (pads "31"))
+ (pin "A" "33"
+  (kind "bidirectional")
+  (pads "33"))
+ (pin "A" "34"
+  (kind "bidirectional")
+  (pads "34"))
+ (pin "A" "35"
+  (kind "bidirectional")
+  (pads "35"))
+ (pin "A" "36"
+  (kind "bidirectional")
+  (pads "36"))
+ (pin "A" "37"
+  (kind "bidirectional")
+  (pads "37"))
+ (pin "A" "4"
+  (kind "input")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "input")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "input")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "bidirectional")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "bidirectional")
+  (pads "8"))
+ (pin "A" "9"
+  (kind "bidirectional")
+  (pads "9"))
+ (footprint "starter-esp32-devkitc-fp")
+ (mpn "ESP32-DevKitC-32E")
+ (param "Datasheet" "https://docs.espressif.com/projects/esp-idf/en/latest/esp32/hw-reference/esp32/get-started-devkitc.html")
+ (param "MPN" "ESP32-DevKitC-32E")
+ (param "Manufacturer" "Espressif")
+ (param "RefDes" "A")
+ (param "Value" "ESP32-DevKitC"))

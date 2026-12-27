@@ -1,0 +1,2082 @@
+(axsym
+ (format axsym 1)
+ (symbol "starter-rp2040-sy")
+ (name "RP2040 (QFN-56)")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Microcontrollers")
+ (drawings "symbol"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "0000ba5e-0000000000000000be42eebc988d8017"))
+ (obj 47710 0 path
+  (parent 0 0 "}###=i(")
+  (fill 3874814719)
+  (geom
+   (path
+    (m -15000000 -72500000)
+    (l 15000000 -72500000)
+    (l 15000000 77500000)
+    (l -15000000 77500000)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 1 group
+  (parent 0 0 "}#$#=i(")
+  (doc:name "Pin 1")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "power_in")
+  (pin:name "IOVDD")
+  (pin:number "1")
+  (sym:params
+   (params
+    (name "IOVDD")
+    (number "1"))))
+ (obj 47710 2 path
+  (parent 47710 1 "}###=i(")
+  (geom
+   (path
+    (m -20000000 -70000000)
+    (l -15000000 -70000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 3 text
+  (parent 47710 1 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "5828effeffffffff508bcefbffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720131")))
+ (obj 47710 4 text
+  (parent 47710 1 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffffd4aadafbffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d6505494f564444")))
+ (obj 47710 5 group
+  (parent 0 0 "}#%#=i(")
+  (doc:name "Pin 23")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "power_in")
+  (pin:name "DVDD")
+  (pin:number "23")
+  (sym:params
+   (params
+    (name "DVDD")
+    (number "23"))))
+ (obj 47710 6 path
+  (parent 47710 5 "}###=i(")
+  (geom
+   (path
+    (m -20000000 -65000000)
+    (l -15000000 -65000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 7 text
+  (parent 47710 5 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffff90d61afcffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023233")))
+ (obj 47710 8 text
+  (parent 47710 5 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffff14f626fcffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d650444564444")))
+ (obj 47710 9 group
+  (parent 0 0 "}#&#=i(")
+  (doc:name "Pin 44")
+  (doc:role "pin")
+  (pin:kind "power_in")
+  (pin:name "VREG_VIN")
+  (pin:number "44")
+  (sym:params
+   (params
+    (name "VREG_VIN")
+    (number "44"))))
+ (obj 47710 10 path
+  (parent 47710 9 "}###=i(")
+  (geom
+   (path
+    (m -20000000 -60000000)
+    (l -15000000 -60000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 11 text
+  (parent 47710 9 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffffd02167fcffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023434")))
+ (obj 47710 12 text
+  (parent 47710 9 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffff544173fcffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d6508565245475f56494e")))
+ (obj 47710 13 group
+  (parent 0 0 "}#'#=i(")
+  (doc:name "Pin 45")
+  (doc:role "pin")
+  (pin:kind "power_out")
+  (pin:name "VREG_VOUT")
+  (pin:number "45")
+  (sym:params
+   (params
+    (name "VREG_VOUT")
+    (number "45"))))
+ (obj 47710 14 path
+  (parent 47710 13 "}###=i(")
+  (geom
+   (path
+    (m -20000000 -55000000)
+    (l -15000000 -55000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 15 text
+  (parent 47710 13 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffff106db3fcffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023435")))
+ (obj 47710 16 text
+  (parent 47710 13 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffff948cbffcffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d6509565245475f564f5554")))
+ (obj 47710 17 group
+  (parent 0 0 "}#(#=i(")
+  (doc:name "Pin 43")
+  (doc:role "pin")
+  (pin:kind "power_in")
+  (pin:name "ADC_AVDD")
+  (pin:number "43")
+  (sym:params
+   (params
+    (name "ADC_AVDD")
+    (number "43"))))
+ (obj 47710 18 path
+  (parent 47710 17 "}###=i(")
+  (geom
+   (path
+    (m -20000000 -50000000)
+    (l -15000000 -50000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 19 text
+  (parent 47710 17 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffff50b8fffcffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023433")))
+ (obj 47710 20 text
+  (parent 47710 17 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffffd4d70bfdffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65084144435f41564444")))
+ (obj 47710 21 group
+  (parent 0 0 "}#)#=i(")
+  (doc:name "Pin 48")
+  (doc:role "pin")
+  (pin:kind "power_in")
+  (pin:name "USB_VDD")
+  (pin:number "48")
+  (sym:params
+   (params
+    (name "USB_VDD")
+    (number "48"))))
+ (obj 47710 22 path
+  (parent 47710 21 "}###=i(")
+  (geom
+   (path
+    (m -20000000 -45000000)
+    (l -15000000 -45000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 23 text
+  (parent 47710 21 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffff90034cfdffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023438")))
+ (obj 47710 24 text
+  (parent 47710 21 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffff142358fdffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65075553425f564444")))
+ (obj 47710 25 group
+  (parent 0 0 "}#*#=i(")
+  (doc:name "Pin 57")
+  (doc:role "pin")
+  (pin:kind "power_in")
+  (pin:name "GND")
+  (pin:number "57")
+  (sym:params
+   (params
+    (name "GND")
+    (number "57"))))
+ (obj 47710 26 path
+  (parent 47710 25 "}###=i(")
+  (geom
+   (path
+    (m -20000000 -40000000)
+    (l -15000000 -40000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 27 text
+  (parent 47710 25 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffffd04e98fdffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023537")))
+ (obj 47710 28 text
+  (parent 47710 25 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffff546ea4fdffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d6503474e44")))
+ (obj 47710 29 group
+  (parent 0 0 "}#+#=i(")
+  (doc:name "Pin 20")
+  (doc:role "pin")
+  (pin:kind "input")
+  (pin:name "XIN")
+  (pin:number "20")
+  (sym:params
+   (params
+    (name "XIN")
+    (number "20"))))
+ (obj 47710 30 path
+  (parent 47710 29 "}###=i(")
+  (geom
+   (path
+    (m -20000000 -30000000)
+    (l -15000000 -30000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 31 text
+  (parent 47710 29 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffff50e530feffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023230")))
+ (obj 47710 32 text
+  (parent 47710 29 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffffd4043dfeffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d650358494e")))
+ (obj 47710 33 group
+  (parent 0 0 "}#,#=i(")
+  (doc:name "Pin 21")
+  (doc:role "pin")
+  (pin:kind "output")
+  (pin:name "XOUT")
+  (pin:number "21")
+  (sym:params
+   (params
+    (name "XOUT")
+    (number "21"))))
+ (obj 47710 34 path
+  (parent 47710 33 "}###=i(")
+  (geom
+   (path
+    (m -20000000 -25000000)
+    (l -15000000 -25000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 35 text
+  (parent 47710 33 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffff90307dfeffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023231")))
+ (obj 47710 36 text
+  (parent 47710 33 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffff145089feffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d6504584f5554")))
+ (obj 47710 37 group
+  (parent 0 0 "}#-#=i(")
+  (doc:name "Pin 26")
+  (doc:role "pin")
+  (pin:kind "input")
+  (pin:name "RUN")
+  (pin:number "26")
+  (sym:params
+   (params
+    (name "RUN")
+    (number "26"))))
+ (obj 47710 38 path
+  (parent 47710 37 "}###=i(")
+  (geom
+   (path
+    (m -20000000 -20000000)
+    (l -15000000 -20000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 39 text
+  (parent 47710 37 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffffd07bc9feffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023236")))
+ (obj 47710 40 text
+  (parent 47710 37 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffff549bd5feffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d650352554e")))
+ (obj 47710 41 group
+  (parent 0 0 "}#.#=i(")
+  (doc:name "Pin 19")
+  (doc:role "pin")
+  (pin:kind "input")
+  (pin:name "TESTEN")
+  (pin:number "19")
+  (sym:params
+   (params
+    (name "TESTEN")
+    (number "19"))))
+ (obj 47710 42 path
+  (parent 47710 41 "}###=i(")
+  (geom
+   (path
+    (m -20000000 -15000000)
+    (l -15000000 -15000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 43 text
+  (parent 47710 41 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffff10c715ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023139")))
+ (obj 47710 44 text
+  (parent 47710 41 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffff94e621ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d650654455354454e")))
+ (obj 47710 45 group
+  (parent 0 0 "}#/#=i(")
+  (doc:name "Pin 24")
+  (doc:role "pin")
+  (pin:kind "input")
+  (pin:name "SWCLK")
+  (pin:number "24")
+  (sym:params
+   (params
+    (name "SWCLK")
+    (number "24"))))
+ (obj 47710 46 path
+  (parent 47710 45 "}###=i(")
+  (geom
+   (path
+    (m -20000000 -10000000)
+    (l -15000000 -10000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 47 text
+  (parent 47710 45 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffff501262ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023234")))
+ (obj 47710 48 text
+  (parent 47710 45 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffffd4316effffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65055357434c4b")))
+ (obj 47710 49 group
+  (parent 0 0 "}#0#=i(")
+  (doc:name "Pin 25")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "SWDIO")
+  (pin:number "25")
+  (sym:params
+   (params
+    (name "SWDIO")
+    (number "25"))))
+ (obj 47710 50 path
+  (parent 47710 49 "}###=i(")
+  (geom
+   (path
+    (m -20000000 -5000000)
+    (l -15000000 -5000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 51 text
+  (parent 47710 49 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffff905daeffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023235")))
+ (obj 47710 52 text
+  (parent 47710 49 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffff147dbaffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d6505535744494f")))
+ (obj 47710 53 group
+  (parent 0 0 "}#1#=i(")
+  (doc:name "Pin 47")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "USB_DP")
+  (pin:number "47")
+  (sym:params
+   (params
+    (name "USB_DP")
+    (number "47"))))
+ (obj 47710 54 path
+  (parent 47710 53 "}###=i(")
+  (geom
+   (path
+    (m -20000000 5000000)
+    (l -15000000 5000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 55 text
+  (parent 47710 53 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffff10f4460000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023437")))
+ (obj 47710 56 text
+  (parent 47710 53 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffff9413530000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65065553425f4450")))
+ (obj 47710 57 group
+  (parent 0 0 "}#2#=i(")
+  (doc:name "Pin 46")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "USB_DM")
+  (pin:number "46")
+  (sym:params
+   (params
+    (name "USB_DM")
+    (number "46"))))
+ (obj 47710 58 path
+  (parent 47710 57 "}###=i(")
+  (geom
+   (path
+    (m -20000000 10000000)
+    (l -15000000 10000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 59 text
+  (parent 47710 57 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffff503f930000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023436")))
+ (obj 47710 60 text
+  (parent 47710 57 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffffd45e9f0000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65065553425f444d")))
+ (obj 47710 61 group
+  (parent 0 0 "}#3#=i(")
+  (doc:name "Pin 56")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "QSPI_SS")
+  (pin:number "56")
+  (sym:params
+   (params
+    (name "QSPI_SS")
+    (number "56"))))
+ (obj 47710 62 path
+  (parent 47710 61 "}###=i(")
+  (geom
+   (path
+    (m -20000000 20000000)
+    (l -15000000 20000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 63 text
+  (parent 47710 61 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffffd0d52b0100000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023536")))
+ (obj 47710 64 text
+  (parent 47710 61 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffff54f5370100000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d6507515350495f5353")))
+ (obj 47710 65 group
+  (parent 0 0 "}#4#=i(")
+  (doc:name "Pin 52")
+  (doc:role "pin")
+  (pin:kind "output")
+  (pin:name "QSPI_SCLK")
+  (pin:number "52")
+  (sym:params
+   (params
+    (name "QSPI_SCLK")
+    (number "52"))))
+ (obj 47710 66 path
+  (parent 47710 65 "}###=i(")
+  (geom
+   (path
+    (m -20000000 25000000)
+    (l -15000000 25000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 67 text
+  (parent 47710 65 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffff1021780100000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023532")))
+ (obj 47710 68 text
+  (parent 47710 65 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffff9440840100000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d6509515350495f53434c4b")))
+ (obj 47710 69 group
+  (parent 0 0 "}#5#=i(")
+  (doc:name "Pin 53")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "QSPI_SD0")
+  (pin:number "53")
+  (sym:params
+   (params
+    (name "QSPI_SD0")
+    (number "53"))))
+ (obj 47710 70 path
+  (parent 47710 69 "}###=i(")
+  (geom
+   (path
+    (m -20000000 30000000)
+    (l -15000000 30000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 71 text
+  (parent 47710 69 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffff506cc40100000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023533")))
+ (obj 47710 72 text
+  (parent 47710 69 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffffd48bd00100000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d6508515350495f534430")))
+ (obj 47710 73 group
+  (parent 0 0 "}#6#=i(")
+  (doc:name "Pin 55")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "QSPI_SD1")
+  (pin:number "55")
+  (sym:params
+   (params
+    (name "QSPI_SD1")
+    (number "55"))))
+ (obj 47710 74 path
+  (parent 47710 73 "}###=i(")
+  (geom
+   (path
+    (m -20000000 35000000)
+    (l -15000000 35000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 75 text
+  (parent 47710 73 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffff90b7100200000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023535")))
+ (obj 47710 76 text
+  (parent 47710 73 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffff14d71c0200000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d6508515350495f534431")))
+ (obj 47710 77 group
+  (parent 0 0 "}#7#=i(")
+  (doc:name "Pin 54")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "QSPI_SD2")
+  (pin:number "54")
+  (sym:params
+   (params
+    (name "QSPI_SD2")
+    (number "54"))))
+ (obj 47710 78 path
+  (parent 47710 77 "}###=i(")
+  (geom
+   (path
+    (m -20000000 40000000)
+    (l -15000000 40000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 79 text
+  (parent 47710 77 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffffd0025d0200000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023534")))
+ (obj 47710 80 text
+  (parent 47710 77 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffff5422690200000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d6508515350495f534432")))
+ (obj 47710 81 group
+  (parent 0 0 "}#8#=i(")
+  (doc:name "Pin 51")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "QSPI_SD3")
+  (pin:number "51")
+  (sym:params
+   (params
+    (name "QSPI_SD3")
+    (number "51"))))
+ (obj 47710 82 path
+  (parent 47710 81 "}###=i(")
+  (geom
+   (path
+    (m -20000000 45000000)
+    (l -15000000 45000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 83 text
+  (parent 47710 81 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1058e9feffffffff104ea90200000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023531")))
+ (obj 47710 84 text
+  (parent 47710 81 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60bf22ffffffffff946db50200000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d6508515350495f534433")))
+ (obj 47710 85 group
+  (parent 0 0 "}#9#=i(")
+  (doc:name "Pin 2")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO0")
+  (pin:number "2")
+  (sym:params
+   (params
+    (name "GPIO0")
+    (number "2"))))
+ (obj 47710 86 path
+  (parent 47710 85 "}###=i(")
+  (geom
+   (path
+    (m 20000000 -70000000)
+    (l 15000000 -70000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 87 text
+  (parent 47710 85 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1837050100000000508bcefbffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720132")))
+ (obj 47710 88 text
+  (parent 47710 85 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000d4aadafbffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65054750494f30")))
+ (obj 47710 89 group
+  (parent 0 0 "}#:#=i(")
+  (doc:name "Pin 3")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO1")
+  (pin:number "3")
+  (sym:params
+   (params
+    (name "GPIO1")
+    (number "3"))))
+ (obj 47710 90 path
+  (parent 47710 89 "}###=i(")
+  (geom
+   (path
+    (m 20000000 -65000000)
+    (l 15000000 -65000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 91 text
+  (parent 47710 89 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "183705010000000090d61afcffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720133")))
+ (obj 47710 92 text
+  (parent 47710 89 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd000000000014f626fcffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65054750494f31")))
+ (obj 47710 93 group
+  (parent 0 0 "}#;#=i(")
+  (doc:name "Pin 4")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO2")
+  (pin:number "4")
+  (sym:params
+   (params
+    (name "GPIO2")
+    (number "4"))))
+ (obj 47710 94 path
+  (parent 47710 93 "}###=i(")
+  (geom
+   (path
+    (m 20000000 -60000000)
+    (l 15000000 -60000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 95 text
+  (parent 47710 93 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1837050100000000d02167fcffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720134")))
+ (obj 47710 96 text
+  (parent 47710 93 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000544173fcffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65054750494f32")))
+ (obj 47710 97 group
+  (parent 0 0 "}#<#=i(")
+  (doc:name "Pin 5")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO3")
+  (pin:number "5")
+  (sym:params
+   (params
+    (name "GPIO3")
+    (number "5"))))
+ (obj 47710 98 path
+  (parent 47710 97 "}###=i(")
+  (geom
+   (path
+    (m 20000000 -55000000)
+    (l 15000000 -55000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 99 text
+  (parent 47710 97 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1837050100000000106db3fcffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720135")))
+ (obj 47710 100 text
+  (parent 47710 97 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000948cbffcffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65054750494f33")))
+ (obj 47710 101 group
+  (parent 0 0 "}#=#=i(")
+  (doc:name "Pin 6")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO4")
+  (pin:number "6")
+  (sym:params
+   (params
+    (name "GPIO4")
+    (number "6"))))
+ (obj 47710 102 path
+  (parent 47710 101 "}###=i(")
+  (geom
+   (path
+    (m 20000000 -50000000)
+    (l 15000000 -50000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 103 text
+  (parent 47710 101 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "183705010000000050b8fffcffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720136")))
+ (obj 47710 104 text
+  (parent 47710 101 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000d4d70bfdffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65054750494f34")))
+ (obj 47710 105 group
+  (parent 0 0 "}#>#=i(")
+  (doc:name "Pin 7")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO5")
+  (pin:number "7")
+  (sym:params
+   (params
+    (name "GPIO5")
+    (number "7"))))
+ (obj 47710 106 path
+  (parent 47710 105 "}###=i(")
+  (geom
+   (path
+    (m 20000000 -45000000)
+    (l 15000000 -45000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 107 text
+  (parent 47710 105 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "183705010000000090034cfdffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720137")))
+ (obj 47710 108 text
+  (parent 47710 105 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000142358fdffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65054750494f35")))
+ (obj 47710 109 group
+  (parent 0 0 "}#?#=i(")
+  (doc:name "Pin 8")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO6")
+  (pin:number "8")
+  (sym:params
+   (params
+    (name "GPIO6")
+    (number "8"))))
+ (obj 47710 110 path
+  (parent 47710 109 "}###=i(")
+  (geom
+   (path
+    (m 20000000 -40000000)
+    (l 15000000 -40000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 111 text
+  (parent 47710 109 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1837050100000000d04e98fdffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720138")))
+ (obj 47710 112 text
+  (parent 47710 109 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000546ea4fdffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65054750494f36")))
+ (obj 47710 113 group
+  (parent 0 0 "}#@#=i(")
+  (doc:name "Pin 9")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO7")
+  (pin:number "9")
+  (sym:params
+   (params
+    (name "GPIO7")
+    (number "9"))))
+ (obj 47710 114 path
+  (parent 47710 113 "}###=i(")
+  (geom
+   (path
+    (m 20000000 -35000000)
+    (l 15000000 -35000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 115 text
+  (parent 47710 113 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "1837050100000000109ae4fdffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720139")))
+ (obj 47710 116 text
+  (parent 47710 113 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd000000000094b9f0fdffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65054750494f37")))
+ (obj 47710 117 group
+  (parent 0 0 "}#A#=i(")
+  (doc:name "Pin 11")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO8")
+  (pin:number "11")
+  (sym:params
+   (params
+    (name "GPIO8")
+    (number "11"))))
+ (obj 47710 118 path
+  (parent 47710 117 "}###=i(")
+  (geom
+   (path
+    (m 20000000 -30000000)
+    (l 15000000 -30000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 119 text
+  (parent 47710 117 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff000000000050e530feffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023131")))
+ (obj 47710 120 text
+  (parent 47710 117 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000d4043dfeffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65054750494f38")))
+ (obj 47710 121 group
+  (parent 0 0 "}#B#=i(")
+  (doc:name "Pin 12")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO9")
+  (pin:number "12")
+  (sym:params
+   (params
+    (name "GPIO9")
+    (number "12"))))
+ (obj 47710 122 path
+  (parent 47710 121 "}###=i(")
+  (geom
+   (path
+    (m 20000000 -25000000)
+    (l 15000000 -25000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 123 text
+  (parent 47710 121 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff000000000090307dfeffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023132")))
+ (obj 47710 124 text
+  (parent 47710 121 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000145089feffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65054750494f39")))
+ (obj 47710 125 group
+  (parent 0 0 "}#C#=i(")
+  (doc:name "Pin 13")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO10")
+  (pin:number "13")
+  (sym:params
+   (params
+    (name "GPIO10")
+    (number "13"))))
+ (obj 47710 126 path
+  (parent 47710 125 "}###=i(")
+  (geom
+   (path
+    (m 20000000 -20000000)
+    (l 15000000 -20000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 127 text
+  (parent 47710 125 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff0000000000d07bc9feffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023133")))
+ (obj 47710 128 text
+  (parent 47710 125 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000549bd5feffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65064750494f3130")))
+ (obj 47710 129 group
+  (parent 0 0 "}#D#=i(")
+  (doc:name "Pin 14")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO11")
+  (pin:number "14")
+  (sym:params
+   (params
+    (name "GPIO11")
+    (number "14"))))
+ (obj 47710 130 path
+  (parent 47710 129 "}###=i(")
+  (geom
+   (path
+    (m 20000000 -15000000)
+    (l 15000000 -15000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 131 text
+  (parent 47710 129 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff000000000010c715ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023134")))
+ (obj 47710 132 text
+  (parent 47710 129 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd000000000094e621ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65064750494f3131")))
+ (obj 47710 133 group
+  (parent 0 0 "}#E#=i(")
+  (doc:name "Pin 15")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO12")
+  (pin:number "15")
+  (sym:params
+   (params
+    (name "GPIO12")
+    (number "15"))))
+ (obj 47710 134 path
+  (parent 47710 133 "}###=i(")
+  (geom
+   (path
+    (m 20000000 -10000000)
+    (l 15000000 -10000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 135 text
+  (parent 47710 133 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff0000000000501262ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023135")))
+ (obj 47710 136 text
+  (parent 47710 133 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000d4316effffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65064750494f3132")))
+ (obj 47710 137 group
+  (parent 0 0 "}#F#=i(")
+  (doc:name "Pin 16")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO13")
+  (pin:number "16")
+  (sym:params
+   (params
+    (name "GPIO13")
+    (number "16"))))
+ (obj 47710 138 path
+  (parent 47710 137 "}###=i(")
+  (geom
+   (path
+    (m 20000000 -5000000)
+    (l 15000000 -5000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 139 text
+  (parent 47710 137 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff0000000000905daeffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023136")))
+ (obj 47710 140 text
+  (parent 47710 137 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000147dbaffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65064750494f3133")))
+ (obj 47710 141 group
+  (parent 0 0 "}#G#=i(")
+  (doc:name "Pin 17")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO14")
+  (pin:number "17")
+  (sym:params
+   (params
+    (name "GPIO14")
+    (number "17"))))
+ (obj 47710 142 path
+  (parent 47710 141 "}###=i(")
+  (geom
+   (path
+    (m 20000000 0)
+    (l 15000000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 143 text
+  (parent 47710 141 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff0000000000d0a8faffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023137")))
+ (obj 47710 144 text
+  (parent 47710 141 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd000000000054c8060000000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65064750494f3134")))
+ (obj 47710 145 group
+  (parent 0 0 "}#H#=i(")
+  (doc:name "Pin 18")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO15")
+  (pin:number "18")
+  (sym:params
+   (params
+    (name "GPIO15")
+    (number "18"))))
+ (obj 47710 146 path
+  (parent 47710 145 "}###=i(")
+  (geom
+   (path
+    (m 20000000 5000000)
+    (l 15000000 5000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 147 text
+  (parent 47710 145 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff000000000010f4460000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023138")))
+ (obj 47710 148 text
+  (parent 47710 145 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd00000000009413530000000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65064750494f3135")))
+ (obj 47710 149 group
+  (parent 0 0 "}#I#=i(")
+  (doc:name "Pin 27")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO16")
+  (pin:number "27")
+  (sym:params
+   (params
+    (name "GPIO16")
+    (number "27"))))
+ (obj 47710 150 path
+  (parent 47710 149 "}###=i(")
+  (geom
+   (path
+    (m 20000000 10000000)
+    (l 15000000 10000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 151 text
+  (parent 47710 149 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff0000000000503f930000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023237")))
+ (obj 47710 152 text
+  (parent 47710 149 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000d45e9f0000000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65064750494f3136")))
+ (obj 47710 153 group
+  (parent 0 0 "}#J#=i(")
+  (doc:name "Pin 28")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO17")
+  (pin:number "28")
+  (sym:params
+   (params
+    (name "GPIO17")
+    (number "28"))))
+ (obj 47710 154 path
+  (parent 47710 153 "}###=i(")
+  (geom
+   (path
+    (m 20000000 15000000)
+    (l 15000000 15000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 155 text
+  (parent 47710 153 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff0000000000908adf0000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023238")))
+ (obj 47710 156 text
+  (parent 47710 153 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd000000000014aaeb0000000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65064750494f3137")))
+ (obj 47710 157 group
+  (parent 0 0 "}#K#=i(")
+  (doc:name "Pin 29")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO18")
+  (pin:number "29")
+  (sym:params
+   (params
+    (name "GPIO18")
+    (number "29"))))
+ (obj 47710 158 path
+  (parent 47710 157 "}###=i(")
+  (geom
+   (path
+    (m 20000000 20000000)
+    (l 15000000 20000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 159 text
+  (parent 47710 157 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff0000000000d0d52b0100000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023239")))
+ (obj 47710 160 text
+  (parent 47710 157 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd000000000054f5370100000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65064750494f3138")))
+ (obj 47710 161 group
+  (parent 0 0 "}#L#=i(")
+  (doc:name "Pin 30")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO19")
+  (pin:number "30")
+  (sym:params
+   (params
+    (name "GPIO19")
+    (number "30"))))
+ (obj 47710 162 path
+  (parent 47710 161 "}###=i(")
+  (geom
+   (path
+    (m 20000000 25000000)
+    (l 15000000 25000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 163 text
+  (parent 47710 161 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff00000000001021780100000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023330")))
+ (obj 47710 164 text
+  (parent 47710 161 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd00000000009440840100000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65064750494f3139")))
+ (obj 47710 165 group
+  (parent 0 0 "}#M#=i(")
+  (doc:name "Pin 31")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO20")
+  (pin:number "31")
+  (sym:params
+   (params
+    (name "GPIO20")
+    (number "31"))))
+ (obj 47710 166 path
+  (parent 47710 165 "}###=i(")
+  (geom
+   (path
+    (m 20000000 30000000)
+    (l 15000000 30000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 167 text
+  (parent 47710 165 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff0000000000506cc40100000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023331")))
+ (obj 47710 168 text
+  (parent 47710 165 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000d48bd00100000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65064750494f3230")))
+ (obj 47710 169 group
+  (parent 0 0 "}#N#=i(")
+  (doc:name "Pin 32")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO21")
+  (pin:number "32")
+  (sym:params
+   (params
+    (name "GPIO21")
+    (number "32"))))
+ (obj 47710 170 path
+  (parent 47710 169 "}###=i(")
+  (geom
+   (path
+    (m 20000000 35000000)
+    (l 15000000 35000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 171 text
+  (parent 47710 169 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff000000000090b7100200000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023332")))
+ (obj 47710 172 text
+  (parent 47710 169 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd000000000014d71c0200000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65064750494f3231")))
+ (obj 47710 173 group
+  (parent 0 0 "}#O#=i(")
+  (doc:name "Pin 34")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO22")
+  (pin:number "34")
+  (sym:params
+   (params
+    (name "GPIO22")
+    (number "34"))))
+ (obj 47710 174 path
+  (parent 47710 173 "}###=i(")
+  (geom
+   (path
+    (m 20000000 40000000)
+    (l 15000000 40000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 175 text
+  (parent 47710 173 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff0000000000d0025d0200000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023334")))
+ (obj 47710 176 text
+  (parent 47710 173 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd00000000005422690200000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65064750494f3232")))
+ (obj 47710 177 group
+  (parent 0 0 "}#P#=i(")
+  (doc:name "Pin 35")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO23")
+  (pin:number "35")
+  (sym:params
+   (params
+    (name "GPIO23")
+    (number "35"))))
+ (obj 47710 178 path
+  (parent 47710 177 "}###=i(")
+  (geom
+   (path
+    (m 20000000 45000000)
+    (l 15000000 45000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 179 text
+  (parent 47710 177 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff0000000000104ea90200000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023335")))
+ (obj 47710 180 text
+  (parent 47710 177 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000946db50200000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65064750494f3233")))
+ (obj 47710 181 group
+  (parent 0 0 "}#Q#=i(")
+  (doc:name "Pin 36")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO24")
+  (pin:number "36")
+  (sym:params
+   (params
+    (name "GPIO24")
+    (number "36"))))
+ (obj 47710 182 path
+  (parent 47710 181 "}###=i(")
+  (geom
+   (path
+    (m 20000000 50000000)
+    (l 15000000 50000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 183 text
+  (parent 47710 181 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff00000000005099f50200000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023336")))
+ (obj 47710 184 text
+  (parent 47710 181 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000d4b8010300000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65064750494f3234")))
+ (obj 47710 185 group
+  (parent 0 0 "}#R#=i(")
+  (doc:name "Pin 37")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO25")
+  (pin:number "37")
+  (sym:params
+   (params
+    (name "GPIO25")
+    (number "37"))))
+ (obj 47710 186 path
+  (parent 47710 185 "}###=i(")
+  (geom
+   (path
+    (m 20000000 55000000)
+    (l 15000000 55000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 187 text
+  (parent 47710 185 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff000000000090e4410300000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023337")))
+ (obj 47710 188 text
+  (parent 47710 185 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd000000000014044e0300000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d65064750494f3235")))
+ (obj 47710 189 group
+  (parent 0 0 "}#S#=i(")
+  (doc:name "Pin 38")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO26/ADC0")
+  (pin:number "38")
+  (sym:params
+   (params
+    (name "GPIO26/ADC0")
+    (number "38"))))
+ (obj 47710 190 path
+  (parent 47710 189 "}###=i(")
+  (geom
+   (path
+    (m 20000000 60000000)
+    (l 15000000 60000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 191 text
+  (parent 47710 189 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff0000000000d02f8e0300000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023338")))
+ (obj 47710 192 text
+  (parent 47710 189 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000544f9a0300000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d650b4750494f32362f41444330")))
+ (obj 47710 193 group
+  (parent 0 0 "}#T#=i(")
+  (doc:name "Pin 39")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO27/ADC1")
+  (pin:number "39")
+  (sym:params
+   (params
+    (name "GPIO27/ADC1")
+    (number "39"))))
+ (obj 47710 194 path
+  (parent 47710 193 "}###=i(")
+  (geom
+   (path
+    (m 20000000 65000000)
+    (l 15000000 65000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 195 text
+  (parent 47710 193 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff0000000000107bda0300000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023339")))
+ (obj 47710 196 text
+  (parent 47710 193 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000949ae60300000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d650b4750494f32372f41444331")))
+ (obj 47710 197 group
+  (parent 0 0 "}#U#=i(")
+  (doc:name "Pin 40")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO28/ADC2")
+  (pin:number "40")
+  (sym:params
+   (params
+    (name "GPIO28/ADC2")
+    (number "40"))))
+ (obj 47710 198 path
+  (parent 47710 197 "}###=i(")
+  (geom
+   (path
+    (m 20000000 70000000)
+    (l 15000000 70000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 199 text
+  (parent 47710 197 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff000000000050c6260400000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023430")))
+ (obj 47710 200 text
+  (parent 47710 197 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd0000000000d4e5320400000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d650b4750494f32382f41444332")))
+ (obj 47710 201 group
+  (parent 0 0 "}#V#=i(")
+  (doc:name "Pin 41")
+  (doc:role "pin")
+  (pin:kind "bidirectional")
+  (pin:name "GPIO29/ADC3")
+  (pin:number "41")
+  (sym:params
+   (params
+    (name "GPIO29/ADC3")
+    (number "41"))))
+ (obj 47710 202 path
+  (parent 47710 201 "}###=i(")
+  (geom
+   (path
+    (m 20000000 75000000)
+    (l 15000000 75000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 203 text
+  (parent 47710 201 "}#$#=i(")
+  (doc:name "number")
+  (fill 640827903)
+  (text:anchor
+   (bytes "d066ff00000000009011730400000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d626572023431")))
+ (obj 47710 204 text
+  (parent 47710 201 "}#%#=i(")
+  (doc:name "name")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a040dd000000000014317f0400000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 2))))
+  (text:runs
+   (bytes "03010300e0839b01000000010973656c662e6e616d650b4750494f32392f41444333")))
+ (obj 47710 205 text
+  (parent 0 0 "}#W#=i(")
+  (doc:name "RefDes")
+  (fill 640827903)
+  (text:anchor
+   (bytes "401e1bffffffffffa07a9efbffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300c096b102000000010b73656c662e5265664465730155")))
+ (obj 47710 206 text
+  (parent 0 0 "}#X#=i(")
+  (doc:name "Value")
+  (fill 1533771007)
+  (text:anchor
+   (bytes "401e1bffffffffff6097db0400000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300c096b102000000010a73656c662e56616c756506525032303430"))))

@@ -1,0 +1,172 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-crystal-smd-3225-4pin-fp")
+ (name "Crystal 3225 (3.2x2.5 mm, 4 pads)")
+ (tag "Crystal_SMD_3225-4Pin_3.2x2.5mm")
+ (tag "axiode-starter")
+ (category "SMD/Crystals")
+ (pad "1")
+ (pad "2")
+ (pad "3")
+ (pad "4")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-00000000000000009767c5361729e599"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-9767c5361729e599-0")
+  (sym:kind "footprint")
+  (sym:name "Crystal 3225 (3.2x2.5 mm, 4 pads)"))
+ (obj 22439 5 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1100000 800000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 6 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1100000 800000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 7 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1100000 -800000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 8 pad
+  (parent 22439 0 "}#&#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1100000 -800000))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 9 path
+  (parent 22439 0 "}#'#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -1600000 -1250000)
+    (l 1600000 -1250000)
+    (l 1600000 1250000)
+    (l -1200000 1250000)
+    (l -1600000 850000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 10 path
+  (parent 22439 0 "}#(#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -140000 -1360000)
+    (l 140000 -1360000)))
+  (pcb:width 120000))
+ (obj 22439 11 path
+  (parent 22439 0 "}#)#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -140000 1360000)
+    (l 140000 1360000)))
+  (pcb:width 120000))
+ (obj 22439 12 path
+  (parent 22439 0 "}#*#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2096552 1597492)
+    (c -2096552 1652721 -2141323 1697492 -2196552 1697492)
+    (c -2251780 1697492 -2296552 1652721 -2296552 1597492)
+    (c -2296552 1542264 -2251780 1497492 -2196552 1497492)
+    (c -2141323 1497492 -2096552 1542264 -2096552 1597492)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 13 path
+  (parent 22439 0 "}#+#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -2060000 -1630000)
+    (l 2060000 -1630000)
+    (l 2060000 1630000)
+    (l -2060000 1630000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 14 text
+  (parent 22439 0 "}#,#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000f08ce2ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 15 body
+  (parent 22439 0 "}#-#Xd%")
+  (body:color 4076007167)
+  (body:height 300000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Crystal_SMD_3225-4Pin_3.2x2.5mm base")
+  (geom
+   (path
+    (m -1600000 -1250000)
+    (l 1600000 -1250000)
+    (l 1600000 1250000)
+    (l -1600000 1250000)
+    (z))))
+ (obj 22439 16 body
+  (parent 22439 0 "}#.#Xd%")
+  (body:color 3099378431)
+  (body:height 800000)
+  (body:kind "extruded")
+  (body:standoff 300000)
+  (doc:name "Crystal_SMD_3225-4Pin_3.2x2.5mm lid")
+  (geom
+   (path
+    (m -1450000 -1100000)
+    (l 1450000 -1100000)
+    (l 1450000 1100000)
+    (l -1450000 1100000)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-9767c5361729e599-1")
+  (sym:kind "padstack")
+  (sym:name "smd 1.40x1.15"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -700000 -575000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "010080f3aa01e0b08c01a0c21ea0c21ea0c21ea0c21e00")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -700000 -575000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "010080f3aa01e0b08c01a0c21ea0c21ea0c21ea0c21e00")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -700000 -575000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "010080f3aa01e0b08c01a0c21ea0c21ea0c21ea0c21e00"))))

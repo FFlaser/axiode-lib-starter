@@ -1,0 +1,1828 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-tqfp-32-7x7-p0.8-fp")
+ (name "TQFP-32 (7x7 mm, pitch 0.8 mm)")
+ (tag "TQFP-32_7x7mm_P0.8mm")
+ (tag "axiode-starter")
+ (category "SMD/QFP")
+ (pad "1")
+ (pad "10")
+ (pad "11")
+ (pad "12")
+ (pad "13")
+ (pad "14")
+ (pad "15")
+ (pad "16")
+ (pad "17")
+ (pad "18")
+ (pad "19")
+ (pad "2")
+ (pad "20")
+ (pad "21")
+ (pad "22")
+ (pad "23")
+ (pad "24")
+ (pad "25")
+ (pad "26")
+ (pad "27")
+ (pad "28")
+ (pad "29")
+ (pad "3")
+ (pad "30")
+ (pad "31")
+ (pad "32")
+ (pad "4")
+ (pad "5")
+ (pad "6")
+ (pad "7")
+ (pad "8")
+ (pad "9")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-00000000000000004050d824185fe598"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-4050d824185fe598-0")
+  (sym:kind "footprint")
+  (sym:name "TQFP-32 (7x7 mm, pitch 0.8 mm)"))
+ (obj 22439 5 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -4175000 -2800000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 6 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -4175000 -2000000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 7 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -4175000 -1200000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 8 pad
+  (parent 22439 0 "}#&#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -4175000 -400000))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 9 pad
+  (parent 22439 0 "}#'#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -4175000 400000))
+  (pad:name "5")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 10 pad
+  (parent 22439 0 "}#(#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -4175000 1200000))
+  (pad:name "6")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 11 pad
+  (parent 22439 0 "}#)#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -4175000 2000000))
+  (pad:name "7")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 12 pad
+  (parent 22439 0 "}#*#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -4175000 2800000))
+  (pad:name "8")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 17 pad
+  (parent 22439 0 "}#+#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2800000 4175000))
+  (pad:name "9")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 18 pad
+  (parent 22439 0 "}#,#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2000000 4175000))
+  (pad:name "10")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 19 pad
+  (parent 22439 0 "}#-#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1200000 4175000))
+  (pad:name "11")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 20 pad
+  (parent 22439 0 "}#.#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -400000 4175000))
+  (pad:name "12")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 21 pad
+  (parent 22439 0 "}#/#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 400000 4175000))
+  (pad:name "13")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 22 pad
+  (parent 22439 0 "}#0#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1200000 4175000))
+  (pad:name "14")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 23 pad
+  (parent 22439 0 "}#1#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2000000 4175000))
+  (pad:name "15")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 24 pad
+  (parent 22439 0 "}#2#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2800000 4175000))
+  (pad:name "16")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 25 pad
+  (parent 22439 0 "}#3#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 4175000 2800000))
+  (pad:name "17")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 26 pad
+  (parent 22439 0 "}#4#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 4175000 2000000))
+  (pad:name "18")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 27 pad
+  (parent 22439 0 "}#5#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 4175000 1200000))
+  (pad:name "19")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 28 pad
+  (parent 22439 0 "}#6#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 4175000 400000))
+  (pad:name "20")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 29 pad
+  (parent 22439 0 "}#7#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 4175000 -400000))
+  (pad:name "21")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 30 pad
+  (parent 22439 0 "}#8#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 4175000 -1200000))
+  (pad:name "22")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 31 pad
+  (parent 22439 0 "}#9#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 4175000 -2000000))
+  (pad:name "23")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 32 pad
+  (parent 22439 0 "}#:#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 4175000 -2800000))
+  (pad:name "24")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 33 pad
+  (parent 22439 0 "}#;#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2800000 -4175000))
+  (pad:name "25")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 34 pad
+  (parent 22439 0 "}#<#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2000000 -4175000))
+  (pad:name "26")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 35 pad
+  (parent 22439 0 "}#=#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1200000 -4175000))
+  (pad:name "27")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 36 pad
+  (parent 22439 0 "}#>#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 400000 -4175000))
+  (pad:name "28")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 37 pad
+  (parent 22439 0 "}#?#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -400000 -4175000))
+  (pad:name "29")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 38 pad
+  (parent 22439 0 "}#@#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1200000 -4175000))
+  (pad:name "30")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 39 pad
+  (parent 22439 0 "}#A#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2000000 -4175000))
+  (pad:name "31")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 40 pad
+  (parent 22439 0 "}#B#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2800000 -4175000))
+  (pad:name "32")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 41 path
+  (parent 22439 0 "}#C#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -2500000 -3500000)
+    (l 3500000 -3500000)
+    (l 3500000 3500000)
+    (l -3500000 3500000)
+    (l -3500000 -2500000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 42 path
+  (parent 22439 0 "}#D#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3610000 -3610000)
+    (l -3335000 -3610000)))
+  (pcb:width 120000))
+ (obj 22439 43 path
+  (parent 22439 0 "}#E#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 3335000 -3610000)
+    (l 3610000 -3610000)))
+  (pcb:width 120000))
+ (obj 22439 44 path
+  (parent 22439 0 "}#F#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3610000 3610000)
+    (l -3335000 3610000)))
+  (pcb:width 120000))
+ (obj 22439 45 path
+  (parent 22439 0 "}#G#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 3335000 3610000)
+    (l 3610000 3610000)))
+  (pcb:width 120000))
+ (obj 22439 46 path
+  (parent 22439 0 "}#H#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3610000 -3610000)
+    (l -3610000 -3335000)))
+  (pcb:width 120000))
+ (obj 22439 47 path
+  (parent 22439 0 "}#I#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3610000 3335000)
+    (l -3610000 3610000)))
+  (pcb:width 120000))
+ (obj 22439 48 path
+  (parent 22439 0 "}#J#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 3610000 -3610000)
+    (l 3610000 -3335000)))
+  (pcb:width 120000))
+ (obj 22439 49 path
+  (parent 22439 0 "}#K#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 3610000 3335000)
+    (l 3610000 3610000)))
+  (pcb:width 120000))
+ (obj 22439 50 path
+  (parent 22439 0 "}#L#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -5131703 -3508687)
+    (c -5131703 -3453459 -5176475 -3408687 -5231703 -3408687)
+    (c -5286932 -3408687 -5331703 -3453459 -5331703 -3508687)
+    (c -5331703 -3563916 -5286932 -3608687 -5231703 -3608687)
+    (c -5176475 -3608687 -5131703 -3563916 -5131703 -3508687)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 51 path
+  (parent 22439 0 "}#M#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -5210000 -5210000)
+    (l 5210000 -5210000)
+    (l 5210000 5210000)
+    (l -5210000 5210000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 52 text
+  (parent 22439 0 "}#N#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "000000000000000090ecabffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 53 body
+  (parent 22439 0 "}#O#Xd%")
+  (body:color 707406591)
+  (body:height 1100000)
+  (body:kind "extruded")
+  (body:standoff 100000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm body")
+  (geom
+   (path
+    (m -3500000 -3500000)
+    (l 3500000 -3500000)
+    (l 3500000 3500000)
+    (l -3500000 3500000)
+    (z))))
+ (obj 22439 54 body
+  (parent 22439 0 "}#P#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 1 foot")
+  (geom
+   (path
+    (m -4500000 -2987500)
+    (l -3900000 -2987500)
+    (l -3900000 -2612500)
+    (l -4500000 -2612500)
+    (z))))
+ (obj 22439 55 body
+  (parent 22439 0 "}#Q#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 1 riser")
+  (geom
+   (path
+    (m -3900000 -2987500)
+    (l -3750000 -2987500)
+    (l -3750000 -2612500)
+    (l -3900000 -2612500)
+    (z))))
+ (obj 22439 56 body
+  (parent 22439 0 "}#R#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 1 shoulder")
+  (geom
+   (path
+    (m -3900000 -2987500)
+    (l -3500000 -2987500)
+    (l -3500000 -2612500)
+    (l -3900000 -2612500)
+    (z))))
+ (obj 22439 57 body
+  (parent 22439 0 "}#S#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 2 foot")
+  (geom
+   (path
+    (m -4500000 -2187500)
+    (l -3900000 -2187500)
+    (l -3900000 -1812500)
+    (l -4500000 -1812500)
+    (z))))
+ (obj 22439 58 body
+  (parent 22439 0 "}#T#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 2 riser")
+  (geom
+   (path
+    (m -3900000 -2187500)
+    (l -3750000 -2187500)
+    (l -3750000 -1812500)
+    (l -3900000 -1812500)
+    (z))))
+ (obj 22439 59 body
+  (parent 22439 0 "}#U#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 2 shoulder")
+  (geom
+   (path
+    (m -3900000 -2187500)
+    (l -3500000 -2187500)
+    (l -3500000 -1812500)
+    (l -3900000 -1812500)
+    (z))))
+ (obj 22439 60 body
+  (parent 22439 0 "}#V#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 3 foot")
+  (geom
+   (path
+    (m -4500000 -1387500)
+    (l -3900000 -1387500)
+    (l -3900000 -1012500)
+    (l -4500000 -1012500)
+    (z))))
+ (obj 22439 61 body
+  (parent 22439 0 "}#W#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 3 riser")
+  (geom
+   (path
+    (m -3900000 -1387500)
+    (l -3750000 -1387500)
+    (l -3750000 -1012500)
+    (l -3900000 -1012500)
+    (z))))
+ (obj 22439 62 body
+  (parent 22439 0 "}#X#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 3 shoulder")
+  (geom
+   (path
+    (m -3900000 -1387500)
+    (l -3500000 -1387500)
+    (l -3500000 -1012500)
+    (l -3900000 -1012500)
+    (z))))
+ (obj 22439 63 body
+  (parent 22439 0 "}#Y#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 4 foot")
+  (geom
+   (path
+    (m -4500000 -587500)
+    (l -3900000 -587500)
+    (l -3900000 -212500)
+    (l -4500000 -212500)
+    (z))))
+ (obj 22439 64 body
+  (parent 22439 0 "}#Z#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 4 riser")
+  (geom
+   (path
+    (m -3900000 -587500)
+    (l -3750000 -587500)
+    (l -3750000 -212500)
+    (l -3900000 -212500)
+    (z))))
+ (obj 22439 65 body
+  (parent 22439 0 "}#[#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 4 shoulder")
+  (geom
+   (path
+    (m -3900000 -587500)
+    (l -3500000 -587500)
+    (l -3500000 -212500)
+    (l -3900000 -212500)
+    (z))))
+ (obj 22439 66 body
+  (parent 22439 0 "}#]#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 5 foot")
+  (geom
+   (path
+    (m -4500000 212500)
+    (l -3900000 212500)
+    (l -3900000 587500)
+    (l -4500000 587500)
+    (z))))
+ (obj 22439 67 body
+  (parent 22439 0 "}#^#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 5 riser")
+  (geom
+   (path
+    (m -3900000 212500)
+    (l -3750000 212500)
+    (l -3750000 587500)
+    (l -3900000 587500)
+    (z))))
+ (obj 22439 68 body
+  (parent 22439 0 "}#_#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 5 shoulder")
+  (geom
+   (path
+    (m -3900000 212500)
+    (l -3500000 212500)
+    (l -3500000 587500)
+    (l -3900000 587500)
+    (z))))
+ (obj 22439 69 body
+  (parent 22439 0 "}#`#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 6 foot")
+  (geom
+   (path
+    (m -4500000 1012500)
+    (l -3900000 1012500)
+    (l -3900000 1387500)
+    (l -4500000 1387500)
+    (z))))
+ (obj 22439 70 body
+  (parent 22439 0 "}#a#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 6 riser")
+  (geom
+   (path
+    (m -3900000 1012500)
+    (l -3750000 1012500)
+    (l -3750000 1387500)
+    (l -3900000 1387500)
+    (z))))
+ (obj 22439 71 body
+  (parent 22439 0 "}#b#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 6 shoulder")
+  (geom
+   (path
+    (m -3900000 1012500)
+    (l -3500000 1012500)
+    (l -3500000 1387500)
+    (l -3900000 1387500)
+    (z))))
+ (obj 22439 72 body
+  (parent 22439 0 "}#c#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 7 foot")
+  (geom
+   (path
+    (m -4500000 1812500)
+    (l -3900000 1812500)
+    (l -3900000 2187500)
+    (l -4500000 2187500)
+    (z))))
+ (obj 22439 73 body
+  (parent 22439 0 "}#d#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 7 riser")
+  (geom
+   (path
+    (m -3900000 1812500)
+    (l -3750000 1812500)
+    (l -3750000 2187500)
+    (l -3900000 2187500)
+    (z))))
+ (obj 22439 74 body
+  (parent 22439 0 "}#e#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 7 shoulder")
+  (geom
+   (path
+    (m -3900000 1812500)
+    (l -3500000 1812500)
+    (l -3500000 2187500)
+    (l -3900000 2187500)
+    (z))))
+ (obj 22439 75 body
+  (parent 22439 0 "}#f#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 8 foot")
+  (geom
+   (path
+    (m -4500000 2612500)
+    (l -3900000 2612500)
+    (l -3900000 2987500)
+    (l -4500000 2987500)
+    (z))))
+ (obj 22439 76 body
+  (parent 22439 0 "}#g#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 8 riser")
+  (geom
+   (path
+    (m -3900000 2612500)
+    (l -3750000 2612500)
+    (l -3750000 2987500)
+    (l -3900000 2987500)
+    (z))))
+ (obj 22439 77 body
+  (parent 22439 0 "}#h#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 8 shoulder")
+  (geom
+   (path
+    (m -3900000 2612500)
+    (l -3500000 2612500)
+    (l -3500000 2987500)
+    (l -3900000 2987500)
+    (z))))
+ (obj 22439 78 body
+  (parent 22439 0 "}#i#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 9 foot")
+  (geom
+   (path
+    (m -2987500 3900000)
+    (l -2612500 3900000)
+    (l -2612500 4500000)
+    (l -2987500 4500000)
+    (z))))
+ (obj 22439 79 body
+  (parent 22439 0 "}#j#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 9 riser")
+  (geom
+   (path
+    (m -2987500 3750000)
+    (l -2612500 3750000)
+    (l -2612500 3900000)
+    (l -2987500 3900000)
+    (z))))
+ (obj 22439 80 body
+  (parent 22439 0 "}#k#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 9 shoulder")
+  (geom
+   (path
+    (m -2987500 3500000)
+    (l -2612500 3500000)
+    (l -2612500 3900000)
+    (l -2987500 3900000)
+    (z))))
+ (obj 22439 81 body
+  (parent 22439 0 "}#l#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 10 foot")
+  (geom
+   (path
+    (m -2187500 3900000)
+    (l -1812500 3900000)
+    (l -1812500 4500000)
+    (l -2187500 4500000)
+    (z))))
+ (obj 22439 82 body
+  (parent 22439 0 "}#m#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 10 riser")
+  (geom
+   (path
+    (m -2187500 3750000)
+    (l -1812500 3750000)
+    (l -1812500 3900000)
+    (l -2187500 3900000)
+    (z))))
+ (obj 22439 83 body
+  (parent 22439 0 "}#n#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 10 shoulder")
+  (geom
+   (path
+    (m -2187500 3500000)
+    (l -1812500 3500000)
+    (l -1812500 3900000)
+    (l -2187500 3900000)
+    (z))))
+ (obj 22439 84 body
+  (parent 22439 0 "}#o#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 11 foot")
+  (geom
+   (path
+    (m -1387500 3900000)
+    (l -1012500 3900000)
+    (l -1012500 4500000)
+    (l -1387500 4500000)
+    (z))))
+ (obj 22439 85 body
+  (parent 22439 0 "}#p#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 11 riser")
+  (geom
+   (path
+    (m -1387500 3750000)
+    (l -1012500 3750000)
+    (l -1012500 3900000)
+    (l -1387500 3900000)
+    (z))))
+ (obj 22439 86 body
+  (parent 22439 0 "}#q#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 11 shoulder")
+  (geom
+   (path
+    (m -1387500 3500000)
+    (l -1012500 3500000)
+    (l -1012500 3900000)
+    (l -1387500 3900000)
+    (z))))
+ (obj 22439 87 body
+  (parent 22439 0 "}#r#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 12 foot")
+  (geom
+   (path
+    (m -587500 3900000)
+    (l -212500 3900000)
+    (l -212500 4500000)
+    (l -587500 4500000)
+    (z))))
+ (obj 22439 88 body
+  (parent 22439 0 "}#s#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 12 riser")
+  (geom
+   (path
+    (m -587500 3750000)
+    (l -212500 3750000)
+    (l -212500 3900000)
+    (l -587500 3900000)
+    (z))))
+ (obj 22439 89 body
+  (parent 22439 0 "}#t#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 12 shoulder")
+  (geom
+   (path
+    (m -587500 3500000)
+    (l -212500 3500000)
+    (l -212500 3900000)
+    (l -587500 3900000)
+    (z))))
+ (obj 22439 90 body
+  (parent 22439 0 "}#u#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 13 foot")
+  (geom
+   (path
+    (m 212500 3900000)
+    (l 587500 3900000)
+    (l 587500 4500000)
+    (l 212500 4500000)
+    (z))))
+ (obj 22439 91 body
+  (parent 22439 0 "}#v#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 13 riser")
+  (geom
+   (path
+    (m 212500 3750000)
+    (l 587500 3750000)
+    (l 587500 3900000)
+    (l 212500 3900000)
+    (z))))
+ (obj 22439 92 body
+  (parent 22439 0 "}#w#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 13 shoulder")
+  (geom
+   (path
+    (m 212500 3500000)
+    (l 587500 3500000)
+    (l 587500 3900000)
+    (l 212500 3900000)
+    (z))))
+ (obj 22439 93 body
+  (parent 22439 0 "}#x#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 14 foot")
+  (geom
+   (path
+    (m 1012500 3900000)
+    (l 1387500 3900000)
+    (l 1387500 4500000)
+    (l 1012500 4500000)
+    (z))))
+ (obj 22439 94 body
+  (parent 22439 0 "}#y#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 14 riser")
+  (geom
+   (path
+    (m 1012500 3750000)
+    (l 1387500 3750000)
+    (l 1387500 3900000)
+    (l 1012500 3900000)
+    (z))))
+ (obj 22439 95 body
+  (parent 22439 0 "}#z#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 14 shoulder")
+  (geom
+   (path
+    (m 1012500 3500000)
+    (l 1387500 3500000)
+    (l 1387500 3900000)
+    (l 1012500 3900000)
+    (z))))
+ (obj 22439 96 body
+  (parent 22439 0 "}#{#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 15 foot")
+  (geom
+   (path
+    (m 1812500 3900000)
+    (l 2187500 3900000)
+    (l 2187500 4500000)
+    (l 1812500 4500000)
+    (z))))
+ (obj 22439 97 body
+  (parent 22439 0 "}#|#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 15 riser")
+  (geom
+   (path
+    (m 1812500 3750000)
+    (l 2187500 3750000)
+    (l 2187500 3900000)
+    (l 1812500 3900000)
+    (z))))
+ (obj 22439 98 body
+  (parent 22439 0 "}#}#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 15 shoulder")
+  (geom
+   (path
+    (m 1812500 3500000)
+    (l 2187500 3500000)
+    (l 2187500 3900000)
+    (l 1812500 3900000)
+    (z))))
+ (obj 22439 99 body
+  (parent 22439 0 "}#~#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 16 foot")
+  (geom
+   (path
+    (m 2612500 3900000)
+    (l 2987500 3900000)
+    (l 2987500 4500000)
+    (l 2612500 4500000)
+    (z))))
+ (obj 22439 100 body
+  (parent 22439 0 "}$###Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 16 riser")
+  (geom
+   (path
+    (m 2612500 3750000)
+    (l 2987500 3750000)
+    (l 2987500 3900000)
+    (l 2612500 3900000)
+    (z))))
+ (obj 22439 101 body
+  (parent 22439 0 "}$#$#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 16 shoulder")
+  (geom
+   (path
+    (m 2612500 3500000)
+    (l 2987500 3500000)
+    (l 2987500 3900000)
+    (l 2612500 3900000)
+    (z))))
+ (obj 22439 102 body
+  (parent 22439 0 "}$#%#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 17 foot")
+  (geom
+   (path
+    (m 3900000 2612500)
+    (l 4500000 2612500)
+    (l 4500000 2987500)
+    (l 3900000 2987500)
+    (z))))
+ (obj 22439 103 body
+  (parent 22439 0 "}$#&#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 17 riser")
+  (geom
+   (path
+    (m 3750000 2612500)
+    (l 3900000 2612500)
+    (l 3900000 2987500)
+    (l 3750000 2987500)
+    (z))))
+ (obj 22439 104 body
+  (parent 22439 0 "}$#'#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 17 shoulder")
+  (geom
+   (path
+    (m 3500000 2612500)
+    (l 3900000 2612500)
+    (l 3900000 2987500)
+    (l 3500000 2987500)
+    (z))))
+ (obj 22439 105 body
+  (parent 22439 0 "}$#(#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 18 foot")
+  (geom
+   (path
+    (m 3900000 1812500)
+    (l 4500000 1812500)
+    (l 4500000 2187500)
+    (l 3900000 2187500)
+    (z))))
+ (obj 22439 106 body
+  (parent 22439 0 "}$#)#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 18 riser")
+  (geom
+   (path
+    (m 3750000 1812500)
+    (l 3900000 1812500)
+    (l 3900000 2187500)
+    (l 3750000 2187500)
+    (z))))
+ (obj 22439 107 body
+  (parent 22439 0 "}$#*#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 18 shoulder")
+  (geom
+   (path
+    (m 3500000 1812500)
+    (l 3900000 1812500)
+    (l 3900000 2187500)
+    (l 3500000 2187500)
+    (z))))
+ (obj 22439 108 body
+  (parent 22439 0 "}$#+#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 19 foot")
+  (geom
+   (path
+    (m 3900000 1012500)
+    (l 4500000 1012500)
+    (l 4500000 1387500)
+    (l 3900000 1387500)
+    (z))))
+ (obj 22439 109 body
+  (parent 22439 0 "}$#,#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 19 riser")
+  (geom
+   (path
+    (m 3750000 1012500)
+    (l 3900000 1012500)
+    (l 3900000 1387500)
+    (l 3750000 1387500)
+    (z))))
+ (obj 22439 110 body
+  (parent 22439 0 "}$#-#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 19 shoulder")
+  (geom
+   (path
+    (m 3500000 1012500)
+    (l 3900000 1012500)
+    (l 3900000 1387500)
+    (l 3500000 1387500)
+    (z))))
+ (obj 22439 111 body
+  (parent 22439 0 "}$#.#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 20 foot")
+  (geom
+   (path
+    (m 3900000 212500)
+    (l 4500000 212500)
+    (l 4500000 587500)
+    (l 3900000 587500)
+    (z))))
+ (obj 22439 112 body
+  (parent 22439 0 "}$#/#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 20 riser")
+  (geom
+   (path
+    (m 3750000 212500)
+    (l 3900000 212500)
+    (l 3900000 587500)
+    (l 3750000 587500)
+    (z))))
+ (obj 22439 113 body
+  (parent 22439 0 "}$#0#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 20 shoulder")
+  (geom
+   (path
+    (m 3500000 212500)
+    (l 3900000 212500)
+    (l 3900000 587500)
+    (l 3500000 587500)
+    (z))))
+ (obj 22439 114 body
+  (parent 22439 0 "}$#1#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 21 foot")
+  (geom
+   (path
+    (m 3900000 -587500)
+    (l 4500000 -587500)
+    (l 4500000 -212500)
+    (l 3900000 -212500)
+    (z))))
+ (obj 22439 115 body
+  (parent 22439 0 "}$#2#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 21 riser")
+  (geom
+   (path
+    (m 3750000 -587500)
+    (l 3900000 -587500)
+    (l 3900000 -212500)
+    (l 3750000 -212500)
+    (z))))
+ (obj 22439 116 body
+  (parent 22439 0 "}$#3#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 21 shoulder")
+  (geom
+   (path
+    (m 3500000 -587500)
+    (l 3900000 -587500)
+    (l 3900000 -212500)
+    (l 3500000 -212500)
+    (z))))
+ (obj 22439 117 body
+  (parent 22439 0 "}$#4#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 22 foot")
+  (geom
+   (path
+    (m 3900000 -1387500)
+    (l 4500000 -1387500)
+    (l 4500000 -1012500)
+    (l 3900000 -1012500)
+    (z))))
+ (obj 22439 118 body
+  (parent 22439 0 "}$#5#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 22 riser")
+  (geom
+   (path
+    (m 3750000 -1387500)
+    (l 3900000 -1387500)
+    (l 3900000 -1012500)
+    (l 3750000 -1012500)
+    (z))))
+ (obj 22439 119 body
+  (parent 22439 0 "}$#6#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 22 shoulder")
+  (geom
+   (path
+    (m 3500000 -1387500)
+    (l 3900000 -1387500)
+    (l 3900000 -1012500)
+    (l 3500000 -1012500)
+    (z))))
+ (obj 22439 120 body
+  (parent 22439 0 "}$#7#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 23 foot")
+  (geom
+   (path
+    (m 3900000 -2187500)
+    (l 4500000 -2187500)
+    (l 4500000 -1812500)
+    (l 3900000 -1812500)
+    (z))))
+ (obj 22439 121 body
+  (parent 22439 0 "}$#8#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 23 riser")
+  (geom
+   (path
+    (m 3750000 -2187500)
+    (l 3900000 -2187500)
+    (l 3900000 -1812500)
+    (l 3750000 -1812500)
+    (z))))
+ (obj 22439 122 body
+  (parent 22439 0 "}$#9#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 23 shoulder")
+  (geom
+   (path
+    (m 3500000 -2187500)
+    (l 3900000 -2187500)
+    (l 3900000 -1812500)
+    (l 3500000 -1812500)
+    (z))))
+ (obj 22439 123 body
+  (parent 22439 0 "}$#:#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 24 foot")
+  (geom
+   (path
+    (m 3900000 -2987500)
+    (l 4500000 -2987500)
+    (l 4500000 -2612500)
+    (l 3900000 -2612500)
+    (z))))
+ (obj 22439 124 body
+  (parent 22439 0 "}$#;#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 24 riser")
+  (geom
+   (path
+    (m 3750000 -2987500)
+    (l 3900000 -2987500)
+    (l 3900000 -2612500)
+    (l 3750000 -2612500)
+    (z))))
+ (obj 22439 125 body
+  (parent 22439 0 "}$#<#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 24 shoulder")
+  (geom
+   (path
+    (m 3500000 -2987500)
+    (l 3900000 -2987500)
+    (l 3900000 -2612500)
+    (l 3500000 -2612500)
+    (z))))
+ (obj 22439 126 body
+  (parent 22439 0 "}$#=#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 25 foot")
+  (geom
+   (path
+    (m 2612500 -4500000)
+    (l 2987500 -4500000)
+    (l 2987500 -3900000)
+    (l 2612500 -3900000)
+    (z))))
+ (obj 22439 127 body
+  (parent 22439 0 "}$#>#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 25 riser")
+  (geom
+   (path
+    (m 2612500 -3900000)
+    (l 2987500 -3900000)
+    (l 2987500 -3750000)
+    (l 2612500 -3750000)
+    (z))))
+ (obj 22439 128 body
+  (parent 22439 0 "}$#?#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 25 shoulder")
+  (geom
+   (path
+    (m 2612500 -3900000)
+    (l 2987500 -3900000)
+    (l 2987500 -3500000)
+    (l 2612500 -3500000)
+    (z))))
+ (obj 22439 129 body
+  (parent 22439 0 "}$#@#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 26 foot")
+  (geom
+   (path
+    (m 1812500 -4500000)
+    (l 2187500 -4500000)
+    (l 2187500 -3900000)
+    (l 1812500 -3900000)
+    (z))))
+ (obj 22439 130 body
+  (parent 22439 0 "}$#A#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 26 riser")
+  (geom
+   (path
+    (m 1812500 -3900000)
+    (l 2187500 -3900000)
+    (l 2187500 -3750000)
+    (l 1812500 -3750000)
+    (z))))
+ (obj 22439 131 body
+  (parent 22439 0 "}$#B#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 26 shoulder")
+  (geom
+   (path
+    (m 1812500 -3900000)
+    (l 2187500 -3900000)
+    (l 2187500 -3500000)
+    (l 1812500 -3500000)
+    (z))))
+ (obj 22439 132 body
+  (parent 22439 0 "}$#C#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 27 foot")
+  (geom
+   (path
+    (m 1012500 -4500000)
+    (l 1387500 -4500000)
+    (l 1387500 -3900000)
+    (l 1012500 -3900000)
+    (z))))
+ (obj 22439 133 body
+  (parent 22439 0 "}$#D#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 27 riser")
+  (geom
+   (path
+    (m 1012500 -3900000)
+    (l 1387500 -3900000)
+    (l 1387500 -3750000)
+    (l 1012500 -3750000)
+    (z))))
+ (obj 22439 134 body
+  (parent 22439 0 "}$#E#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 27 shoulder")
+  (geom
+   (path
+    (m 1012500 -3900000)
+    (l 1387500 -3900000)
+    (l 1387500 -3500000)
+    (l 1012500 -3500000)
+    (z))))
+ (obj 22439 135 body
+  (parent 22439 0 "}$#F#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 28 foot")
+  (geom
+   (path
+    (m 212500 -4500000)
+    (l 587500 -4500000)
+    (l 587500 -3900000)
+    (l 212500 -3900000)
+    (z))))
+ (obj 22439 136 body
+  (parent 22439 0 "}$#G#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 28 riser")
+  (geom
+   (path
+    (m 212500 -3900000)
+    (l 587500 -3900000)
+    (l 587500 -3750000)
+    (l 212500 -3750000)
+    (z))))
+ (obj 22439 137 body
+  (parent 22439 0 "}$#H#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 28 shoulder")
+  (geom
+   (path
+    (m 212500 -3900000)
+    (l 587500 -3900000)
+    (l 587500 -3500000)
+    (l 212500 -3500000)
+    (z))))
+ (obj 22439 138 body
+  (parent 22439 0 "}$#I#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 29 foot")
+  (geom
+   (path
+    (m -587500 -4500000)
+    (l -212500 -4500000)
+    (l -212500 -3900000)
+    (l -587500 -3900000)
+    (z))))
+ (obj 22439 139 body
+  (parent 22439 0 "}$#J#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 29 riser")
+  (geom
+   (path
+    (m -587500 -3900000)
+    (l -212500 -3900000)
+    (l -212500 -3750000)
+    (l -587500 -3750000)
+    (z))))
+ (obj 22439 140 body
+  (parent 22439 0 "}$#K#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 29 shoulder")
+  (geom
+   (path
+    (m -587500 -3900000)
+    (l -212500 -3900000)
+    (l -212500 -3500000)
+    (l -587500 -3500000)
+    (z))))
+ (obj 22439 141 body
+  (parent 22439 0 "}$#L#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 30 foot")
+  (geom
+   (path
+    (m -1387500 -4500000)
+    (l -1012500 -4500000)
+    (l -1012500 -3900000)
+    (l -1387500 -3900000)
+    (z))))
+ (obj 22439 142 body
+  (parent 22439 0 "}$#M#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 30 riser")
+  (geom
+   (path
+    (m -1387500 -3900000)
+    (l -1012500 -3900000)
+    (l -1012500 -3750000)
+    (l -1387500 -3750000)
+    (z))))
+ (obj 22439 143 body
+  (parent 22439 0 "}$#N#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 30 shoulder")
+  (geom
+   (path
+    (m -1387500 -3900000)
+    (l -1012500 -3900000)
+    (l -1012500 -3500000)
+    (l -1387500 -3500000)
+    (z))))
+ (obj 22439 144 body
+  (parent 22439 0 "}$#O#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 31 foot")
+  (geom
+   (path
+    (m -2187500 -4500000)
+    (l -1812500 -4500000)
+    (l -1812500 -3900000)
+    (l -2187500 -3900000)
+    (z))))
+ (obj 22439 145 body
+  (parent 22439 0 "}$#P#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 31 riser")
+  (geom
+   (path
+    (m -2187500 -3900000)
+    (l -1812500 -3900000)
+    (l -1812500 -3750000)
+    (l -2187500 -3750000)
+    (z))))
+ (obj 22439 146 body
+  (parent 22439 0 "}$#Q#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 31 shoulder")
+  (geom
+   (path
+    (m -2187500 -3900000)
+    (l -1812500 -3900000)
+    (l -1812500 -3500000)
+    (l -2187500 -3500000)
+    (z))))
+ (obj 22439 147 body
+  (parent 22439 0 "}$#R#Xd%")
+  (body:color 3368600831)
+  (body:height 150000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 32 foot")
+  (geom
+   (path
+    (m -2987500 -4500000)
+    (l -2612500 -4500000)
+    (l -2612500 -3900000)
+    (l -2987500 -3900000)
+    (z))))
+ (obj 22439 148 body
+  (parent 22439 0 "}$#S#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 32 riser")
+  (geom
+   (path
+    (m -2987500 -3900000)
+    (l -2612500 -3900000)
+    (l -2612500 -3750000)
+    (l -2987500 -3750000)
+    (z))))
+ (obj 22439 149 body
+  (parent 22439 0 "}$#T#Xd%")
+  (body:color 3368600831)
+  (body:height 675000)
+  (body:kind "extruded")
+  (body:standoff 525000)
+  (doc:name "TQFP-32_7x7mm_P0.8mm pin 32 shoulder")
+  (geom
+   (path
+    (m -2987500 -3900000)
+    (l -2612500 -3900000)
+    (l -2612500 -3500000)
+    (l -2987500 -3500000)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-4050d824185fe598-1")
+  (sym:kind "padstack")
+  (sym:name "smd 1.55x0.55"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -775000 -275000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100e09abd01e09143b8e410b8e410b8e410b8e41000")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -775000 -275000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100e09abd01e09143b8e410b8e410b8e410b8e41000")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -775000 -275000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "0100e09abd01e09143b8e410b8e410b8e410b8e41000")))
+ (obj 22439 13 symbol
+  (parent 0 0 "}#%#Xd%")
+  (doc:uid "000057a7-4050d824185fe598-2")
+  (sym:kind "padstack")
+  (sym:name "smd 0.55x1.55"))
+ (obj 22439 14 shape
+  (parent 22439 13 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -275000 -775000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100e09143e09abd01b8e410b8e410b8e410b8e41000")))
+ (obj 22439 15 shape
+  (parent 22439 13 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -275000 -775000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100e09143e09abd01b8e410b8e410b8e410b8e41000")))
+ (obj 22439 16 shape
+  (parent 22439 13 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -275000 -775000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "0100e09143e09abd01b8e410b8e410b8e410b8e41000"))))

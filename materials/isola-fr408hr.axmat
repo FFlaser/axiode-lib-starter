@@ -1,0 +1,10 @@
+(axmat
+ (format axmat 1)
+ (material "starter-isola-fr408hr-mt")
+ (name "Isola FR408HR")
+ (tag "axiode-starter")
+ (tag "laminate")
+ (category "Laminates/Isola")
+ (er "3.69")
+ (df "0.0091")
+ (freq "1000000000"))

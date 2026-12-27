@@ -1,0 +1,30 @@
+(axpart
+ (format axpart 1)
+ (part "starter-relay-srd-05vdc-pt")
+ (name "Relay SRD 5 V SPDT (through-hole)")
+ (tag "axiode-starter")
+ (category "Electromechanical/Relays")
+ (unit
+  (symbol "starter-relay-srd-05vdc-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "passive")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "passive")
+  (pads "5"))
+ (footprint "starter-relay-srd-spdt-fp")
+ (mpn "SRD-05VDC-SL-C")
+ (param "MPN" "SRD-05VDC-SL-C")
+ (param "Manufacturer" "Songle")
+ (param "RefDes" "K")
+ (param "Value" "SRD-05VDC"))

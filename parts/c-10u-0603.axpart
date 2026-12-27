@@ -1,0 +1,26 @@
+(axpart
+ (format axpart 1)
+ (part "starter-c-10u-0603-pt")
+ (name "Capacitor 10 µF 10 V X5R (0603)")
+ (tag "10u")
+ (tag "10uF")
+ (tag "10µF")
+ (tag "axiode-starter")
+ (category "Passives/Capacitors")
+ (unit
+  (symbol "starter-capacitor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-c-0603-fp")
+ (mpn "CL10A106KP8NNNC")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C19702.html")
+ (param "LCSC" "C19702")
+ (param "MPN" "CL10A106KP8NNNC")
+ (param "Manufacturer" "Samsung Electro-Mechanics")
+ (param "RefDes" "C")
+ (param "Value" "10u"))

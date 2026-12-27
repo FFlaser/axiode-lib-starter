@@ -1,0 +1,10 @@
+(axmat
+ (format axmat 1)
+ (material "starter-lpi-mask-mt")
+ (name "LPI solder mask (generic)")
+ (tag "axiode-starter")
+ (tag "solder-mask")
+ (category "Materials/Solder masks")
+ (er "3.5")
+ (df "0.025")
+ (freq "1000000000"))

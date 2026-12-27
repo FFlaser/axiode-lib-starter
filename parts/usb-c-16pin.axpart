@@ -1,0 +1,43 @@
+(axpart
+ (format axpart 1)
+ (part "starter-usb-c-16pin-pt")
+ (name "USB-C receptacle 16 pins (SMD)")
+ (tag "axiode-starter")
+ (category "Connectors/USB")
+ (unit
+  (symbol "starter-usb-c-16pin-sy")
+  (letters "A"))
+ (pin "A" "A1"
+  (kind "passive")
+  (pads "A1" "A12" "B1" "B12"))
+ (pin "A" "A4"
+  (kind "passive")
+  (pads "A4" "A9" "B4" "B9"))
+ (pin "A" "A5"
+  (kind "passive")
+  (pads "A5"))
+ (pin "A" "A6"
+  (kind "passive")
+  (pads "A6" "B6"))
+ (pin "A" "A7"
+  (kind "passive")
+  (pads "A7" "B7"))
+ (pin "A" "A8"
+  (kind "passive")
+  (pads "A8"))
+ (pin "A" "B5"
+  (kind "passive")
+  (pads "B5"))
+ (pin "A" "B8"
+  (kind "passive")
+  (pads "B8"))
+ (pin "A" "S1"
+  (kind "passive")
+  (pads "S1"))
+ (footprint "starter-usb-c-16pin-smd-fp")
+ (mpn "UJ20-C-H-G-SMT-2A-P16-TR")
+ (param "Datasheet" "https://www.sameskydevices.com/product/resource/uj20-c-h-g-smt-2a-p16-tr.pdf")
+ (param "MPN" "UJ20-C-H-G-SMT-2A-P16-TR")
+ (param "Manufacturer" "Same Sky")
+ (param "RefDes" "J")
+ (param "Value" "USB-C"))

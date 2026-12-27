@@ -1,0 +1,22 @@
+(axpart
+ (format axpart 1)
+ (part "starter-resistor-pt")
+ (name "Resistor")
+ (tag "axiode-starter")
+ (category "Passives/Resistors")
+ (unit
+  (symbol "starter-resistor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-r-0603-fp")
+ (footprint "starter-r-0402-fp")
+ (footprint "starter-r-0805-fp")
+ (footprint "starter-r-1206-fp")
+ (footprint "starter-r-axial-0207-p10.16-fp")
+ (param "RefDes" "R")
+ (param "Value" "10k"))

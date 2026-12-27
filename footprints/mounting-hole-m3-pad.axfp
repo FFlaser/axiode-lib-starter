@@ -1,0 +1,82 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-mounting-hole-m3-pad-fp")
+ (name "Mounting hole M3 (plated)")
+ (tag "MountingHole_3.2mm_M3_Pad")
+ (tag "axiode-starter")
+ (category "Mechanical/Mounting holes")
+ (pad "1")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-0000000000000000e6825c42248ae696"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-e6825c42248ae696-0")
+  (sym:kind "footprint")
+  (sym:name "Mounting hole M3 (plated)"))
+ (obj 22439 7 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 8 path
+  (parent 22439 0 "}#$#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -3260000 -3260000)
+    (l 3260000 -3260000)
+    (l 3260000 3260000)
+    (l -3260000 3260000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 9 text
+  (parent 22439 0 "}#%#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000c0adc9ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-e6825c42248ae696-1")
+  (ps:drill 3200000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht round 6.00x6.00/3.20"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "010180b6dc0580b6dc050080f92b00")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "010180b6dc0580b6dc050080f92b00")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "010180b6dc0580b6dc050080f92b00")))
+ (obj 22439 5 shape
+  (parent 22439 1 "}#&#Xd%")
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "010180b6dc0580b6dc050080f92b00")))
+ (obj 22439 6 shape
+  (parent 22439 1 "}#'#Xd%")
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "010180b6dc0580b6dc050080f92b00"))))

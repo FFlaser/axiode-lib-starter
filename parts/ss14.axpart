@@ -1,0 +1,23 @@
+(axpart
+ (format axpart 1)
+ (part "starter-ss14-pt")
+ (name "SS14 (SMA)")
+ (tag "axiode-starter")
+ (category "Semiconductors/Diodes")
+ (unit
+  (symbol "starter-schottky-diode-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-d-sma-fp")
+ (mpn "SS14")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C2480.html")
+ (param "LCSC" "C2480")
+ (param "MPN" "SS14")
+ (param "Manufacturer" "MDD (Microdiode)")
+ (param "RefDes" "D")
+ (param "Value" "SS14"))

@@ -1,0 +1,64 @@
+(axpart
+ (format axpart 1)
+ (part "starter-drv8833-pt")
+ (name "DRV8833 dual H-bridge (HTSSOP-16)")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Drivers")
+ (unit
+  (symbol "starter-drv8833-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "input")
+  (pads "1"))
+ (pin "A" "10"
+  (kind "input")
+  (pads "10"))
+ (pin "A" "11"
+  (kind "passive")
+  (pads "11"))
+ (pin "A" "12"
+  (kind "power_in")
+  (pads "12"))
+ (pin "A" "13"
+  (kind "power_in")
+  (pads "13" "17"))
+ (pin "A" "14"
+  (kind "power_out")
+  (pads "14"))
+ (pin "A" "15"
+  (kind "input")
+  (pads "15"))
+ (pin "A" "16"
+  (kind "input")
+  (pads "16"))
+ (pin "A" "2"
+  (kind "output")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "output")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "output")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "passive")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "output")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "open_collector")
+  (pads "8"))
+ (pin "A" "9"
+  (kind "input")
+  (pads "9"))
+ (footprint "starter-htssop-16-4.4x5-p0.65-ep-fp")
+ (mpn "DRV8833PWPR")
+ (param "Datasheet" "https://www.ti.com/lit/ds/symlink/drv8833.pdf")
+ (param "MPN" "DRV8833PWPR")
+ (param "Manufacturer" "Texas Instruments")
+ (param "RefDes" "U")
+ (param "Value" "DRV8833"))

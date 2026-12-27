@@ -1,0 +1,75 @@
+(axpart
+ (format axpart 1)
+ (part "starter-uln2003a-pt")
+ (name "ULN2003A Darlington array")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Drivers")
+ (unit
+  (symbol "starter-uln2003a-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "input")
+  (pads "1"))
+ (pin "A" "10"
+  (kind "open_collector")
+  (pads "10"))
+ (pin "A" "11"
+  (kind "open_collector")
+  (pads "11"))
+ (pin "A" "12"
+  (kind "open_collector")
+  (pads "12"))
+ (pin "A" "13"
+  (kind "open_collector")
+  (pads "13"))
+ (pin "A" "14"
+  (kind "open_collector")
+  (pads "14"))
+ (pin "A" "15"
+  (kind "open_collector")
+  (pads "15"))
+ (pin "A" "16"
+  (kind "open_collector")
+  (pads "16"))
+ (pin "A" "2"
+  (kind "input")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "input")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "input")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "input")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "input")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "input")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "power_in")
+  (pads "8"))
+ (pin "A" "9"
+  (kind "passive")
+  (pads "9"))
+ (footprint "starter-dip-16-w7.62-fp")
+ (footprint "starter-soic-16-3.9x9.9-p1.27-fp")
+ (footprint "starter-tssop-16-4.4x5-p0.65-fp")
+ (mpn "ULN2003A")
+ (variant "starter-dip-16-w7.62-fp"
+  (mpn "ULN2003AN")
+  (lcsc "C90448"))
+ (variant "starter-soic-16-3.9x9.9-p1.27-fp"
+  (mpn "ULN2003ADR")
+  (lcsc "C7512"))
+ (variant "starter-tssop-16-4.4x5-p0.65-fp"
+  (mpn "ULN2003APWR")
+  (lcsc "C126289"))
+ (param "Datasheet" "https://www.ti.com/lit/ds/symlink/uln2003a.pdf")
+ (param "MPN" "ULN2003A")
+ (param "Manufacturer" "Texas Instruments")
+ (param "RefDes" "U")
+ (param "Value" "ULN2003A"))

@@ -1,0 +1,27 @@
+(axpart
+ (format axpart 1)
+ (part "starter-mcp1700-3.3-to92-pt")
+ (name "MCP1700-3.3 (TO-92)")
+ (tag "3.3V")
+ (tag "LDO")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Regulators")
+ (unit
+  (symbol "starter-mcp1700-3.3-to92-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "power_in")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "power_in")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "power_out")
+  (pads "3"))
+ (footprint "starter-to-92-inline-fp")
+ (mpn "MCP1700-3302E/TO")
+ (param "Datasheet" "https://www.microchip.com/en-us/product/MCP1700")
+ (param "MPN" "MCP1700-3302E/TO")
+ (param "Manufacturer" "Microchip Technology")
+ (param "RefDes" "U")
+ (param "Value" "MCP1700-3.3"))

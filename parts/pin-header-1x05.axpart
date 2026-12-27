@@ -1,0 +1,31 @@
+(axpart
+ (format axpart 1)
+ (part "starter-pin-header-1x05-pt")
+ (name "Pin header 1x05, 2.54 mm")
+ (tag "axiode-starter")
+ (category "Connectors/Pin headers")
+ (unit
+  (symbol "starter-conn-1x05-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "passive")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "passive")
+  (pads "5"))
+ (footprint "starter-pin-header-1x05-p2.54-fp")
+ (mpn "61300511121")
+ (param "Datasheet" "https://www.we-online.com/components/products/datasheet/61300511121.pdf")
+ (param "MPN" "61300511121")
+ (param "Manufacturer" "Würth Elektronik")
+ (param "RefDes" "J")
+ (param "Value" "1x05"))

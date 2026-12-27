@@ -1,0 +1,22 @@
+(axpart
+ (format axpart 1)
+ (part "starter-capacitor-pt")
+ (name "Capacitor")
+ (tag "axiode-starter")
+ (category "Passives/Capacitors")
+ (unit
+  (symbol "starter-capacitor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-c-0603-fp")
+ (footprint "starter-c-0402-fp")
+ (footprint "starter-c-0805-fp")
+ (footprint "starter-c-1206-fp")
+ (footprint "starter-c-disc-d5.0-p5.00-fp")
+ (param "RefDes" "C")
+ (param "Value" "100n"))

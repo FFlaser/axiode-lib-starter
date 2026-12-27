@@ -1,0 +1,298 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-sot-23-fp")
+ (name "SOT-23")
+ (tag "axiode-starter")
+ (category "SMD/Transistors")
+ (pad "1")
+ (pad "2")
+ (pad "3")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-00000000000000007208752a8844a31b"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-7208752a8844a31b-0")
+  (sym:kind "footprint")
+  (sym:name "SOT-23"))
+ (obj 22439 5 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -925000 -950000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 6 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -925000 950000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 7 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 925000 0))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 8 path
+  (parent 22439 0 "}#&#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -325000 -1450000)
+    (l 650000 -1450000)
+    (l 650000 1450000)
+    (l -650000 1450000)
+    (l -650000 -1125000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 9 path
+  (parent 22439 0 "}#'#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -760000 -1560000)
+    (l 760000 -1560000)))
+  (pcb:width 120000))
+ (obj 22439 10 path
+  (parent 22439 0 "}#(#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -760000 1560000)
+    (l 760000 1560000)))
+  (pcb:width 120000))
+ (obj 22439 11 path
+  (parent 22439 0 "}#)#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -760000 -390000)
+    (l -760000 390000)))
+  (pcb:width 120000))
+ (obj 22439 12 path
+  (parent 22439 0 "}#*#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 760000 -1560000)
+    (l 760000 -560000)))
+  (pcb:width 120000))
+ (obj 22439 13 path
+  (parent 22439 0 "}#+#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 760000 560000)
+    (l 760000 1560000)))
+  (pcb:width 120000))
+ (obj 22439 14 path
+  (parent 22439 0 "}#,#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1509822 -2004996)
+    (c -1509822 -1949767 -1554593 -1904996 -1609822 -1904996)
+    (c -1665050 -1904996 -1709822 -1949767 -1709822 -2004996)
+    (c -1709822 -2060224 -1665050 -2104996 -1609822 -2104996)
+    (c -1554593 -2104996 -1509822 -2060224 -1509822 -2004996)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 15 path
+  (parent 22439 0 "}#-#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -1930000 -1710000)
+    (l 1930000 -1710000)
+    (l 1930000 1710000)
+    (l -1930000 1710000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 16 text
+  (parent 22439 0 "}#.#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "00000000000000007054e1ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 17 body
+  (parent 22439 0 "}#/#Xd%")
+  (body:color 707406591)
+  (body:height 1005000)
+  (body:kind "extruded")
+  (body:standoff 55000)
+  (doc:name "SOT-23 body")
+  (geom
+   (path
+    (m -650000 -1450000)
+    (l 650000 -1450000)
+    (l 650000 1450000)
+    (l -650000 1450000)
+    (z))))
+ (obj 22439 18 body
+  (parent 22439 0 "}#0#Xd%")
+  (body:color 3368600831)
+  (body:height 140000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOT-23 pin 1 foot")
+  (geom
+   (path
+    (m -1185000 -1150000)
+    (l -685000 -1150000)
+    (l -685000 -750000)
+    (l -1185000 -750000)
+    (z))))
+ (obj 22439 19 body
+  (parent 22439 0 "}#1#Xd%")
+  (body:color 3368600831)
+  (body:height 600000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOT-23 pin 1 riser")
+  (geom
+   (path
+    (m -825000 -1150000)
+    (l -685000 -1150000)
+    (l -685000 -750000)
+    (l -825000 -750000)
+    (z))))
+ (obj 22439 20 body
+  (parent 22439 0 "}#2#Xd%")
+  (body:color 3368600831)
+  (body:height 600000)
+  (body:kind "extruded")
+  (body:standoff 460000)
+  (doc:name "SOT-23 pin 1 shoulder")
+  (geom
+   (path
+    (m -685000 -1150000)
+    (l -650000 -1150000)
+    (l -650000 -750000)
+    (l -685000 -750000)
+    (z))))
+ (obj 22439 21 body
+  (parent 22439 0 "}#3#Xd%")
+  (body:color 3368600831)
+  (body:height 140000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOT-23 pin 2 foot")
+  (geom
+   (path
+    (m -1185000 750000)
+    (l -685000 750000)
+    (l -685000 1150000)
+    (l -1185000 1150000)
+    (z))))
+ (obj 22439 22 body
+  (parent 22439 0 "}#4#Xd%")
+  (body:color 3368600831)
+  (body:height 600000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOT-23 pin 2 riser")
+  (geom
+   (path
+    (m -825000 750000)
+    (l -685000 750000)
+    (l -685000 1150000)
+    (l -825000 1150000)
+    (z))))
+ (obj 22439 23 body
+  (parent 22439 0 "}#5#Xd%")
+  (body:color 3368600831)
+  (body:height 600000)
+  (body:kind "extruded")
+  (body:standoff 460000)
+  (doc:name "SOT-23 pin 2 shoulder")
+  (geom
+   (path
+    (m -685000 750000)
+    (l -650000 750000)
+    (l -650000 1150000)
+    (l -685000 1150000)
+    (z))))
+ (obj 22439 24 body
+  (parent 22439 0 "}#6#Xd%")
+  (body:color 3368600831)
+  (body:height 140000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOT-23 pin 3 foot")
+  (geom
+   (path
+    (m 685000 -200000)
+    (l 1185000 -200000)
+    (l 1185000 200000)
+    (l 685000 200000)
+    (z))))
+ (obj 22439 25 body
+  (parent 22439 0 "}#7#Xd%")
+  (body:color 3368600831)
+  (body:height 600000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SOT-23 pin 3 riser")
+  (geom
+   (path
+    (m 685000 -200000)
+    (l 825000 -200000)
+    (l 825000 200000)
+    (l 685000 200000)
+    (z))))
+ (obj 22439 26 body
+  (parent 22439 0 "}#8#Xd%")
+  (body:color 3368600831)
+  (body:height 600000)
+  (body:kind "extruded")
+  (body:standoff 460000)
+  (doc:name "SOT-23 pin 3 shoulder")
+  (geom
+   (path
+    (m 650000 -200000)
+    (l 685000 -200000)
+    (l 685000 200000)
+    (l 650000 200000)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-7208752a8844a31b-1")
+  (sym:kind "padstack")
+  (sym:name "smd 1.50x0.60"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -750000 -300000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100c08db701809f49e0a712e0a712e0a712e0a71200")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -750000 -300000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100c08db701809f49e0a712e0a712e0a712e0a71200")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -750000 -300000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "0100c08db701809f49e0a712e0a712e0a712e0a71200"))))

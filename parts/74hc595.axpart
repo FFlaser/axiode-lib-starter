@@ -1,0 +1,75 @@
+(axpart
+ (format axpart 1)
+ (part "starter-74hc595-pt")
+ (name "74HC595 shift register")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Logic")
+ (unit
+  (symbol "starter-74hc595-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "tri_state")
+  (pads "1"))
+ (pin "A" "10"
+  (kind "input")
+  (pads "10"))
+ (pin "A" "11"
+  (kind "input")
+  (pads "11"))
+ (pin "A" "12"
+  (kind "input")
+  (pads "12"))
+ (pin "A" "13"
+  (kind "input")
+  (pads "13"))
+ (pin "A" "14"
+  (kind "input")
+  (pads "14"))
+ (pin "A" "15"
+  (kind "tri_state")
+  (pads "15"))
+ (pin "A" "16"
+  (kind "power_in")
+  (pads "16"))
+ (pin "A" "2"
+  (kind "tri_state")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "tri_state")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "tri_state")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "tri_state")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "tri_state")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "tri_state")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "power_in")
+  (pads "8"))
+ (pin "A" "9"
+  (kind "output")
+  (pads "9"))
+ (footprint "starter-dip-16-w7.62-fp")
+ (footprint "starter-soic-16-3.9x9.9-p1.27-fp")
+ (footprint "starter-tssop-16-4.4x5-p0.65-fp")
+ (mpn "SN74HC595")
+ (variant "starter-dip-16-w7.62-fp"
+  (mpn "SN74HC595N")
+  (lcsc "C78711"))
+ (variant "starter-soic-16-3.9x9.9-p1.27-fp"
+  (mpn "SN74HC595DR")
+  (lcsc "C10092"))
+ (variant "starter-tssop-16-4.4x5-p0.65-fp"
+  (mpn "SN74HC595PWR")
+  (lcsc "C273642"))
+ (param "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hc595.pdf")
+ (param "MPN" "SN74HC595")
+ (param "Manufacturer" "Texas Instruments")
+ (param "RefDes" "U")
+ (param "Value" "74HC595"))

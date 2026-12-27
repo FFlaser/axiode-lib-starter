@@ -1,0 +1,10 @@
+(axmat
+ (format axmat 1)
+ (material "starter-isola-370hr-mt")
+ (name "Isola 370HR")
+ (tag "axiode-starter")
+ (tag "laminate")
+ (category "Laminates/Isola")
+ (er "4.17")
+ (df "0.0161")
+ (freq "1000000000"))

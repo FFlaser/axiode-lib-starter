@@ -1,0 +1,25 @@
+(axpart
+ (format axpart 1)
+ (part "starter-terminal-block-1x03-pt")
+ (name "Screw terminal 3 pins, 5.08 mm")
+ (tag "axiode-starter")
+ (category "Connectors/Terminal blocks")
+ (unit
+  (symbol "starter-conn-1x03-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (footprint "starter-terminal-block-1x03-p5.08-fp")
+ (mpn "1715734")
+ (param "Datasheet" "https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-15-3-508-1715734")
+ (param "MPN" "1715734")
+ (param "Manufacturer" "Phoenix Contact")
+ (param "RefDes" "J")
+ (param "Value" "Screw 3"))

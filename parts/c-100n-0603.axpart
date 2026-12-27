@@ -1,0 +1,27 @@
+(axpart
+ (format axpart 1)
+ (part "starter-c-100n-0603-pt")
+ (name "Capacitor 100 nF 50 V X7R (0603)")
+ (tag "0.1uF")
+ (tag "0.1µF")
+ (tag "100n")
+ (tag "100nF")
+ (tag "axiode-starter")
+ (category "Passives/Capacitors")
+ (unit
+  (symbol "starter-capacitor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-c-0603-fp")
+ (mpn "CC0603KRX7R9BB104")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C14663.html")
+ (param "LCSC" "C14663")
+ (param "MPN" "CC0603KRX7R9BB104")
+ (param "Manufacturer" "YAGEO")
+ (param "RefDes" "C")
+ (param "Value" "100n"))

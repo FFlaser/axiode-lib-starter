@@ -1,0 +1,22 @@
+(axpart
+ (format axpart 1)
+ (part "starter-crystal-16mhz-hc49-pt")
+ (name "Crystal 16 MHz (HC-49/US)")
+ (tag "axiode-starter")
+ (category "Passives/Crystals")
+ (unit
+  (symbol "starter-crystal-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-crystal-hc49-us-fp")
+ (mpn "AB-16.000MHZ-B2")
+ (param "Datasheet" "https://abracon.com/Resonators/AB.pdf")
+ (param "MPN" "AB-16.000MHZ-B2")
+ (param "Manufacturer" "Abracon")
+ (param "RefDes" "Y")
+ (param "Value" "16MHz"))

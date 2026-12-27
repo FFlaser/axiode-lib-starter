@@ -1,0 +1,51 @@
+(axpart
+ (format axpart 1)
+ (part "starter-ne555-pt")
+ (name "NE555 timer")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Timers")
+ (unit
+  (symbol "starter-ne555-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "power_in")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "input")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "output")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "input")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "input")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "input")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "open_collector")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "power_in")
+  (pads "8"))
+ (footprint "starter-dip-8-w7.62-fp")
+ (footprint "starter-soic-8-3.9x4.9-p1.27-fp")
+ (footprint "starter-tssop-8-3x4.4-p0.65-fp")
+ (mpn "NE555")
+ (variant "starter-dip-8-w7.62-fp"
+  (mpn "NE555P")
+  (lcsc "C46749"))
+ (variant "starter-soic-8-3.9x4.9-p1.27-fp"
+  (mpn "NE555DR")
+  (lcsc "C7593"))
+ (variant "starter-tssop-8-3x4.4-p0.65-fp"
+  (mpn "NE555PWR")
+  (lcsc "C105643"))
+ (param "Datasheet" "https://www.ti.com/lit/ds/symlink/ne555.pdf")
+ (param "MPN" "NE555")
+ (param "Manufacturer" "Texas Instruments")
+ (param "RefDes" "U")
+ (param "Value" "NE555"))

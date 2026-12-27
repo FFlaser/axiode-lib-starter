@@ -1,0 +1,232 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-relay-srd-spdt-fp")
+ (name "Relay SRD SPDT (through-hole)")
+ (tag "SRD-05VDC-SL-C")
+ (tag "axiode-starter")
+ (category "THT/Relays")
+ (pad "1")
+ (pad "2")
+ (pad "3")
+ (pad "4")
+ (pad "5")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-0000000000000000ea50a9037c657490"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-ea50a9037c657490-0")
+  (sym:kind "footprint")
+  (sym:name "Relay SRD SPDT (through-hole)"))
+ (obj 22439 7 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -8000000 0))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 14 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -6000000 -6000000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 15 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -6000000 6000000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 16 pad
+  (parent 22439 0 "}#&#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 6200000 -6000000))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 17 pad
+  (parent 22439 0 "}#'#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 6200000 6000000))
+  (pad:name "5")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 18 path
+  (parent 22439 0 "}#(#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -9600000 -7750000)
+    (l 9600000 -7750000)
+    (l 9600000 7750000)
+    (l -9600000 7750000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 19 path
+  (parent 22439 0 "}#)#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -9710000 -7860000)
+    (l 9710000 -7860000)))
+  (pcb:width 120000))
+ (obj 22439 20 path
+  (parent 22439 0 "}#*#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -9710000 7860000)
+    (l 9710000 7860000)))
+  (pcb:width 120000))
+ (obj 22439 21 path
+  (parent 22439 0 "}#+#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -9710000 -7860000)
+    (l -9710000 7860000)))
+  (pcb:width 120000))
+ (obj 22439 22 path
+  (parent 22439 0 "}#,#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 9710000 -7860000)
+    (l 9710000 7860000)))
+  (pcb:width 120000))
+ (obj 22439 23 path
+  (parent 22439 0 "}#-#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -10047056 0)
+    (c -10047056 55228 -10091828 100000 -10147056 100000)
+    (c -10202285 100000 -10247056 55228 -10247056 0)
+    (c -10247056 -55228 -10202285 -100000 -10147056 -100000)
+    (c -10091828 -100000 -10047056 -55228 -10047056 0)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 24 path
+  (parent 22439 0 "}#.#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -9860000 -8010000)
+    (l 9860000 -8010000)
+    (l 9860000 8010000)
+    (l -9860000 8010000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 25 text
+  (parent 22439 0 "}#/#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000103381ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 26 body
+  (parent 22439 0 "}#0#Xd%")
+  (body:color 779077887)
+  (body:height 15800000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Relay SRD SPDT (through-hole) housing")
+  (geom
+   (path
+    (m -9600000 -7750000)
+    (l 9600000 -7750000)
+    (l 9600000 7750000)
+    (l -9600000 7750000)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-ea50a9037c657490-1")
+  (ps:drill 1300000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht square 2.40x2.40/1.30"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1200000 -1200000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "010080fca40280fca4020000000000")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1200000 -1200000))
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "010080fca40280fca4020000000000")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1200000 -1200000))
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "010080fca40280fca4020000000000")))
+ (obj 22439 5 shape
+  (parent 22439 1 "}#&#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1200000 -1200000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "010080fca40280fca4020000000000")))
+ (obj 22439 6 shape
+  (parent 22439 1 "}#'#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1200000 -1200000))
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "010080fca40280fca4020000000000")))
+ (obj 22439 8 symbol
+  (parent 0 0 "}#%#Xd%")
+  (doc:uid "000057a7-ea50a9037c657490-2")
+  (ps:drill 1300000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht round 2.40x2.40/1.30"))
+ (obj 22439 9 shape
+  (parent 22439 8 "}###Xd%")
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "010180fca40280fca4020080f92b00")))
+ (obj 22439 10 shape
+  (parent 22439 8 "}#$#Xd%")
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "010180fca40280fca4020080f92b00")))
+ (obj 22439 11 shape
+  (parent 22439 8 "}#%#Xd%")
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "010180fca40280fca4020080f92b00")))
+ (obj 22439 12 shape
+  (parent 22439 8 "}#&#Xd%")
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "010180fca40280fca4020080f92b00")))
+ (obj 22439 13 shape
+  (parent 22439 8 "}#'#Xd%")
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "010180fca40280fca4020080f92b00"))))

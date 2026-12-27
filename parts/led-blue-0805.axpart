@@ -1,0 +1,24 @@
+(axpart
+ (format axpart 1)
+ (part "starter-led-blue-0805-pt")
+ (name "LED blue (0805)")
+ (tag "JLCPCB extended")
+ (tag "axiode-starter")
+ (category "Semiconductors/LEDs")
+ (unit
+  (symbol "starter-led-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-led-0805-fp")
+ (mpn "KT-0805B")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C2293.html")
+ (param "LCSC" "C2293")
+ (param "MPN" "KT-0805B")
+ (param "Manufacturer" "Hubei KENTO")
+ (param "RefDes" "D")
+ (param "Value" "Blue"))

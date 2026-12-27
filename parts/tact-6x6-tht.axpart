@@ -1,0 +1,24 @@
+(axpart
+ (format axpart 1)
+ (part "starter-tact-6x6-tht-pt")
+ (name "Tactile switch 6x6 mm (through-hole)")
+ (tag "axiode-starter")
+ (tag "button")
+ (tag "push button")
+ (category "Electromechanical/Switches")
+ (unit
+  (symbol "starter-tact-6x6-tht-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1" "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3" "4"))
+ (footprint "starter-sw-push-6x6-tht-fp")
+ (mpn "B3F-1000")
+ (param "Datasheet" "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3f.pdf")
+ (param "MPN" "B3F-1000")
+ (param "Manufacturer" "Omron")
+ (param "RefDes" "SW")
+ (param "Value" "Button"))

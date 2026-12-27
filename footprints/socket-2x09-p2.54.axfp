@@ -1,0 +1,324 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-socket-2x09-p2.54-fp")
+ (name "Socket 2x09, 2.54 mm")
+ (tag "axiode-starter")
+ (category "THT/Sockets")
+ (pad "1")
+ (pad "10")
+ (pad "11")
+ (pad "12")
+ (pad "13")
+ (pad "14")
+ (pad "15")
+ (pad "16")
+ (pad "17")
+ (pad "18")
+ (pad "2")
+ (pad "3")
+ (pad "4")
+ (pad "5")
+ (pad "6")
+ (pad "7")
+ (pad "8")
+ (pad "9")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-0000000000000000fb91d870a8f8921e"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-fb91d870a8f8921e-0")
+  (sym:kind "footprint")
+  (sym:name "Socket 2x09, 2.54 mm"))
+ (obj 22439 7 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1270000 -10160000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 14 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1270000 -10160000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 15 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1270000 -7620000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 16 pad
+  (parent 22439 0 "}#&#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1270000 -7620000))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 17 pad
+  (parent 22439 0 "}#'#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1270000 -5080000))
+  (pad:name "5")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 18 pad
+  (parent 22439 0 "}#(#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1270000 -5080000))
+  (pad:name "6")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 19 pad
+  (parent 22439 0 "}#)#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1270000 -2540000))
+  (pad:name "7")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 20 pad
+  (parent 22439 0 "}#*#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1270000 -2540000))
+  (pad:name "8")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 21 pad
+  (parent 22439 0 "}#+#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1270000 0))
+  (pad:name "9")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 22 pad
+  (parent 22439 0 "}#,#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1270000 0))
+  (pad:name "10")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 23 pad
+  (parent 22439 0 "}#-#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1270000 2540000))
+  (pad:name "11")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 24 pad
+  (parent 22439 0 "}#.#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1270000 2540000))
+  (pad:name "12")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 25 pad
+  (parent 22439 0 "}#/#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1270000 5080000))
+  (pad:name "13")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 26 pad
+  (parent 22439 0 "}#0#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1270000 5080000))
+  (pad:name "14")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 27 pad
+  (parent 22439 0 "}#1#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1270000 7620000))
+  (pad:name "15")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 28 pad
+  (parent 22439 0 "}#2#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1270000 7620000))
+  (pad:name "16")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 29 pad
+  (parent 22439 0 "}#3#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1270000 10160000))
+  (pad:name "17")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 30 pad
+  (parent 22439 0 "}#4#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1270000 10160000))
+  (pad:name "18")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 31 path
+  (parent 22439 0 "}#5#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -1905000 -11430000)
+    (l 2540000 -11430000)
+    (l 2540000 11430000)
+    (l -2540000 11430000)
+    (l -2540000 -10795000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 32 path
+  (parent 22439 0 "}#6#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2600000 -11490000)
+    (l 2600000 -11490000)
+    (l 2600000 11490000)
+    (l -2600000 11490000)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 33 path
+  (parent 22439 0 "}#7#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2930000 -11010000)
+    (l -2930000 -9310000)))
+  (pcb:width 120000))
+ (obj 22439 34 path
+  (parent 22439 0 "}#8#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -2800000 -11690000)
+    (l 2800000 -11690000)
+    (l 2800000 11690000)
+    (l -2800000 11690000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 35 text
+  (parent 22439 0 "}#9#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000100c49ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 36 body
+  (parent 22439 0 "}#:#Xd%")
+  (body:color 724249599)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Socket 2x09, 2.54 mm housing")
+  (geom
+   (path
+    (m -2540000 -11430000)
+    (l 2540000 -11430000)
+    (l 2540000 11430000)
+    (l -2540000 11430000)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-fb91d870a8f8921e-1")
+  (ps:drill 1000000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht square 1.70x1.70/1.00"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -850000 -850000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100c0c2cf01c0c2cf010000000000")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -850000 -850000))
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "0100c0c2cf01c0c2cf010000000000")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -850000 -850000))
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "0100c0c2cf01c0c2cf010000000000")))
+ (obj 22439 5 shape
+  (parent 22439 1 "}#&#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -850000 -850000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100c0c2cf01c0c2cf010000000000")))
+ (obj 22439 6 shape
+  (parent 22439 1 "}#'#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -850000 -850000))
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "0100c0c2cf01c0c2cf010000000000")))
+ (obj 22439 8 symbol
+  (parent 0 0 "}#%#Xd%")
+  (doc:uid "000057a7-fb91d870a8f8921e-2")
+  (ps:drill 1000000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht round 1.70x1.70/1.00"))
+ (obj 22439 9 shape
+  (parent 22439 8 "}###Xd%")
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0101c0c2cf01c0c2cf010080f92b00")))
+ (obj 22439 10 shape
+  (parent 22439 8 "}#$#Xd%")
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "0101c0c2cf01c0c2cf010080f92b00")))
+ (obj 22439 11 shape
+  (parent 22439 8 "}#%#Xd%")
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "0101c0c2cf01c0c2cf010080f92b00")))
+ (obj 22439 12 shape
+  (parent 22439 8 "}#&#Xd%")
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0101c0c2cf01c0c2cf010080f92b00")))
+ (obj 22439 13 shape
+  (parent 22439 8 "}#'#Xd%")
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "0101c0c2cf01c0c2cf010080f92b00"))))

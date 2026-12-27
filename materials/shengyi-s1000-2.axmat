@@ -1,0 +1,10 @@
+(axmat
+ (format axmat 1)
+ (material "starter-shengyi-s1000-2-mt")
+ (name "Shengyi S1000-2")
+ (tag "axiode-starter")
+ (tag "laminate")
+ (category "Laminates/Shengyi")
+ (er "4.8")
+ (df "0.013")
+ (freq "1000000"))

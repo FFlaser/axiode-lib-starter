@@ -1,0 +1,27 @@
+(axpart
+ (format axpart 1)
+ (part "starter-r-3k3-0603-pt")
+ (name "Resistor 3.3 kΩ 1% (0603)")
+ (tag "3.3kΩ")
+ (tag "3300Ω")
+ (tag "3k3")
+ (tag "axiode-starter")
+ (tag "ohm")
+ (category "Passives/Resistors")
+ (unit
+  (symbol "starter-resistor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-r-0603-fp")
+ (mpn "0603WAF3301T5E")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C22978.html")
+ (param "LCSC" "C22978")
+ (param "MPN" "0603WAF3301T5E")
+ (param "Manufacturer" "UNI-ROYAL (Uniroyal Elec)")
+ (param "RefDes" "R")
+ (param "Value" "3k3"))

@@ -1,0 +1,564 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-esop-8-3.9x4.9-p1.27-ep-fp")
+ (name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad)")
+ (tag "SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.71x3.4mm")
+ (tag "axiode-starter")
+ (category "SMD/SOIC")
+ (pad "1")
+ (pad "2")
+ (pad "3")
+ (pad "4")
+ (pad "5")
+ (pad "6")
+ (pad "7")
+ (pad "8")
+ (pad "9")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-0000000000000000bc948f56ada78ab8"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-bc948f56ada78ab8-0")
+  (sym:kind "footprint")
+  (sym:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad)"))
+ (obj 22439 5 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2700000 -1905000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 6 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2700000 -635000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 7 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2700000 635000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 8 pad
+  (parent 22439 0 "}#&#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2700000 1905000))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 9 pad
+  (parent 22439 0 "}#'#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2700000 1905000))
+  (pad:name "5")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 10 pad
+  (parent 22439 0 "}#(#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2700000 635000))
+  (pad:name "6")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 11 pad
+  (parent 22439 0 "}#)#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2700000 -635000))
+  (pad:name "7")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 12 pad
+  (parent 22439 0 "}#*#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2700000 -1905000))
+  (pad:name "8")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 17 pad
+  (parent 22439 0 "}#+#Xd%")
+  (doc:role "pad")
+  (pad:name "9")
+  (pcb:fab "heatsink")
+  (pcb:stack
+   (ref 22439 13)))
+ (obj 22439 18 path
+  (parent 22439 0 "}#,#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -975000 -2450000)
+    (l 1950000 -2450000)
+    (l 1950000 2450000)
+    (l -1950000 2450000)
+    (l -1950000 -1475000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 19 path
+  (parent 22439 0 "}#-#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2060000 -2560000)
+    (l 2060000 -2560000)))
+  (pcb:width 120000))
+ (obj 22439 20 path
+  (parent 22439 0 "}#.#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2060000 2560000)
+    (l 2060000 2560000)))
+  (pcb:width 120000))
+ (obj 22439 21 path
+  (parent 22439 0 "}#/#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3646728 -2643525)
+    (c -3646728 -2588297 -3691500 -2543525 -3746728 -2543525)
+    (c -3801957 -2543525 -3846728 -2588297 -3846728 -2643525)
+    (c -3846728 -2698754 -3801957 -2743525 -3746728 -2743525)
+    (c -3691500 -2743525 -3646728 -2698754 -3646728 -2643525)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 22 path
+  (parent 22439 0 "}#0#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -3730000 -2710000)
+    (l 3730000 -2710000)
+    (l 3730000 2710000)
+    (l -3730000 2710000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 23 text
+  (parent 22439 0 "}#1#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "00000000000000003012d2ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 24 body
+  (parent 22439 0 "}#2#Xd%")
+  (body:color 707406591)
+  (body:height 1550000)
+  (body:kind "extruded")
+  (body:standoff 175000)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) body")
+  (geom
+   (path
+    (m -1950000 -2450000)
+    (l 1950000 -2450000)
+    (l 1950000 2450000)
+    (l -1950000 2450000)
+    (z))))
+ (obj 22439 25 body
+  (parent 22439 0 "}#3#Xd%")
+  (body:color 3368600831)
+  (body:height 210000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 1 foot")
+  (geom
+   (path
+    (m -3000000 -2110000)
+    (l -2165000 -2110000)
+    (l -2165000 -1700000)
+    (l -3000000 -1700000)
+    (z))))
+ (obj 22439 26 body
+  (parent 22439 0 "}#4#Xd%")
+  (body:color 3368600831)
+  (body:height 967500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 1 riser")
+  (geom
+   (path
+    (m -2375000 -2110000)
+    (l -2165000 -2110000)
+    (l -2165000 -1700000)
+    (l -2375000 -1700000)
+    (z))))
+ (obj 22439 27 body
+  (parent 22439 0 "}#5#Xd%")
+  (body:color 3368600831)
+  (body:height 967500)
+  (body:kind "extruded")
+  (body:standoff 757500)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 1 shoulder")
+  (geom
+   (path
+    (m -2165000 -2110000)
+    (l -1950000 -2110000)
+    (l -1950000 -1700000)
+    (l -2165000 -1700000)
+    (z))))
+ (obj 22439 28 body
+  (parent 22439 0 "}#6#Xd%")
+  (body:color 3368600831)
+  (body:height 210000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 2 foot")
+  (geom
+   (path
+    (m -3000000 -840000)
+    (l -2165000 -840000)
+    (l -2165000 -430000)
+    (l -3000000 -430000)
+    (z))))
+ (obj 22439 29 body
+  (parent 22439 0 "}#7#Xd%")
+  (body:color 3368600831)
+  (body:height 967500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 2 riser")
+  (geom
+   (path
+    (m -2375000 -840000)
+    (l -2165000 -840000)
+    (l -2165000 -430000)
+    (l -2375000 -430000)
+    (z))))
+ (obj 22439 30 body
+  (parent 22439 0 "}#8#Xd%")
+  (body:color 3368600831)
+  (body:height 967500)
+  (body:kind "extruded")
+  (body:standoff 757500)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 2 shoulder")
+  (geom
+   (path
+    (m -2165000 -840000)
+    (l -1950000 -840000)
+    (l -1950000 -430000)
+    (l -2165000 -430000)
+    (z))))
+ (obj 22439 31 body
+  (parent 22439 0 "}#9#Xd%")
+  (body:color 3368600831)
+  (body:height 210000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 3 foot")
+  (geom
+   (path
+    (m -3000000 430000)
+    (l -2165000 430000)
+    (l -2165000 840000)
+    (l -3000000 840000)
+    (z))))
+ (obj 22439 32 body
+  (parent 22439 0 "}#:#Xd%")
+  (body:color 3368600831)
+  (body:height 967500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 3 riser")
+  (geom
+   (path
+    (m -2375000 430000)
+    (l -2165000 430000)
+    (l -2165000 840000)
+    (l -2375000 840000)
+    (z))))
+ (obj 22439 33 body
+  (parent 22439 0 "}#;#Xd%")
+  (body:color 3368600831)
+  (body:height 967500)
+  (body:kind "extruded")
+  (body:standoff 757500)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 3 shoulder")
+  (geom
+   (path
+    (m -2165000 430000)
+    (l -1950000 430000)
+    (l -1950000 840000)
+    (l -2165000 840000)
+    (z))))
+ (obj 22439 34 body
+  (parent 22439 0 "}#<#Xd%")
+  (body:color 3368600831)
+  (body:height 210000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 4 foot")
+  (geom
+   (path
+    (m -3000000 1700000)
+    (l -2165000 1700000)
+    (l -2165000 2110000)
+    (l -3000000 2110000)
+    (z))))
+ (obj 22439 35 body
+  (parent 22439 0 "}#=#Xd%")
+  (body:color 3368600831)
+  (body:height 967500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 4 riser")
+  (geom
+   (path
+    (m -2375000 1700000)
+    (l -2165000 1700000)
+    (l -2165000 2110000)
+    (l -2375000 2110000)
+    (z))))
+ (obj 22439 36 body
+  (parent 22439 0 "}#>#Xd%")
+  (body:color 3368600831)
+  (body:height 967500)
+  (body:kind "extruded")
+  (body:standoff 757500)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 4 shoulder")
+  (geom
+   (path
+    (m -2165000 1700000)
+    (l -1950000 1700000)
+    (l -1950000 2110000)
+    (l -2165000 2110000)
+    (z))))
+ (obj 22439 37 body
+  (parent 22439 0 "}#?#Xd%")
+  (body:color 3368600831)
+  (body:height 210000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 5 foot")
+  (geom
+   (path
+    (m 2165000 1700000)
+    (l 3000000 1700000)
+    (l 3000000 2110000)
+    (l 2165000 2110000)
+    (z))))
+ (obj 22439 38 body
+  (parent 22439 0 "}#@#Xd%")
+  (body:color 3368600831)
+  (body:height 967500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 5 riser")
+  (geom
+   (path
+    (m 2165000 1700000)
+    (l 2375000 1700000)
+    (l 2375000 2110000)
+    (l 2165000 2110000)
+    (z))))
+ (obj 22439 39 body
+  (parent 22439 0 "}#A#Xd%")
+  (body:color 3368600831)
+  (body:height 967500)
+  (body:kind "extruded")
+  (body:standoff 757500)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 5 shoulder")
+  (geom
+   (path
+    (m 1950000 1700000)
+    (l 2165000 1700000)
+    (l 2165000 2110000)
+    (l 1950000 2110000)
+    (z))))
+ (obj 22439 40 body
+  (parent 22439 0 "}#B#Xd%")
+  (body:color 3368600831)
+  (body:height 210000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 6 foot")
+  (geom
+   (path
+    (m 2165000 430000)
+    (l 3000000 430000)
+    (l 3000000 840000)
+    (l 2165000 840000)
+    (z))))
+ (obj 22439 41 body
+  (parent 22439 0 "}#C#Xd%")
+  (body:color 3368600831)
+  (body:height 967500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 6 riser")
+  (geom
+   (path
+    (m 2165000 430000)
+    (l 2375000 430000)
+    (l 2375000 840000)
+    (l 2165000 840000)
+    (z))))
+ (obj 22439 42 body
+  (parent 22439 0 "}#D#Xd%")
+  (body:color 3368600831)
+  (body:height 967500)
+  (body:kind "extruded")
+  (body:standoff 757500)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 6 shoulder")
+  (geom
+   (path
+    (m 1950000 430000)
+    (l 2165000 430000)
+    (l 2165000 840000)
+    (l 1950000 840000)
+    (z))))
+ (obj 22439 43 body
+  (parent 22439 0 "}#E#Xd%")
+  (body:color 3368600831)
+  (body:height 210000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 7 foot")
+  (geom
+   (path
+    (m 2165000 -840000)
+    (l 3000000 -840000)
+    (l 3000000 -430000)
+    (l 2165000 -430000)
+    (z))))
+ (obj 22439 44 body
+  (parent 22439 0 "}#F#Xd%")
+  (body:color 3368600831)
+  (body:height 967500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 7 riser")
+  (geom
+   (path
+    (m 2165000 -840000)
+    (l 2375000 -840000)
+    (l 2375000 -430000)
+    (l 2165000 -430000)
+    (z))))
+ (obj 22439 45 body
+  (parent 22439 0 "}#G#Xd%")
+  (body:color 3368600831)
+  (body:height 967500)
+  (body:kind "extruded")
+  (body:standoff 757500)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 7 shoulder")
+  (geom
+   (path
+    (m 1950000 -840000)
+    (l 2165000 -840000)
+    (l 2165000 -430000)
+    (l 1950000 -430000)
+    (z))))
+ (obj 22439 46 body
+  (parent 22439 0 "}#H#Xd%")
+  (body:color 3368600831)
+  (body:height 210000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 8 foot")
+  (geom
+   (path
+    (m 2165000 -2110000)
+    (l 3000000 -2110000)
+    (l 3000000 -1700000)
+    (l 2165000 -1700000)
+    (z))))
+ (obj 22439 47 body
+  (parent 22439 0 "}#I#Xd%")
+  (body:color 3368600831)
+  (body:height 967500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 8 riser")
+  (geom
+   (path
+    (m 2165000 -2110000)
+    (l 2375000 -2110000)
+    (l 2375000 -1700000)
+    (l 2165000 -1700000)
+    (z))))
+ (obj 22439 48 body
+  (parent 22439 0 "}#J#Xd%")
+  (body:color 3368600831)
+  (body:height 967500)
+  (body:kind "extruded")
+  (body:standoff 757500)
+  (doc:name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad) pin 8 shoulder")
+  (geom
+   (path
+    (m 1950000 -2110000)
+    (l 2165000 -2110000)
+    (l 2165000 -1700000)
+    (l 1950000 -1700000)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-bc948f56ada78ab8-1")
+  (sym:kind "padstack")
+  (sym:name "smd 1.55x0.60"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -775000 -300000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100e09abd01809f49e0a712e0a712e0a712e0a71200")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -775000 -300000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100e09abd01809f49e0a712e0a712e0a712e0a71200")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -775000 -300000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "0100e09abd01809f49e0a712e0a712e0a712e0a71200")))
+ (obj 22439 13 symbol
+  (parent 0 0 "}#%#Xd%")
+  (doc:uid "000057a7-bc948f56ada78ab8-2")
+  (sym:kind "padstack")
+  (sym:name "ep 2.71x3.40"))
+ (obj 22439 14 shape
+  (parent 22439 13 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1355000 -1700000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100e0e7ca0280859f030000000000")))
+ (obj 22439 15 shape
+  (parent 22439 13 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1355000 -1700000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100e0e7ca0280859f030000000000")))
+ (obj 22439 16 shape
+  (parent 22439 13 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -948500 -1190000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "0100d0c8e701c0c3a2020000000000"))))

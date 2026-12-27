@@ -1,0 +1,46 @@
+(axpart
+ (format axpart 1)
+ (part "starter-pin-header-2x05-pt")
+ (name "Pin header 2x05, 2.54 mm")
+ (tag "axiode-starter")
+ (category "Connectors/Pin headers")
+ (unit
+  (symbol "starter-conn-2x05-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "10"
+  (kind "passive")
+  (pads "10"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "passive")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "passive")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "passive")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "passive")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "passive")
+  (pads "8"))
+ (pin "A" "9"
+  (kind "passive")
+  (pads "9"))
+ (footprint "starter-pin-header-2x05-p2.54-fp")
+ (mpn "61301021121")
+ (param "Datasheet" "https://www.we-online.com/components/products/datasheet/61301021121.pdf")
+ (param "MPN" "61301021121")
+ (param "Manufacturer" "Würth Elektronik")
+ (param "RefDes" "J")
+ (param "Value" "2x05"))

@@ -1,0 +1,19 @@
+(axpart
+ (format axpart 1)
+ (part "starter-socket-1x01-pt")
+ (name "Socket 1x01, 2.54 mm")
+ (tag "axiode-starter")
+ (category "Connectors/Sockets")
+ (unit
+  (symbol "starter-conn-1x01-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (footprint "starter-socket-1x01-p2.54-fp")
+ (mpn "SSW-101-01-T-S")
+ (param "Datasheet" "https://www.samtec.com/products/ssw")
+ (param "MPN" "SSW-101-01-T-S")
+ (param "Manufacturer" "Samtec")
+ (param "RefDes" "J")
+ (param "Value" "1x01"))

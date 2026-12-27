@@ -1,0 +1,26 @@
+(axpart
+ (format axpart 1)
+ (part "starter-c-1u-0805-pt")
+ (name "Capacitor 1 µF 50 V X7R (0805)")
+ (tag "1u")
+ (tag "1uF")
+ (tag "1µF")
+ (tag "axiode-starter")
+ (category "Passives/Capacitors")
+ (unit
+  (symbol "starter-capacitor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-c-0805-fp")
+ (mpn "CL21B105KBFNNNE")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C28323.html")
+ (param "LCSC" "C28323")
+ (param "MPN" "CL21B105KBFNNNE")
+ (param "Manufacturer" "Samsung Electro-Mechanics")
+ (param "RefDes" "C")
+ (param "Value" "1u"))

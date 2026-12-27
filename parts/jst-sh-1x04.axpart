@@ -1,0 +1,27 @@
+(axpart
+ (format axpart 1)
+ (part "starter-jst-sh-1x04-pt")
+ (name "JST SH 4 pins, 1.0 mm (side entry)")
+ (tag "axiode-starter")
+ (category "Connectors/JST")
+ (unit
+  (symbol "starter-conn-1x04-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "passive")
+  (pads "4"))
+ (footprint "starter-jst-sh-1x04-side-fp")
+ (mpn "SM04B-SRSS-TB")
+ (param "MPN" "SM04B-SRSS-TB")
+ (param "Manufacturer" "JST")
+ (param "RefDes" "J")
+ (param "Value" "SH 4"))

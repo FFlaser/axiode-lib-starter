@@ -1,0 +1,26 @@
+(axpart
+ (format axpart 1)
+ (part "starter-ao3400a-pt")
+ (name "AO3400A N-MOSFET (SOT-23)")
+ (tag "axiode-starter")
+ (category "Semiconductors/Transistors")
+ (unit
+  (symbol "starter-nmos-sot23-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (footprint "starter-sot-23-fp")
+ (mpn "AO3400A")
+ (param "Datasheet" "https://www.aosmd.com/res/datasheets/AO3400A.pdf")
+ (param "LCSC" "C20917")
+ (param "MPN" "AO3400A")
+ (param "Manufacturer" "Alpha & Omega Semiconductor")
+ (param "RefDes" "Q")
+ (param "Value" "AO3400A"))

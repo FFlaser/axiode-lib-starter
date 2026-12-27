@@ -1,0 +1,65 @@
+(axpart
+ (format axpart 1)
+ (part "starter-ch340g-pt")
+ (name "CH340G USB-serial (SOIC-16)")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Interface")
+ (unit
+  (symbol "starter-ch340g-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "power_in")
+  (pads "1"))
+ (pin "A" "10"
+  (kind "input")
+  (pads "10"))
+ (pin "A" "11"
+  (kind "input")
+  (pads "11"))
+ (pin "A" "12"
+  (kind "input")
+  (pads "12"))
+ (pin "A" "13"
+  (kind "output")
+  (pads "13"))
+ (pin "A" "14"
+  (kind "output")
+  (pads "14"))
+ (pin "A" "15"
+  (kind "input")
+  (pads "15"))
+ (pin "A" "16"
+  (kind "power_in")
+  (pads "16"))
+ (pin "A" "2"
+  (kind "output")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "input")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "power_in")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "bidirectional")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "bidirectional")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "input")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "output")
+  (pads "8"))
+ (pin "A" "9"
+  (kind "input")
+  (pads "9"))
+ (footprint "starter-soic-16-3.9x9.9-p1.27-fp")
+ (mpn "CH340G")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C14267.html")
+ (param "LCSC" "C14267")
+ (param "MPN" "CH340G")
+ (param "Manufacturer" "WCH")
+ (param "RefDes" "U")
+ (param "Value" "CH340G"))

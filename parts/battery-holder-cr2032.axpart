@@ -1,0 +1,21 @@
+(axpart
+ (format axpart 1)
+ (part "starter-battery-holder-cr2032-pt")
+ (name "Coin cell holder CR2032 (SMD)")
+ (tag "axiode-starter")
+ (category "Electromechanical/Batteries")
+ (unit
+  (symbol "starter-battery-holder-cr2032-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-battery-holder-cr2032-smd-fp")
+ (mpn "3034")
+ (param "MPN" "3034")
+ (param "Manufacturer" "Keystone Electronics")
+ (param "RefDes" "BT")
+ (param "Value" "CR2032"))

@@ -1,0 +1,24 @@
+(axpart
+ (format axpart 1)
+ (part "starter-polyfuse-jk-1206-pt")
+ (name "Polyfuse 0.5 A JK-nSMD050 (1206)")
+ (tag "JLCPCB extended")
+ (tag "axiode-starter")
+ (category "Protection/Fuses")
+ (unit
+  (symbol "starter-polyfuse-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-fuse-1206-fp")
+ (mpn "JK-nSMD050-13.2")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C369159.html")
+ (param "LCSC" "C369159")
+ (param "MPN" "JK-nSMD050-13.2")
+ (param "Manufacturer" "Jinrui Electronic Materials Co.")
+ (param "RefDes" "F")
+ (param "Value" "0.5A"))

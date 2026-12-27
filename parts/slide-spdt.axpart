@@ -1,0 +1,25 @@
+(axpart
+ (format axpart 1)
+ (part "starter-slide-spdt-pt")
+ (name "Slide switch SPDT, 2.54 mm (through-hole)")
+ (tag "axiode-starter")
+ (category "Electromechanical/Switches")
+ (unit
+  (symbol "starter-slide-spdt-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (footprint "starter-sw-slide-spdt-p2.54-fp")
+ (mpn "MSS-102545-14A-D")
+ (param "Datasheet" "https://www.sameskydevices.com/product/resource/mss-102545-14a-d.pdf")
+ (param "MPN" "MSS-102545-14A-D")
+ (param "Manufacturer" "Same Sky")
+ (param "RefDes" "SW")
+ (param "Value" "SPDT"))

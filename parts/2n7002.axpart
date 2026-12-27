@@ -1,0 +1,26 @@
+(axpart
+ (format axpart 1)
+ (part "starter-2n7002-pt")
+ (name "2N7002 N-MOSFET (SOT-23)")
+ (tag "axiode-starter")
+ (category "Semiconductors/Transistors")
+ (unit
+  (symbol "starter-nmos-sot23-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (footprint "starter-sot-23-fp")
+ (mpn "2N7002")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C8545.html")
+ (param "LCSC" "C8545")
+ (param "MPN" "2N7002")
+ (param "Manufacturer" "CJ (Jiangsu Changjing)")
+ (param "RefDes" "Q")
+ (param "Value" "2N7002"))

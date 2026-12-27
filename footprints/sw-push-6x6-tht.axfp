@@ -1,0 +1,265 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-sw-push-6x6-tht-fp")
+ (name "Tactile switch 6x6 mm (through-hole)")
+ (tag "SW_Push_6x6mm_THT")
+ (tag "axiode-starter")
+ (category "THT/Switches")
+ (pad "1")
+ (pad "2")
+ (pad "3")
+ (pad "4")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-0000000000000000e60e9f5bfe13574e"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-e60e9f5bfe13574e-0")
+  (sym:kind "footprint")
+  (sym:name "Tactile switch 6x6 mm (through-hole)"))
+ (obj 22439 7 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -3250000 -2250000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 14 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 3250000 -2250000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 15 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -3250000 2250000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 16 pad
+  (parent 22439 0 "}#&#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 3250000 2250000))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 17 path
+  (parent 22439 0 "}#'#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -3000000 -3000000)
+    (l 3000000 -3000000)
+    (l 3000000 3000000)
+    (l -3000000 3000000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 18 path
+  (parent 22439 0 "}#(#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m 1750000 0)
+    (c 1750000 966498 966498 1750000 0 1750000)
+    (c -966498 1750000 -1750000 966498 -1750000 0)
+    (c -1750000 -966498 -966498 -1750000 0 -1750000)
+    (c 966498 -1750000 1750000 -966498 1750000 0)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 19 path
+  (parent 22439 0 "}#)#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1990000 -3110000)
+    (l 1990000 -3110000)))
+  (pcb:width 120000))
+ (obj 22439 20 path
+  (parent 22439 0 "}#*#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1990000 3110000)
+    (l 1990000 3110000)))
+  (pcb:width 120000))
+ (obj 22439 21 path
+  (parent 22439 0 "}#+#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3110000 -990000)
+    (l -3110000 990000)))
+  (pcb:width 120000))
+ (obj 22439 22 path
+  (parent 22439 0 "}#,#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 3110000 -990000)
+    (l 3110000 990000)))
+  (pcb:width 120000))
+ (obj 22439 23 path
+  (parent 22439 0 "}#-#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -4510000 -3510000)
+    (l 4510000 -3510000)
+    (l 4510000 3510000)
+    (l -4510000 3510000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 24 text
+  (parent 22439 0 "}#.#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "000000000000000030ddc5ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 25 body
+  (parent 22439 0 "}#/#Xd%")
+  (body:color 724249599)
+  (body:height 3500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "SW_Push_6x6mm_THT body")
+  (geom
+   (path
+    (m -3000000 -3000000)
+    (l 3000000 -3000000)
+    (l 3000000 3000000)
+    (l -3000000 3000000)
+    (z))))
+ (obj 22439 26 body
+  (parent 22439 0 "}#0#Xd%")
+  (body:color 724249599)
+  (body:height 5000000)
+  (body:kind "extruded")
+  (body:standoff 3500000)
+  (doc:name "SW_Push_6x6mm_THT button")
+  (geom
+   (path
+    (m 1750000 0)
+    (l 1716374 341408)
+    (l 1616789 669696)
+    (l 1455072 972248)
+    (l 1237437 1237437)
+    (l 972248 1455072)
+    (l 669696 1616789)
+    (l 341408 1716374)
+    (l 0 1750000)
+    (l -341408 1716374)
+    (l -669696 1616789)
+    (l -972248 1455072)
+    (l -1237437 1237437)
+    (l -1455072 972248)
+    (l -1616789 669696)
+    (l -1716374 341408)
+    (l -1750000 0)
+    (l -1716374 -341408)
+    (l -1616789 -669696)
+    (l -1455072 -972248)
+    (l -1237437 -1237437)
+    (l -972248 -1455072)
+    (l -669696 -1616789)
+    (l -341408 -1716374)
+    (l 0 -1750000)
+    (l 341408 -1716374)
+    (l 669696 -1616789)
+    (l 972248 -1455072)
+    (l 1237437 -1237437)
+    (l 1455072 -972248)
+    (l 1616789 -669696)
+    (l 1716374 -341408)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-e60e9f5bfe13574e-1")
+  (ps:drill 1000000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht square 2.00x2.00/1.00"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1000000 -1000000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "01008092f4018092f4010000000000")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1000000 -1000000))
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "01008092f4018092f4010000000000")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1000000 -1000000))
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "01008092f4018092f4010000000000")))
+ (obj 22439 5 shape
+  (parent 22439 1 "}#&#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1000000 -1000000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "01008092f4018092f4010000000000")))
+ (obj 22439 6 shape
+  (parent 22439 1 "}#'#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1000000 -1000000))
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "01008092f4018092f4010000000000")))
+ (obj 22439 8 symbol
+  (parent 0 0 "}#%#Xd%")
+  (doc:uid "000057a7-e60e9f5bfe13574e-2")
+  (ps:drill 1000000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht round 2.00x2.00/1.00"))
+ (obj 22439 9 shape
+  (parent 22439 8 "}###Xd%")
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "01018092f4018092f4010080f92b00")))
+ (obj 22439 10 shape
+  (parent 22439 8 "}#$#Xd%")
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "01018092f4018092f4010080f92b00")))
+ (obj 22439 11 shape
+  (parent 22439 8 "}#%#Xd%")
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "01018092f4018092f4010080f92b00")))
+ (obj 22439 12 shape
+  (parent 22439 8 "}#&#Xd%")
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "01018092f4018092f4010080f92b00")))
+ (obj 22439 13 shape
+  (parent 22439 8 "}#'#Xd%")
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "01018092f4018092f4010080f92b00"))))

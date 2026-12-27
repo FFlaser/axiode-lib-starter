@@ -1,0 +1,161 @@
+(axsym
+ (format axsym 1)
+ (symbol "starter-2n3906-sy")
+ (name "2N3906 PNP (TO-92)")
+ (tag "axiode-starter")
+ (category "Semiconductors/Transistors")
+ (drawings "symbol"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "0000ba5e-000000000000000083a962e8a0483b79"))
+ (obj 47710 0 path
+  (parent 0 0 "}###=i(")
+  (fill 3874814719)
+  (geom
+   (path
+    (m 7500000 0)
+    (c 7500000 2761424 5261424 5000000 2500000 5000000)
+    (c -261424 5000000 -2500000 2761424 -2500000 0)
+    (c -2500000 -2761424 -261424 -5000000 2500000 -5000000)
+    (c 5261424 -5000000 7500000 -2761424 7500000 0)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 1 path
+  (parent 0 0 "}#$#=i(")
+  (geom
+   (path
+    (m 300000 -2700000)
+    (l 300000 2700000)))
+  (stroke 640827903)
+  (stroke_w 600000))
+ (obj 47710 2 path
+  (parent 0 0 "}#%#=i(")
+  (geom
+   (path
+    (m 400000 -1400000)
+    (l 5000000 -4000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 3 path
+  (parent 0 0 "}#&#=i(")
+  (geom
+   (path
+    (m 400000 1400000)
+    (l 5000000 4000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 4 path
+  (parent 0 0 "}#'#=i(")
+  (fill 640827903)
+  (geom
+   (path
+    (m 1000000 1740000)
+    (l 2761943 1874369)
+    (l 2023858 3180214)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 5 group
+  (parent 0 0 "}#(#=i(")
+  (doc:name "Pin 2")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "2")
+  (sym:params
+   (params
+    (number "2"))))
+ (obj 47710 6 path
+  (parent 47710 5 "}###=i(")
+  (geom
+   (path
+    (m -5000000 0)
+    (l 300000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 7 text
+  (parent 47710 5 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "0854d6ffffffffffd0a8faffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720132")))
+ (obj 47710 8 group
+  (parent 0 0 "}#)#=i(")
+  (doc:name "Pin 3")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "3")
+  (sym:params
+   (params
+    (number "3"))))
+ (obj 47710 9 path
+  (parent 47710 8 "}###=i(")
+  (geom
+   (path
+    (m 5000000 -10000000)
+    (l 5000000 -4000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 10 text
+  (parent 47710 8 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "80533b000000000094f89bffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720133")))
+ (obj 47710 11 group
+  (parent 0 0 "}#*#=i(")
+  (doc:name "Pin 1")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "1")
+  (sym:params
+   (params
+    (number "1"))))
+ (obj 47710 12 path
+  (parent 47710 11 "}###=i(")
+  (geom
+   (path
+    (m 5000000 10000000)
+    (l 5000000 4000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 13 text
+  (parent 47710 11 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "80533b00000000001498710000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720131")))
+ (obj 47710 14 text
+  (parent 0 0 "}#+#=i(")
+  (doc:name "RefDes")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60f590000000000000cbf3ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300c096b102000000010b73656c662e5265664465730151")))
+ (obj 47710 15 text
+  (parent 0 0 "}#,#=i(")
+  (doc:name "Value")
+  (fill 1533771007)
+  (text:anchor
+   (bytes "60f590000000000040ac270000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300c096b102000000010a73656c662e56616c756506324e33393036"))))

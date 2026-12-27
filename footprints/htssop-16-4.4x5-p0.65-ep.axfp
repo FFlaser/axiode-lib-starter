@@ -1,0 +1,972 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-htssop-16-4.4x5-p0.65-ep-fp")
+ (name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad)")
+ (tag "HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP2.46x2.31mm")
+ (tag "axiode-starter")
+ (category "SMD/SOIC")
+ (pad "1")
+ (pad "10")
+ (pad "11")
+ (pad "12")
+ (pad "13")
+ (pad "14")
+ (pad "15")
+ (pad "16")
+ (pad "17")
+ (pad "2")
+ (pad "3")
+ (pad "4")
+ (pad "5")
+ (pad "6")
+ (pad "7")
+ (pad "8")
+ (pad "9")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-0000000000000000c32b0dcaffacdba4"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-c32b0dcaffacdba4-0")
+  (sym:kind "footprint")
+  (sym:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad)"))
+ (obj 22439 5 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2900000 -2275000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 6 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2900000 -1625000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 7 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2900000 -975000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 8 pad
+  (parent 22439 0 "}#&#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2900000 -325000))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 9 pad
+  (parent 22439 0 "}#'#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2900000 325000))
+  (pad:name "5")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 10 pad
+  (parent 22439 0 "}#(#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2900000 975000))
+  (pad:name "6")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 11 pad
+  (parent 22439 0 "}#)#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2900000 1625000))
+  (pad:name "7")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 12 pad
+  (parent 22439 0 "}#*#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2900000 2275000))
+  (pad:name "8")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 13 pad
+  (parent 22439 0 "}#+#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2900000 2275000))
+  (pad:name "9")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 14 pad
+  (parent 22439 0 "}#,#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2900000 1625000))
+  (pad:name "10")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 15 pad
+  (parent 22439 0 "}#-#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2900000 975000))
+  (pad:name "11")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 16 pad
+  (parent 22439 0 "}#.#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2900000 325000))
+  (pad:name "12")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 17 pad
+  (parent 22439 0 "}#/#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2900000 -325000))
+  (pad:name "13")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 18 pad
+  (parent 22439 0 "}#0#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2900000 -975000))
+  (pad:name "14")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 19 pad
+  (parent 22439 0 "}#1#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2900000 -1625000))
+  (pad:name "15")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 20 pad
+  (parent 22439 0 "}#2#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2900000 -2275000))
+  (pad:name "16")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 25 pad
+  (parent 22439 0 "}#3#Xd%")
+  (doc:role "pad")
+  (pad:name "17")
+  (pcb:fab "heatsink")
+  (pcb:stack
+   (ref 22439 21)))
+ (obj 22439 26 path
+  (parent 22439 0 "}#4#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -1200000 -2500000)
+    (l 2200000 -2500000)
+    (l 2200000 2500000)
+    (l -2200000 2500000)
+    (l -2200000 -1500000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 27 path
+  (parent 22439 0 "}#5#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1890000 -2610000)
+    (l 1890000 -2610000)))
+  (pcb:width 120000))
+ (obj 22439 28 path
+  (parent 22439 0 "}#6#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1890000 2610000)
+    (l 1890000 2610000)))
+  (pcb:width 120000))
+ (obj 22439 29 path
+  (parent 22439 0 "}#7#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3770129 -3036049)
+    (c -3770129 -2980821 -3814900 -2936049 -3870129 -2936049)
+    (c -3925357 -2936049 -3970129 -2980821 -3970129 -3036049)
+    (c -3970129 -3091278 -3925357 -3136049 -3870129 -3136049)
+    (c -3814900 -3136049 -3770129 -3091278 -3770129 -3036049)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 30 path
+  (parent 22439 0 "}#8#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -3910000 -2760000)
+    (l 3910000 -2760000)
+    (l 3910000 2760000)
+    (l -3910000 2760000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 31 text
+  (parent 22439 0 "}#9#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000e04ed1ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 32 body
+  (parent 22439 0 "}#:#Xd%")
+  (body:color 707406591)
+  (body:height 1100000)
+  (body:kind "extruded")
+  (body:standoff 100000)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) body")
+  (geom
+   (path
+    (m -2200000 -2500000)
+    (l 2200000 -2500000)
+    (l 2200000 2500000)
+    (l -2200000 2500000)
+    (z))))
+ (obj 22439 33 body
+  (parent 22439 0 "}#;#Xd%")
+  (body:color 3368600831)
+  (body:height 145000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 1 foot")
+  (geom
+   (path
+    (m -3200000 -2397500)
+    (l -2600000 -2397500)
+    (l -2600000 -2152500)
+    (l -3200000 -2152500)
+    (z))))
+ (obj 22439 34 body
+  (parent 22439 0 "}#<#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 1 riser")
+  (geom
+   (path
+    (m -2745000 -2397500)
+    (l -2600000 -2397500)
+    (l -2600000 -2152500)
+    (l -2745000 -2152500)
+    (z))))
+ (obj 22439 35 body
+  (parent 22439 0 "}#=#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 527500)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 1 shoulder")
+  (geom
+   (path
+    (m -2600000 -2397500)
+    (l -2200000 -2397500)
+    (l -2200000 -2152500)
+    (l -2600000 -2152500)
+    (z))))
+ (obj 22439 36 body
+  (parent 22439 0 "}#>#Xd%")
+  (body:color 3368600831)
+  (body:height 145000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 2 foot")
+  (geom
+   (path
+    (m -3200000 -1747500)
+    (l -2600000 -1747500)
+    (l -2600000 -1502500)
+    (l -3200000 -1502500)
+    (z))))
+ (obj 22439 37 body
+  (parent 22439 0 "}#?#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 2 riser")
+  (geom
+   (path
+    (m -2745000 -1747500)
+    (l -2600000 -1747500)
+    (l -2600000 -1502500)
+    (l -2745000 -1502500)
+    (z))))
+ (obj 22439 38 body
+  (parent 22439 0 "}#@#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 527500)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 2 shoulder")
+  (geom
+   (path
+    (m -2600000 -1747500)
+    (l -2200000 -1747500)
+    (l -2200000 -1502500)
+    (l -2600000 -1502500)
+    (z))))
+ (obj 22439 39 body
+  (parent 22439 0 "}#A#Xd%")
+  (body:color 3368600831)
+  (body:height 145000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 3 foot")
+  (geom
+   (path
+    (m -3200000 -1097500)
+    (l -2600000 -1097500)
+    (l -2600000 -852500)
+    (l -3200000 -852500)
+    (z))))
+ (obj 22439 40 body
+  (parent 22439 0 "}#B#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 3 riser")
+  (geom
+   (path
+    (m -2745000 -1097500)
+    (l -2600000 -1097500)
+    (l -2600000 -852500)
+    (l -2745000 -852500)
+    (z))))
+ (obj 22439 41 body
+  (parent 22439 0 "}#C#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 527500)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 3 shoulder")
+  (geom
+   (path
+    (m -2600000 -1097500)
+    (l -2200000 -1097500)
+    (l -2200000 -852500)
+    (l -2600000 -852500)
+    (z))))
+ (obj 22439 42 body
+  (parent 22439 0 "}#D#Xd%")
+  (body:color 3368600831)
+  (body:height 145000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 4 foot")
+  (geom
+   (path
+    (m -3200000 -447500)
+    (l -2600000 -447500)
+    (l -2600000 -202500)
+    (l -3200000 -202500)
+    (z))))
+ (obj 22439 43 body
+  (parent 22439 0 "}#E#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 4 riser")
+  (geom
+   (path
+    (m -2745000 -447500)
+    (l -2600000 -447500)
+    (l -2600000 -202500)
+    (l -2745000 -202500)
+    (z))))
+ (obj 22439 44 body
+  (parent 22439 0 "}#F#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 527500)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 4 shoulder")
+  (geom
+   (path
+    (m -2600000 -447500)
+    (l -2200000 -447500)
+    (l -2200000 -202500)
+    (l -2600000 -202500)
+    (z))))
+ (obj 22439 45 body
+  (parent 22439 0 "}#G#Xd%")
+  (body:color 3368600831)
+  (body:height 145000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 5 foot")
+  (geom
+   (path
+    (m -3200000 202500)
+    (l -2600000 202500)
+    (l -2600000 447500)
+    (l -3200000 447500)
+    (z))))
+ (obj 22439 46 body
+  (parent 22439 0 "}#H#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 5 riser")
+  (geom
+   (path
+    (m -2745000 202500)
+    (l -2600000 202500)
+    (l -2600000 447500)
+    (l -2745000 447500)
+    (z))))
+ (obj 22439 47 body
+  (parent 22439 0 "}#I#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 527500)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 5 shoulder")
+  (geom
+   (path
+    (m -2600000 202500)
+    (l -2200000 202500)
+    (l -2200000 447500)
+    (l -2600000 447500)
+    (z))))
+ (obj 22439 48 body
+  (parent 22439 0 "}#J#Xd%")
+  (body:color 3368600831)
+  (body:height 145000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 6 foot")
+  (geom
+   (path
+    (m -3200000 852500)
+    (l -2600000 852500)
+    (l -2600000 1097500)
+    (l -3200000 1097500)
+    (z))))
+ (obj 22439 49 body
+  (parent 22439 0 "}#K#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 6 riser")
+  (geom
+   (path
+    (m -2745000 852500)
+    (l -2600000 852500)
+    (l -2600000 1097500)
+    (l -2745000 1097500)
+    (z))))
+ (obj 22439 50 body
+  (parent 22439 0 "}#L#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 527500)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 6 shoulder")
+  (geom
+   (path
+    (m -2600000 852500)
+    (l -2200000 852500)
+    (l -2200000 1097500)
+    (l -2600000 1097500)
+    (z))))
+ (obj 22439 51 body
+  (parent 22439 0 "}#M#Xd%")
+  (body:color 3368600831)
+  (body:height 145000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 7 foot")
+  (geom
+   (path
+    (m -3200000 1502500)
+    (l -2600000 1502500)
+    (l -2600000 1747500)
+    (l -3200000 1747500)
+    (z))))
+ (obj 22439 52 body
+  (parent 22439 0 "}#N#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 7 riser")
+  (geom
+   (path
+    (m -2745000 1502500)
+    (l -2600000 1502500)
+    (l -2600000 1747500)
+    (l -2745000 1747500)
+    (z))))
+ (obj 22439 53 body
+  (parent 22439 0 "}#O#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 527500)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 7 shoulder")
+  (geom
+   (path
+    (m -2600000 1502500)
+    (l -2200000 1502500)
+    (l -2200000 1747500)
+    (l -2600000 1747500)
+    (z))))
+ (obj 22439 54 body
+  (parent 22439 0 "}#P#Xd%")
+  (body:color 3368600831)
+  (body:height 145000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 8 foot")
+  (geom
+   (path
+    (m -3200000 2152500)
+    (l -2600000 2152500)
+    (l -2600000 2397500)
+    (l -3200000 2397500)
+    (z))))
+ (obj 22439 55 body
+  (parent 22439 0 "}#Q#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 8 riser")
+  (geom
+   (path
+    (m -2745000 2152500)
+    (l -2600000 2152500)
+    (l -2600000 2397500)
+    (l -2745000 2397500)
+    (z))))
+ (obj 22439 56 body
+  (parent 22439 0 "}#R#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 527500)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 8 shoulder")
+  (geom
+   (path
+    (m -2600000 2152500)
+    (l -2200000 2152500)
+    (l -2200000 2397500)
+    (l -2600000 2397500)
+    (z))))
+ (obj 22439 57 body
+  (parent 22439 0 "}#S#Xd%")
+  (body:color 3368600831)
+  (body:height 145000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 9 foot")
+  (geom
+   (path
+    (m 2600000 2152500)
+    (l 3200000 2152500)
+    (l 3200000 2397500)
+    (l 2600000 2397500)
+    (z))))
+ (obj 22439 58 body
+  (parent 22439 0 "}#T#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 9 riser")
+  (geom
+   (path
+    (m 2600000 2152500)
+    (l 2745000 2152500)
+    (l 2745000 2397500)
+    (l 2600000 2397500)
+    (z))))
+ (obj 22439 59 body
+  (parent 22439 0 "}#U#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 527500)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 9 shoulder")
+  (geom
+   (path
+    (m 2200000 2152500)
+    (l 2600000 2152500)
+    (l 2600000 2397500)
+    (l 2200000 2397500)
+    (z))))
+ (obj 22439 60 body
+  (parent 22439 0 "}#V#Xd%")
+  (body:color 3368600831)
+  (body:height 145000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 10 foot")
+  (geom
+   (path
+    (m 2600000 1502500)
+    (l 3200000 1502500)
+    (l 3200000 1747500)
+    (l 2600000 1747500)
+    (z))))
+ (obj 22439 61 body
+  (parent 22439 0 "}#W#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 10 riser")
+  (geom
+   (path
+    (m 2600000 1502500)
+    (l 2745000 1502500)
+    (l 2745000 1747500)
+    (l 2600000 1747500)
+    (z))))
+ (obj 22439 62 body
+  (parent 22439 0 "}#X#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 527500)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 10 shoulder")
+  (geom
+   (path
+    (m 2200000 1502500)
+    (l 2600000 1502500)
+    (l 2600000 1747500)
+    (l 2200000 1747500)
+    (z))))
+ (obj 22439 63 body
+  (parent 22439 0 "}#Y#Xd%")
+  (body:color 3368600831)
+  (body:height 145000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 11 foot")
+  (geom
+   (path
+    (m 2600000 852500)
+    (l 3200000 852500)
+    (l 3200000 1097500)
+    (l 2600000 1097500)
+    (z))))
+ (obj 22439 64 body
+  (parent 22439 0 "}#Z#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 11 riser")
+  (geom
+   (path
+    (m 2600000 852500)
+    (l 2745000 852500)
+    (l 2745000 1097500)
+    (l 2600000 1097500)
+    (z))))
+ (obj 22439 65 body
+  (parent 22439 0 "}#[#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 527500)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 11 shoulder")
+  (geom
+   (path
+    (m 2200000 852500)
+    (l 2600000 852500)
+    (l 2600000 1097500)
+    (l 2200000 1097500)
+    (z))))
+ (obj 22439 66 body
+  (parent 22439 0 "}#]#Xd%")
+  (body:color 3368600831)
+  (body:height 145000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 12 foot")
+  (geom
+   (path
+    (m 2600000 202500)
+    (l 3200000 202500)
+    (l 3200000 447500)
+    (l 2600000 447500)
+    (z))))
+ (obj 22439 67 body
+  (parent 22439 0 "}#^#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 12 riser")
+  (geom
+   (path
+    (m 2600000 202500)
+    (l 2745000 202500)
+    (l 2745000 447500)
+    (l 2600000 447500)
+    (z))))
+ (obj 22439 68 body
+  (parent 22439 0 "}#_#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 527500)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 12 shoulder")
+  (geom
+   (path
+    (m 2200000 202500)
+    (l 2600000 202500)
+    (l 2600000 447500)
+    (l 2200000 447500)
+    (z))))
+ (obj 22439 69 body
+  (parent 22439 0 "}#`#Xd%")
+  (body:color 3368600831)
+  (body:height 145000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 13 foot")
+  (geom
+   (path
+    (m 2600000 -447500)
+    (l 3200000 -447500)
+    (l 3200000 -202500)
+    (l 2600000 -202500)
+    (z))))
+ (obj 22439 70 body
+  (parent 22439 0 "}#a#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 13 riser")
+  (geom
+   (path
+    (m 2600000 -447500)
+    (l 2745000 -447500)
+    (l 2745000 -202500)
+    (l 2600000 -202500)
+    (z))))
+ (obj 22439 71 body
+  (parent 22439 0 "}#b#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 527500)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 13 shoulder")
+  (geom
+   (path
+    (m 2200000 -447500)
+    (l 2600000 -447500)
+    (l 2600000 -202500)
+    (l 2200000 -202500)
+    (z))))
+ (obj 22439 72 body
+  (parent 22439 0 "}#c#Xd%")
+  (body:color 3368600831)
+  (body:height 145000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 14 foot")
+  (geom
+   (path
+    (m 2600000 -1097500)
+    (l 3200000 -1097500)
+    (l 3200000 -852500)
+    (l 2600000 -852500)
+    (z))))
+ (obj 22439 73 body
+  (parent 22439 0 "}#d#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 14 riser")
+  (geom
+   (path
+    (m 2600000 -1097500)
+    (l 2745000 -1097500)
+    (l 2745000 -852500)
+    (l 2600000 -852500)
+    (z))))
+ (obj 22439 74 body
+  (parent 22439 0 "}#e#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 527500)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 14 shoulder")
+  (geom
+   (path
+    (m 2200000 -1097500)
+    (l 2600000 -1097500)
+    (l 2600000 -852500)
+    (l 2200000 -852500)
+    (z))))
+ (obj 22439 75 body
+  (parent 22439 0 "}#f#Xd%")
+  (body:color 3368600831)
+  (body:height 145000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 15 foot")
+  (geom
+   (path
+    (m 2600000 -1747500)
+    (l 3200000 -1747500)
+    (l 3200000 -1502500)
+    (l 2600000 -1502500)
+    (z))))
+ (obj 22439 76 body
+  (parent 22439 0 "}#g#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 15 riser")
+  (geom
+   (path
+    (m 2600000 -1747500)
+    (l 2745000 -1747500)
+    (l 2745000 -1502500)
+    (l 2600000 -1502500)
+    (z))))
+ (obj 22439 77 body
+  (parent 22439 0 "}#h#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 527500)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 15 shoulder")
+  (geom
+   (path
+    (m 2200000 -1747500)
+    (l 2600000 -1747500)
+    (l 2600000 -1502500)
+    (l 2200000 -1502500)
+    (z))))
+ (obj 22439 78 body
+  (parent 22439 0 "}#i#Xd%")
+  (body:color 3368600831)
+  (body:height 145000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 16 foot")
+  (geom
+   (path
+    (m 2600000 -2397500)
+    (l 3200000 -2397500)
+    (l 3200000 -2152500)
+    (l 2600000 -2152500)
+    (z))))
+ (obj 22439 79 body
+  (parent 22439 0 "}#j#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 16 riser")
+  (geom
+   (path
+    (m 2600000 -2397500)
+    (l 2745000 -2397500)
+    (l 2745000 -2152500)
+    (l 2600000 -2152500)
+    (z))))
+ (obj 22439 80 body
+  (parent 22439 0 "}#k#Xd%")
+  (body:color 3368600831)
+  (body:height 672500)
+  (body:kind "extruded")
+  (body:standoff 527500)
+  (doc:name "HTSSOP-16 (4.4 mm, pitch 0.65 mm, exposed pad) pin 16 shoulder")
+  (geom
+   (path
+    (m 2200000 -2397500)
+    (l 2600000 -2397500)
+    (l 2600000 -2152500)
+    (l 2200000 -2152500)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-c32b0dcaffacdba4-1")
+  (sym:kind "padstack")
+  (sym:name "smd 1.50x0.45"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -750000 -225000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100c08db701a0f736e8dd0de8dd0de8dd0de8dd0d00")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -750000 -225000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100c08db701a0f736e8dd0de8dd0de8dd0de8dd0d00")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -750000 -225000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "0100c08db701a0f736e8dd0de8dd0de8dd0de8dd0d00")))
+ (obj 22439 21 symbol
+  (parent 0 0 "}#%#Xd%")
+  (doc:uid "000057a7-c32b0dcaffacdba4-2")
+  (sym:kind "padstack")
+  (sym:name "ep 2.46x2.31"))
+ (obj 22439 22 shape
+  (parent 22439 21 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1230000 -1155000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100c0a5ac02e0fd99020000000000")))
+ (obj 22439 23 shape
+  (parent 22439 21 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -1230000 -1155000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100c0a5ac02e0fd99020000000000")))
+ (obj 22439 24 shape
+  (parent 22439 21 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -861000 -808500))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "0100a09ad201d0b1c5010000000000"))))

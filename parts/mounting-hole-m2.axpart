@@ -1,0 +1,12 @@
+(axpart
+ (format axpart 1)
+ (part "starter-mounting-hole-m2-pt")
+ (name "Mounting hole M2")
+ (tag "axiode-starter")
+ (category "Mechanical/Mounting holes")
+ (unit
+  (symbol "starter-mounting-hole-sy")
+  (letters "A"))
+ (footprint "starter-mounting-hole-m2-fp")
+ (param "RefDes" "H")
+ (param "Value" "M2"))

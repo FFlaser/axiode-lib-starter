@@ -1,0 +1,97 @@
+(axpart
+ (format axpart 1)
+ (part "starter-atmega328p-pu-pt")
+ (name "ATmega328P-PU (DIP-28)")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Microcontrollers")
+ (unit
+  (symbol "starter-atmega328p-pu-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "bidirectional")
+  (pads "1"))
+ (pin "A" "10"
+  (kind "bidirectional")
+  (pads "10"))
+ (pin "A" "11"
+  (kind "bidirectional")
+  (pads "11"))
+ (pin "A" "12"
+  (kind "bidirectional")
+  (pads "12"))
+ (pin "A" "13"
+  (kind "bidirectional")
+  (pads "13"))
+ (pin "A" "14"
+  (kind "bidirectional")
+  (pads "14"))
+ (pin "A" "15"
+  (kind "bidirectional")
+  (pads "15"))
+ (pin "A" "16"
+  (kind "bidirectional")
+  (pads "16"))
+ (pin "A" "17"
+  (kind "bidirectional")
+  (pads "17"))
+ (pin "A" "18"
+  (kind "bidirectional")
+  (pads "18"))
+ (pin "A" "19"
+  (kind "bidirectional")
+  (pads "19"))
+ (pin "A" "2"
+  (kind "bidirectional")
+  (pads "2"))
+ (pin "A" "20"
+  (kind "power_in")
+  (pads "20"))
+ (pin "A" "21"
+  (kind "passive")
+  (pads "21"))
+ (pin "A" "23"
+  (kind "bidirectional")
+  (pads "23"))
+ (pin "A" "24"
+  (kind "bidirectional")
+  (pads "24"))
+ (pin "A" "25"
+  (kind "bidirectional")
+  (pads "25"))
+ (pin "A" "26"
+  (kind "bidirectional")
+  (pads "26"))
+ (pin "A" "27"
+  (kind "bidirectional")
+  (pads "27"))
+ (pin "A" "28"
+  (kind "bidirectional")
+  (pads "28"))
+ (pin "A" "3"
+  (kind "bidirectional")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "bidirectional")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "bidirectional")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "bidirectional")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "power_in")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "power_in")
+  (pads "22" "8"))
+ (pin "A" "9"
+  (kind "bidirectional")
+  (pads "9"))
+ (footprint "starter-dip-28-w7.62-fp")
+ (mpn "ATMEGA328P-PU")
+ (param "Datasheet" "https://www.microchip.com/en-us/product/ATmega328P")
+ (param "MPN" "ATMEGA328P-PU")
+ (param "Manufacturer" "Microchip Technology")
+ (param "RefDes" "U")
+ (param "Value" "ATmega328P-PU"))

@@ -1,0 +1,10 @@
+(axmat
+ (format axmat 1)
+ (material "starter-pyralux-ap-mt")
+ (name "Pyralux AP (adhesiveless polyimide)")
+ (tag "axiode-starter")
+ (tag "flex")
+ (category "Materials/Flex")
+ (er "3.2")
+ (df "0.003")
+ (freq "10000000000"))

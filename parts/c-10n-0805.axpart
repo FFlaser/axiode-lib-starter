@@ -1,0 +1,27 @@
+(axpart
+ (format axpart 1)
+ (part "starter-c-10n-0805-pt")
+ (name "Capacitor 10 nF 50 V X7R (0805)")
+ (tag "0.01uF")
+ (tag "0.01µF")
+ (tag "10n")
+ (tag "10nF")
+ (tag "axiode-starter")
+ (category "Passives/Capacitors")
+ (unit
+  (symbol "starter-capacitor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-c-0805-fp")
+ (mpn "CL21B103KBANNNC")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C1710.html")
+ (param "LCSC" "C1710")
+ (param "MPN" "CL21B103KBANNNC")
+ (param "Manufacturer" "Samsung Electro-Mechanics")
+ (param "RefDes" "C")
+ (param "Value" "10n"))

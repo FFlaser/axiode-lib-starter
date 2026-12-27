@@ -1,0 +1,29 @@
+(axpart
+ (format axpart 1)
+ (part "starter-ws2812b-pt")
+ (name "WS2812B RGB LED (5050)")
+ (tag "axiode-starter")
+ (category "Semiconductors/LEDs")
+ (unit
+  (symbol "starter-ws2812b-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "power_in")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "output")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "power_in")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "input")
+  (pads "4"))
+ (footprint "starter-led-ws2812b-5050-fp")
+ (mpn "WS2812B-B/W")
+ (param "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf")
+ (param "LCSC" "C114586")
+ (param "MPN" "WS2812B-B/W")
+ (param "Manufacturer" "Worldsemi")
+ (param "RefDes" "D")
+ (param "Value" "WS2812B"))

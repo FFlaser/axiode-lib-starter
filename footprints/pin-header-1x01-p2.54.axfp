@@ -1,0 +1,150 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-pin-header-1x01-p2.54-fp")
+ (name "Pin header 1x01, 2.54 mm")
+ (tag "axiode-starter")
+ (category "THT/Pin headers")
+ (pad "1")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-00000000000000005eed55af4fa7df6b"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-5eed55af4fa7df6b-0")
+  (sym:kind "footprint")
+  (sym:name "Pin header 1x01, 2.54 mm"))
+ (obj 22439 7 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 8 path
+  (parent 22439 0 "}#$#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -635000 -1270000)
+    (l 1270000 -1270000)
+    (l 1270000 1270000)
+    (l -1270000 1270000)
+    (l -1270000 -635000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 9 path
+  (parent 22439 0 "}#%#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1330000 -1330000)
+    (l 1330000 -1330000)
+    (l 1330000 1330000)
+    (l -1330000 1330000)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 10 path
+  (parent 22439 0 "}#&#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1660000 -850000)
+    (l -1660000 850000)))
+  (pcb:width 120000))
+ (obj 22439 11 path
+  (parent 22439 0 "}#'#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -1530000 -1530000)
+    (l 1530000 -1530000)
+    (l 1530000 1530000)
+    (l -1530000 1530000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 12 text
+  (parent 22439 0 "}#(#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "00000000000000009013e4ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 13 body
+  (parent 22439 0 "}#)#Xd%")
+  (body:color 724249599)
+  (body:height 2500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x01, 2.54 mm housing")
+  (geom
+   (path
+    (m -1270000 -1270000)
+    (l 1270000 -1270000)
+    (l 1270000 1270000)
+    (l -1270000 1270000)
+    (z))))
+ (obj 22439 14 body
+  (parent 22439 0 "}#*#Xd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x01, 2.54 mm pin 1")
+  (geom
+   (path
+    (m -320000 -320000)
+    (l 320000 -320000)
+    (l 320000 320000)
+    (l -320000 320000)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-5eed55af4fa7df6b-1")
+  (ps:drill 1000000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht square 1.70x1.70/1.00"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -850000 -850000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100c0c2cf01c0c2cf010000000000")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -850000 -850000))
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "0100c0c2cf01c0c2cf010000000000")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -850000 -850000))
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "0100c0c2cf01c0c2cf010000000000")))
+ (obj 22439 5 shape
+  (parent 22439 1 "}#&#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -850000 -850000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100c0c2cf01c0c2cf010000000000")))
+ (obj 22439 6 shape
+  (parent 22439 1 "}#'#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -850000 -850000))
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "0100c0c2cf01c0c2cf010000000000"))))

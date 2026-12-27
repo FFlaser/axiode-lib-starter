@@ -1,0 +1,33 @@
+(axsym
+ (format axsym 1)
+ (symbol "starter-fiducial-sy")
+ (name "Fiducial")
+ (tag "axiode-starter")
+ (category "Mechanical/Fiducials")
+ (drawings "symbol"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "0000ba5e-000000000000000032caac97c6ef314c"))
+ (obj 47710 0 path
+  (parent 0 0 "}###=i(")
+  (fill 640827903)
+  (geom
+   (path
+    (m 1500000 0)
+    (c 1500000 828427 828427 1500000 0 1500000)
+    (c -828427 1500000 -1500000 828427 -1500000 0)
+    (c -1500000 -828427 -828427 -1500000 0 -1500000)
+    (c 828427 -1500000 1500000 -828427 1500000 0)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 1 text
+  (parent 0 0 "}#$#=i(")
+  (doc:name "RefDes")
+  (fill 640827903)
+  (text:anchor
+   (bytes "a025260000000000e05ef8ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300c096b102000000010b73656c662e52656644657303464944"))))

@@ -1,0 +1,27 @@
+(axpart
+ (format axpart 1)
+ (part "starter-r-33k-0603-pt")
+ (name "Resistor 33 kΩ 1% (0603)")
+ (tag "33000Ω")
+ (tag "33k")
+ (tag "33kΩ")
+ (tag "axiode-starter")
+ (tag "ohm")
+ (category "Passives/Resistors")
+ (unit
+  (symbol "starter-resistor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-r-0603-fp")
+ (mpn "0603WAF3302T5E")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C4216.html")
+ (param "LCSC" "C4216")
+ (param "MPN" "0603WAF3302T5E")
+ (param "Manufacturer" "UNI-ROYAL (Uniroyal Elec)")
+ (param "RefDes" "R")
+ (param "Value" "33k"))

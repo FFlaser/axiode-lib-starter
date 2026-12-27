@@ -1,0 +1,462 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-usb-c-16pin-smd-fp")
+ (name "USB-C receptacle 16 pins (SMD)")
+ (tag "UJ20-C-H-G-SMT-2A-P16-TR")
+ (tag "axiode-starter")
+ (category "SMD/Connectors")
+ (pad "")
+ (pad "A1")
+ (pad "A12")
+ (pad "A4")
+ (pad "A5")
+ (pad "A6")
+ (pad "A7")
+ (pad "A8")
+ (pad "A9")
+ (pad "B1")
+ (pad "B12")
+ (pad "B4")
+ (pad "B5")
+ (pad "B6")
+ (pad "B7")
+ (pad "B8")
+ (pad "B9")
+ (pad "S1")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-0000000000000000e788dbdd75508b57"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-e788dbdd75508b57-0")
+  (sym:kind "footprint")
+  (sym:name "USB-C receptacle 16 pins (SMD)"))
+ (obj 22439 5 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -3200000 -7505000))
+  (pad:name "A1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 6 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -3200000 -7505000))
+  (pad:name "B12")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 7 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2400000 -7505000))
+  (pad:name "A4")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 8 pad
+  (parent 22439 0 "}#&#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2400000 -7505000))
+  (pad:name "B9")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 13 pad
+  (parent 22439 0 "}#'#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1750000 -7505000))
+  (pad:name "B8")
+  (pcb:stack
+   (ref 22439 9)))
+ (obj 22439 14 pad
+  (parent 22439 0 "}#(#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1250000 -7505000))
+  (pad:name "A5")
+  (pcb:stack
+   (ref 22439 9)))
+ (obj 22439 15 pad
+  (parent 22439 0 "}#)#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -750000 -7505000))
+  (pad:name "B7")
+  (pcb:stack
+   (ref 22439 9)))
+ (obj 22439 16 pad
+  (parent 22439 0 "}#*#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -250000 -7505000))
+  (pad:name "A6")
+  (pcb:stack
+   (ref 22439 9)))
+ (obj 22439 17 pad
+  (parent 22439 0 "}#+#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 250000 -7505000))
+  (pad:name "A7")
+  (pcb:stack
+   (ref 22439 9)))
+ (obj 22439 18 pad
+  (parent 22439 0 "}#,#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 750000 -7505000))
+  (pad:name "B6")
+  (pcb:stack
+   (ref 22439 9)))
+ (obj 22439 19 pad
+  (parent 22439 0 "}#-#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1250000 -7505000))
+  (pad:name "A8")
+  (pcb:stack
+   (ref 22439 9)))
+ (obj 22439 20 pad
+  (parent 22439 0 "}#.#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1750000 -7505000))
+  (pad:name "B5")
+  (pcb:stack
+   (ref 22439 9)))
+ (obj 22439 21 pad
+  (parent 22439 0 "}#/#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2400000 -7505000))
+  (pad:name "B4")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 22 pad
+  (parent 22439 0 "}#0#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2400000 -7505000))
+  (pad:name "A9")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 23 pad
+  (parent 22439 0 "}#1#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 3200000 -7505000))
+  (pad:name "B1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 24 pad
+  (parent 22439 0 "}#2#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 3200000 -7505000))
+  (pad:name "A12")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 31 pad
+  (parent 22439 0 "}#3#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -4320000 -6780000))
+  (pad:name "S1")
+  (pcb:stack
+   (ref 22439 25)))
+ (obj 22439 38 pad
+  (parent 22439 0 "}#4#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -4320000 -2600000))
+  (pad:name "S1")
+  (pcb:stack
+   (ref 22439 32)))
+ (obj 22439 39 pad
+  (parent 22439 0 "}#5#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 4320000 -6780000))
+  (pad:name "S1")
+  (pcb:stack
+   (ref 22439 25)))
+ (obj 22439 40 pad
+  (parent 22439 0 "}#6#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 4320000 -2600000))
+  (pad:name "S1")
+  (pcb:stack
+   (ref 22439 32)))
+ (obj 22439 44 pad
+  (parent 22439 0 "}#7#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2890000 -6280000))
+  (pad:name "")
+  (pcb:stack
+   (ref 22439 41)))
+ (obj 22439 45 pad
+  (parent 22439 0 "}#8#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2890000 -6280000))
+  (pad:name "")
+  (pcb:stack
+   (ref 22439 41)))
+ (obj 22439 46 path
+  (parent 22439 0 "}#9#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -4470000 -7330000)
+    (l 4470000 -7330000)
+    (l 4470000 -30000)
+    (l -4470000 -30000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 47 path
+  (parent 22439 0 "}#:#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -4580000 -90000)
+    (l 4580000 -90000)))
+  (pcb:width 120000))
+ (obj 22439 48 path
+  (parent 22439 0 "}#;#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -4580000 -5470000)
+    (l -4580000 -3760000)))
+  (pcb:width 120000))
+ (obj 22439 49 path
+  (parent 22439 0 "}#<#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -4580000 -1440000)
+    (l -4580000 -90000)))
+  (pcb:width 120000))
+ (obj 22439 50 path
+  (parent 22439 0 "}#=#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 4580000 -5470000)
+    (l 4580000 -3760000)))
+  (pcb:width 120000))
+ (obj 22439 51 path
+  (parent 22439 0 "}#>#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 4580000 -1440000)
+    (l 4580000 -90000)))
+  (pcb:width 120000))
+ (obj 22439 52 path
+  (parent 22439 0 "}#?#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -5080000 -8340000)
+    (l 5080000 -8340000)
+    (l 5080000 230000)
+    (l -5080000 230000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 53 text
+  (parent 22439 0 "}#@#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000002a7cffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 54 body
+  (parent 22439 0 "}#A#Xd%")
+  (body:color 3099378431)
+  (body:height 3160000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "USB-C receptacle 16 pins (SMD) shell")
+  (geom
+   (path
+    (m -4470000 -7330000)
+    (l 4470000 -7330000)
+    (l 4470000 -30000)
+    (l -4470000 -30000)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-e788dbdd75508b57-1")
+  (sym:kind "padstack")
+  (sym:name "smd 0.60x1.15"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -300000 -575000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100809f49e0b08c01e0a712e0a712e0a712e0a71200")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -300000 -575000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100809f49e0b08c01e0a712e0a712e0a712e0a71200")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -300000 -575000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "0100809f49e0b08c01e0a712e0a712e0a712e0a71200")))
+ (obj 22439 9 symbol
+  (parent 0 0 "}#%#Xd%")
+  (doc:uid "000057a7-e788dbdd75508b57-2")
+  (sym:kind "padstack")
+  (sym:name "smd 0.30x1.15"))
+ (obj 22439 10 shape
+  (parent 22439 9 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -150000 -575000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100c0cf24e0b08c01f09309f09309f09309f0930900")))
+ (obj 22439 11 shape
+  (parent 22439 9 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -150000 -575000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100c0cf24e0b08c01f09309f09309f09309f0930900")))
+ (obj 22439 12 shape
+  (parent 22439 9 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -150000 -575000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "0100c0cf24e0b08c01f09309f09309f09309f0930900")))
+ (obj 22439 25 symbol
+  (parent 0 0 "}#&#Xd%")
+  (doc:uid "000057a7-e788dbdd75508b57-3")
+  (ps:drill 600000)
+  (ps:hole "slot")
+  (ps:plated true)
+  (ps:slot 1700000)
+  (ps:slot_rot 90000)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht slot 1.00x2.10/0.60x1.70"))
+ (obj 22439 26 shape
+  (parent 22439 25 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -500000 -1050000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "010080897ac0ac8002c0843dc0843dc0843dc0843d00")))
+ (obj 22439 27 shape
+  (parent 22439 25 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -500000 -1050000))
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "010080897ac0ac8002c0843dc0843dc0843dc0843d00")))
+ (obj 22439 28 shape
+  (parent 22439 25 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -500000 -1050000))
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "010080897ac0ac8002c0843dc0843dc0843dc0843d00")))
+ (obj 22439 29 shape
+  (parent 22439 25 "}#&#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -500000 -1050000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "010080897ac0ac8002c0843dc0843dc0843dc0843d00")))
+ (obj 22439 30 shape
+  (parent 22439 25 "}#'#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -500000 -1050000))
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "010080897ac0ac8002c0843dc0843dc0843dc0843d00")))
+ (obj 22439 32 symbol
+  (parent 0 0 "}#'#Xd%")
+  (doc:uid "000057a7-e788dbdd75508b57-4")
+  (ps:drill 600000)
+  (ps:hole "slot")
+  (ps:plated true)
+  (ps:slot 1400000)
+  (ps:slot_rot 90000)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht slot 1.00x1.80/0.60x1.40"))
+ (obj 22439 33 shape
+  (parent 22439 32 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -500000 -900000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "010080897a80dddb01c0843dc0843dc0843dc0843d00")))
+ (obj 22439 34 shape
+  (parent 22439 32 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -500000 -900000))
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "010080897a80dddb01c0843dc0843dc0843dc0843d00")))
+ (obj 22439 35 shape
+  (parent 22439 32 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -500000 -900000))
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "010080897a80dddb01c0843dc0843dc0843dc0843d00")))
+ (obj 22439 36 shape
+  (parent 22439 32 "}#&#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -500000 -900000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "010080897a80dddb01c0843dc0843dc0843dc0843d00")))
+ (obj 22439 37 shape
+  (parent 22439 32 "}#'#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -500000 -900000))
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "010080897a80dddb01c0843dc0843dc0843dc0843d00")))
+ (obj 22439 41 symbol
+  (parent 0 0 "}#(#Xd%")
+  (doc:uid "000057a7-e788dbdd75508b57-5")
+  (ps:drill 650000)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "npth 0.65"))
+ (obj 22439 42 shape
+  (parent 22439 41 "}###Xd%")
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0101a0ac4fa0ac4f0080f92b00")))
+ (obj 22439 43 shape
+  (parent 22439 41 "}#$#Xd%")
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "0101a0ac4fa0ac4f0080f92b00"))))

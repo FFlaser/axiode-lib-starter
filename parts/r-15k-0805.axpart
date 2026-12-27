@@ -1,0 +1,27 @@
+(axpart
+ (format axpart 1)
+ (part "starter-r-15k-0805-pt")
+ (name "Resistor 15 kΩ 1% (0805)")
+ (tag "15000Ω")
+ (tag "15k")
+ (tag "15kΩ")
+ (tag "axiode-starter")
+ (tag "ohm")
+ (category "Passives/Resistors")
+ (unit
+  (symbol "starter-resistor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-r-0805-fp")
+ (mpn "0805W8F1502T5E")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C17475.html")
+ (param "LCSC" "C17475")
+ (param "MPN" "0805W8F1502T5E")
+ (param "Manufacturer" "UNI-ROYAL (Uniroyal Elec)")
+ (param "RefDes" "R")
+ (param "Value" "15k"))

@@ -1,0 +1,41 @@
+(axpart
+ (format axpart 1)
+ (part "starter-w25q128jv-pt")
+ (name "W25Q128JV flash (SOIC-8, 208 mil)")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Memory")
+ (unit
+  (symbol "starter-w25q128jv-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "input")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "bidirectional")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "bidirectional")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "power_in")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "bidirectional")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "input")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "bidirectional")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "power_in")
+  (pads "8"))
+ (footprint "starter-soic-8-5.3x5.3-p1.27-fp")
+ (mpn "W25Q128JVSIQ")
+ (param "Datasheet" "https://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/?__locale=en&partNo=W25Q128JV")
+ (param "LCSC" "C97521")
+ (param "MPN" "W25Q128JVSIQ")
+ (param "Manufacturer" "Winbond")
+ (param "RefDes" "U")
+ (param "Value" "W25Q128JV"))

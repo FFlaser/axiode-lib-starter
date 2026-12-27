@@ -1,0 +1,15 @@
+(axpart
+ (format axpart 1)
+ (part "starter-mounting-hole-m2.5-pad-pt")
+ (name "Mounting hole M2.5 (plated)")
+ (tag "axiode-starter")
+ (category "Mechanical/Mounting holes")
+ (unit
+  (symbol "starter-mounting-hole-plated-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (footprint "starter-mounting-hole-m2.5-pad-fp")
+ (param "RefDes" "H")
+ (param "Value" "M2.5"))

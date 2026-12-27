@@ -1,0 +1,297 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-sw-push-6x6-smd-fp")
+ (name "Tactile switch 6x6 mm (SMD)")
+ (tag "TS04-66-73-BK-160-SMT")
+ (tag "axiode-starter")
+ (category "SMD/Switches")
+ (pad "1")
+ (pad "2")
+ (pad "3")
+ (pad "4")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-0000000000000000bac8e25be593205a"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-bac8e25be593205a-0")
+  (sym:kind "footprint")
+  (sym:name "Tactile switch 6x6 mm (SMD)"))
+ (obj 22439 5 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -4300000 -2250000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 6 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -4300000 2250000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 7 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 4300000 -2250000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 8 pad
+  (parent 22439 0 "}#&#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 4300000 2250000))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 9 path
+  (parent 22439 0 "}#'#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -3000000 -3000000)
+    (l 3000000 -3000000)
+    (l 3000000 3000000)
+    (l -3000000 3000000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 10 path
+  (parent 22439 0 "}#(#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m 1750000 0)
+    (c 1750000 966498 966498 1750000 0 1750000)
+    (c -966498 1750000 -1750000 966498 -1750000 0)
+    (c -1750000 -966498 -966498 -1750000 0 -1750000)
+    (c 966498 -1750000 1750000 -966498 1750000 0)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 11 path
+  (parent 22439 0 "}#)#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3110000 -3110000)
+    (l 3110000 -3110000)))
+  (pcb:width 120000))
+ (obj 22439 12 path
+  (parent 22439 0 "}#*#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3110000 3110000)
+    (l 3110000 3110000)))
+  (pcb:width 120000))
+ (obj 22439 13 path
+  (parent 22439 0 "}#+#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3110000 -3110000)
+    (l -3110000 3110000)))
+  (pcb:width 120000))
+ (obj 22439 14 path
+  (parent 22439 0 "}#,#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 3110000 -3110000)
+    (l 3110000 3110000)))
+  (pcb:width 120000))
+ (obj 22439 15 path
+  (parent 22439 0 "}#-#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -5540581 -2951467)
+    (c -5540581 -2896238 -5585353 -2851467 -5640581 -2851467)
+    (c -5695809 -2851467 -5740581 -2896238 -5740581 -2951467)
+    (c -5740581 -3006695 -5695809 -3051467 -5640581 -3051467)
+    (c -5585353 -3051467 -5540581 -3006695 -5540581 -2951467)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 16 path
+  (parent 22439 0 "}#.#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -5360000 -3260000)
+    (l 5360000 -3260000)
+    (l 5360000 3260000)
+    (l -5360000 3260000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 17 text
+  (parent 22439 0 "}#/#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000c0adc9ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 18 body
+  (parent 22439 0 "}#0#Xd%")
+  (body:color 3368600831)
+  (body:height 300000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Tactile switch 6x6 mm (SMD) lead 1")
+  (geom
+   (path
+    (m -4500000 -2600000)
+    (l -3000000 -2600000)
+    (l -3000000 -1900000)
+    (l -4500000 -1900000)
+    (z))))
+ (obj 22439 19 body
+  (parent 22439 0 "}#1#Xd%")
+  (body:color 3368600831)
+  (body:height 300000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Tactile switch 6x6 mm (SMD) lead 2")
+  (geom
+   (path
+    (m -4500000 1900000)
+    (l -3000000 1900000)
+    (l -3000000 2600000)
+    (l -4500000 2600000)
+    (z))))
+ (obj 22439 20 body
+  (parent 22439 0 "}#2#Xd%")
+  (body:color 3368600831)
+  (body:height 300000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Tactile switch 6x6 mm (SMD) lead 3")
+  (geom
+   (path
+    (m 3000000 -2600000)
+    (l 4500000 -2600000)
+    (l 4500000 -1900000)
+    (l 3000000 -1900000)
+    (z))))
+ (obj 22439 21 body
+  (parent 22439 0 "}#3#Xd%")
+  (body:color 3368600831)
+  (body:height 300000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Tactile switch 6x6 mm (SMD) lead 4")
+  (geom
+   (path
+    (m 3000000 1900000)
+    (l 4500000 1900000)
+    (l 4500000 2600000)
+    (l 3000000 2600000)
+    (z))))
+ (obj 22439 22 body
+  (parent 22439 0 "}#4#Xd%")
+  (body:color 724249599)
+  (body:height 3200000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Tactile switch 6x6 mm (SMD) body")
+  (geom
+   (path
+    (m -3000000 -3000000)
+    (l 3000000 -3000000)
+    (l 3000000 3000000)
+    (l -3000000 3000000)
+    (z))))
+ (obj 22439 23 body
+  (parent 22439 0 "}#5#Xd%")
+  (body:color 3099378431)
+  (body:height 3450000)
+  (body:kind "extruded")
+  (body:standoff 3200000)
+  (doc:name "Tactile switch 6x6 mm (SMD) cover")
+  (geom
+   (path
+    (m -3000000 -3000000)
+    (l 3000000 -3000000)
+    (l 3000000 3000000)
+    (l -3000000 3000000)
+    (z))))
+ (obj 22439 24 body
+  (parent 22439 0 "}#6#Xd%")
+  (body:color 724249599)
+  (body:height 7300000)
+  (body:kind "extruded")
+  (body:standoff 3450000)
+  (doc:name "Tactile switch 6x6 mm (SMD) button")
+  (geom
+   (path
+    (m 1750000 0)
+    (l 1716374 341408)
+    (l 1616789 669696)
+    (l 1455072 972248)
+    (l 1237437 1237437)
+    (l 972248 1455072)
+    (l 669696 1616789)
+    (l 341408 1716374)
+    (l 0 1750000)
+    (l -341408 1716374)
+    (l -669696 1616789)
+    (l -972248 1455072)
+    (l -1237437 1237437)
+    (l -1455072 972248)
+    (l -1616789 669696)
+    (l -1716374 341408)
+    (l -1750000 0)
+    (l -1716374 -341408)
+    (l -1616789 -669696)
+    (l -1455072 -972248)
+    (l -1237437 -1237437)
+    (l -972248 -1455072)
+    (l -669696 -1616789)
+    (l -341408 -1716374)
+    (l 0 -1750000)
+    (l 341408 -1716374)
+    (l 669696 -1616789)
+    (l 972248 -1455072)
+    (l 1237437 -1237437)
+    (l 1455072 -972248)
+    (l 1616789 -669696)
+    (l 1716374 -341408)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-bac8e25be593205a-1")
+  (sym:kind "padstack")
+  (sym:name "smd 1.60x1.40"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -800000 -700000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "010080a8c30180f3aa01a0c21ea0c21ea0c21ea0c21e00")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -800000 -700000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "010080a8c30180f3aa01a0c21ea0c21ea0c21ea0c21e00")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -800000 -700000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "010080a8c30180f3aa01a0c21ea0c21ea0c21ea0c21e00"))))

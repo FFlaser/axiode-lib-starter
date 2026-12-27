@@ -1,0 +1,136 @@
+(axsym
+ (format axsym 1)
+ (symbol "starter-buzzer-12mm-sy")
+ (name "Buzzer 5 V (12 mm)")
+ (tag "axiode-starter")
+ (category "Electromechanical/Buzzers")
+ (drawings "symbol"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "0000ba5e-000000000000000078b5aba07a1e91b1"))
+ (obj 47710 0 path
+  (parent 0 0 "}###=i(")
+  (fill 3874814719)
+  (geom
+   (path
+    (m 4000000 0)
+    (c 4000000 2209139 2209139 4000000 0 4000000)
+    (c -2209139 4000000 -4000000 2209139 -4000000 0)
+    (c -4000000 -2209139 -2209139 -4000000 0 -4000000)
+    (c 2209139 -4000000 4000000 -2209139 4000000 0)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 1 path
+  (parent 0 0 "}#$#=i(")
+  (geom
+   (path
+    (m 1500000 0)
+    (c 1500000 828427 828427 1500000 0 1500000)
+    (c -828427 1500000 -1500000 828427 -1500000 0)
+    (c -1500000 -828427 -828427 -1500000 0 -1500000)
+    (c 828427 -1500000 1500000 -828427 1500000 0)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 2 path
+  (parent 0 0 "}#%#=i(")
+  (geom
+   (path
+    (m -7600000 -2000000)
+    (l -6000000 -2000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 3 path
+  (parent 0 0 "}#&#=i(")
+  (geom
+   (path
+    (m -6800000 -2800000)
+    (l -6800000 -1200000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 4 group
+  (parent 0 0 "}#'#=i(")
+  (doc:name "Pin 1")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "1")
+  (sym:params
+   (params
+    (number "1"))))
+ (obj 47710 5 path
+  (parent 47710 4 "}###=i(")
+  (geom
+   (path
+    (m -10000000 0)
+    (l -4000000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 6 text
+  (parent 47710 4 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "f85f8fffffffffffd0a8faffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720131")))
+ (obj 47710 7 group
+  (parent 0 0 "}#(#=i(")
+  (doc:name "Pin 2")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "2")
+  (sym:params
+   (params
+    (number "2"))))
+ (obj 47710 8 path
+  (parent 47710 7 "}###=i(")
+  (geom
+   (path
+    (m 10000000 0)
+    (l 4000000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 9 text
+  (parent 47710 7 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "78ff640000000000d0a8faffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720132")))
+ (obj 47710 10 text
+  (parent 0 0 "}#)#=i(")
+  (doc:name "RefDes")
+  (fill 640827903)
+  (text:anchor
+   (bytes "0000000000000000a013acffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "03010300c096b102000000010b73656c662e52656644657302425a")))
+ (obj 47710 11 text
+  (parent 0 0 "}#*#=i(")
+  (doc:name "Value")
+  (fill 1533771007)
+  (text:anchor
+   (bytes "0000000000000000e070720000000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "03010300c096b102000000010a73656c662e56616c75650642757a7a6572"))))

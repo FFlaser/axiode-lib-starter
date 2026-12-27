@@ -1,0 +1,218 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-cp-radial-d5.0-p2.00-fp")
+ (name "Electrolytic capacitor 5 mm (pitch 2.0 mm)")
+ (tag "CP_Radial_D5.0mm_P2.00mm")
+ (tag "axiode-starter")
+ (category "THT/Capacitors")
+ (pad "1")
+ (pad "2")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-00000000000000009b1dc6b64925b115"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-9b1dc6b64925b115-0")
+  (sym:kind "footprint")
+  (sym:name "Electrolytic capacitor 5 mm (pitch 2.0 mm)"))
+ (obj 22439 7 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1000000 0))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 14 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1000000 0))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 15 path
+  (parent 22439 0 "}#%#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m 2500000 0)
+    (c 2500000 1380712 1380712 2500000 0 2500000)
+    (c -1380712 2500000 -2500000 1380712 -2500000 0)
+    (c -2500000 -1380712 -1380712 -2500000 0 -2500000)
+    (c 1380712 -2500000 2500000 -1380712 2500000 0)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 16 path
+  (parent 22439 0 "}#&#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 2620000 0)
+    (c 2620000 1446986 1446986 2620000 0 2620000)
+    (c -1446986 2620000 -2620000 1446986 -2620000 0)
+    (c -2620000 -1446986 -1446986 -2620000 0 -2620000)
+    (c 1446986 -2620000 2620000 -1446986 2620000 0)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 17 path
+  (parent 22439 0 "}#'#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2500000 -2000000)
+    (l -1500000 -2000000)))
+  (pcb:width 120000))
+ (obj 22439 18 path
+  (parent 22439 0 "}#(#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2000000 -2500000)
+    (l -2000000 -1500000)))
+  (pcb:width 120000))
+ (obj 22439 19 path
+  (parent 22439 0 "}#)#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -2760000 -2760000)
+    (l 2760000 -2760000)
+    (l 2760000 2760000)
+    (l -2760000 2760000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 20 text
+  (parent 22439 0 "}#*#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000e04ed1ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 21 body
+  (parent 22439 0 "}#+#Xd%")
+  (body:color 725243391)
+  (body:height 11000000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "CP_Radial_D5.0mm_P2.00mm body")
+  (geom
+   (path
+    (m 2500000 0)
+    (l 2451963 487726)
+    (l 2309699 956709)
+    (l 2078674 1388926)
+    (l 1767767 1767767)
+    (l 1388926 2078674)
+    (l 956709 2309699)
+    (l 487726 2451963)
+    (l 0 2500000)
+    (l -487726 2451963)
+    (l -956709 2309699)
+    (l -1388926 2078674)
+    (l -1767767 1767767)
+    (l -2078674 1388926)
+    (l -2309699 956709)
+    (l -2451963 487726)
+    (l -2500000 0)
+    (l -2451963 -487726)
+    (l -2309699 -956709)
+    (l -2078674 -1388926)
+    (l -1767767 -1767767)
+    (l -1388926 -2078674)
+    (l -956709 -2309699)
+    (l -487726 -2451963)
+    (l 0 -2500000)
+    (l 487726 -2451963)
+    (l 956709 -2309699)
+    (l 1388926 -2078674)
+    (l 1767767 -1767767)
+    (l 2078674 -1388926)
+    (l 2309699 -956709)
+    (l 2451963 -487726)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-9b1dc6b64925b115-1")
+  (ps:drill 800000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht square 1.60x1.60/0.80"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -800000 -800000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "010080a8c30180a8c3010000000000")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -800000 -800000))
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "010080a8c30180a8c3010000000000")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -800000 -800000))
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "010080a8c30180a8c3010000000000")))
+ (obj 22439 5 shape
+  (parent 22439 1 "}#&#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -800000 -800000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "010080a8c30180a8c3010000000000")))
+ (obj 22439 6 shape
+  (parent 22439 1 "}#'#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -800000 -800000))
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "010080a8c30180a8c3010000000000")))
+ (obj 22439 8 symbol
+  (parent 0 0 "}#%#Xd%")
+  (doc:uid "000057a7-9b1dc6b64925b115-2")
+  (ps:drill 800000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht round 1.60x1.60/0.80"))
+ (obj 22439 9 shape
+  (parent 22439 8 "}###Xd%")
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "010180a8c30180a8c3010080f92b00")))
+ (obj 22439 10 shape
+  (parent 22439 8 "}#$#Xd%")
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "010180a8c30180a8c3010080f92b00")))
+ (obj 22439 11 shape
+  (parent 22439 8 "}#%#Xd%")
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "010180a8c30180a8c3010080f92b00")))
+ (obj 22439 12 shape
+  (parent 22439 8 "}#&#Xd%")
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "010180a8c30180a8c3010080f92b00")))
+ (obj 22439 13 shape
+  (parent 22439 8 "}#'#Xd%")
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "010180a8c30180a8c3010080f92b00"))))

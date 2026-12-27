@@ -1,0 +1,248 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-led-ws2812b-5050-fp")
+ (name "LED WS2812B (5050)")
+ (tag "LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm")
+ (tag "axiode-starter")
+ (category "SMD/LEDs")
+ (pad "1")
+ (pad "2")
+ (pad "3")
+ (pad "4")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-0000000000000000717afd6289fd0dff"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-717afd6289fd0dff-0")
+  (sym:kind "footprint")
+  (sym:name "LED WS2812B (5050)"))
+ (obj 22439 5 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2450000 -1600000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 6 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2450000 1600000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 7 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2450000 1600000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 8 pad
+  (parent 22439 0 "}#&#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2450000 -1600000))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 9 path
+  (parent 22439 0 "}#'#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -1700000 -2500000)
+    (l 2500000 -2500000)
+    (l 2500000 2500000)
+    (l -2500000 2500000)
+    (l -2500000 -1700000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 10 path
+  (parent 22439 0 "}#(#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2610000 -2610000)
+    (l 2610000 -2610000)))
+  (pcb:width 120000))
+ (obj 22439 11 path
+  (parent 22439 0 "}#)#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2610000 2610000)
+    (l 2610000 2610000)))
+  (pcb:width 120000))
+ (obj 22439 12 path
+  (parent 22439 0 "}#*#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2610000 -2610000)
+    (l -2610000 -2360000)))
+  (pcb:width 120000))
+ (obj 22439 13 path
+  (parent 22439 0 "}#+#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2610000 -840000)
+    (l -2610000 840000)))
+  (pcb:width 120000))
+ (obj 22439 14 path
+  (parent 22439 0 "}#,#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2610000 2360000)
+    (l -2610000 2610000)))
+  (pcb:width 120000))
+ (obj 22439 15 path
+  (parent 22439 0 "}#-#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 2610000 -2610000)
+    (l 2610000 -2360000)))
+  (pcb:width 120000))
+ (obj 22439 16 path
+  (parent 22439 0 "}#.#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 2610000 -840000)
+    (l 2610000 840000)))
+  (pcb:width 120000))
+ (obj 22439 17 path
+  (parent 22439 0 "}#/#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 2610000 2360000)
+    (l 2610000 2610000)))
+  (pcb:width 120000))
+ (obj 22439 18 path
+  (parent 22439 0 "}#0#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3481477 -2338924)
+    (c -3481477 -2283695 -3526249 -2238924 -3581477 -2238924)
+    (c -3636706 -2238924 -3681477 -2283695 -3681477 -2338924)
+    (c -3681477 -2394152 -3636706 -2438924 -3581477 -2438924)
+    (c -3526249 -2438924 -3481477 -2394152 -3481477 -2338924)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 19 path
+  (parent 22439 0 "}#1#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -3460000 -2760000)
+    (l 3460000 -2760000)
+    (l 3460000 2760000)
+    (l -3460000 2760000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 20 text
+  (parent 22439 0 "}#2#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000e04ed1ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 21 body
+  (parent 22439 0 "}#3#Xd%")
+  (body:color 4076007167)
+  (body:height 1600000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm body")
+  (geom
+   (path
+    (m -2500000 -2500000)
+    (l 2500000 -2500000)
+    (l 2500000 2500000)
+    (l -2500000 2500000)
+    (z))))
+ (obj 22439 22 body
+  (parent 22439 0 "}#4#Xd%")
+  (body:color 4294496511)
+  (body:height 1610000)
+  (body:kind "extruded")
+  (body:standoff 1600000)
+  (doc:name "LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm lens")
+  (geom
+   (path
+    (m 1800000 0)
+    (l 1765414 351163)
+    (l 1662983 688830)
+    (l 1496645 1000026)
+    (l 1272792 1272792)
+    (l 1000026 1496645)
+    (l 688830 1662983)
+    (l 351163 1765414)
+    (l 0 1800000)
+    (l -351163 1765414)
+    (l -688830 1662983)
+    (l -1000026 1496645)
+    (l -1272792 1272792)
+    (l -1496645 1000026)
+    (l -1662983 688830)
+    (l -1765414 351163)
+    (l -1800000 0)
+    (l -1765414 -351163)
+    (l -1662983 -688830)
+    (l -1496645 -1000026)
+    (l -1272792 -1272792)
+    (l -1000026 -1496645)
+    (l -688830 -1662983)
+    (l -351163 -1765414)
+    (l 0 -1800000)
+    (l 351163 -1765414)
+    (l 688830 -1662983)
+    (l 1000026 -1496645)
+    (l 1272792 -1272792)
+    (l 1496645 -1000026)
+    (l 1662983 -688830)
+    (l 1765414 -351163)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-717afd6289fd0dff-1")
+  (sym:kind "padstack")
+  (sym:name "smd 1.50x1.00"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -750000 -500000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100c08db70180897aa0c21ea0c21ea0c21ea0c21e00")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -750000 -500000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100c08db70180897aa0c21ea0c21ea0c21ea0c21e00")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -750000 -500000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "0100c08db70180897aa0c21ea0c21ea0c21ea0c21e00"))))

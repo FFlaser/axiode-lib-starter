@@ -1,0 +1,40 @@
+(axpart
+ (format axpart 1)
+ (part "starter-jst-xh-1x08-pt")
+ (name "JST XH 8 pins, 2.5 mm (vertical)")
+ (tag "axiode-starter")
+ (category "Connectors/JST")
+ (unit
+  (symbol "starter-conn-1x08-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "passive")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "passive")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "passive")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "passive")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "passive")
+  (pads "8"))
+ (footprint "starter-jst-xh-1x08-vertical-fp")
+ (mpn "B8B-XH-A")
+ (param "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf")
+ (param "MPN" "B8B-XH-A")
+ (param "Manufacturer" "JST")
+ (param "RefDes" "J")
+ (param "Value" "XH 8"))

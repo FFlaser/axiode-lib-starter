@@ -1,0 +1,33 @@
+(axpart
+ (format axpart 1)
+ (part "starter-jst-sh-1x06-pt")
+ (name "JST SH 6 pins, 1.0 mm (side entry)")
+ (tag "axiode-starter")
+ (category "Connectors/JST")
+ (unit
+  (symbol "starter-conn-1x06-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "passive")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "passive")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "passive")
+  (pads "6"))
+ (footprint "starter-jst-sh-1x06-side-fp")
+ (mpn "SM06B-SRSS-TB")
+ (param "MPN" "SM06B-SRSS-TB")
+ (param "Manufacturer" "JST")
+ (param "RefDes" "J")
+ (param "Value" "SH 6"))

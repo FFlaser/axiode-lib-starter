@@ -1,0 +1,683 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-dip-14-w7.62-fp")
+ (name "DIP-14 (7.62 mm)")
+ (tag "DIP-14_W7.62mm")
+ (tag "axiode-starter")
+ (category "THT/DIP")
+ (pad "1")
+ (pad "10")
+ (pad "11")
+ (pad "12")
+ (pad "13")
+ (pad "14")
+ (pad "2")
+ (pad "3")
+ (pad "4")
+ (pad "5")
+ (pad "6")
+ (pad "7")
+ (pad "8")
+ (pad "9")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-0000000000000000a5afaa432537590d"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-a5afaa432537590d-0")
+  (sym:kind "footprint")
+  (sym:name "DIP-14 (7.62 mm)"))
+ (obj 22439 7 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -3810000 -7620000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 14 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -3810000 -5080000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 15 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -3810000 -2540000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 16 pad
+  (parent 22439 0 "}#&#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -3810000 0))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 17 pad
+  (parent 22439 0 "}#'#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -3810000 2540000))
+  (pad:name "5")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 18 pad
+  (parent 22439 0 "}#(#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -3810000 5080000))
+  (pad:name "6")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 19 pad
+  (parent 22439 0 "}#)#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -3810000 7620000))
+  (pad:name "7")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 20 pad
+  (parent 22439 0 "}#*#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 3810000 7620000))
+  (pad:name "8")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 21 pad
+  (parent 22439 0 "}#+#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 3810000 5080000))
+  (pad:name "9")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 22 pad
+  (parent 22439 0 "}#,#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 3810000 2540000))
+  (pad:name "10")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 23 pad
+  (parent 22439 0 "}#-#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 3810000 0))
+  (pad:name "11")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 24 pad
+  (parent 22439 0 "}#.#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 3810000 -2540000))
+  (pad:name "12")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 25 pad
+  (parent 22439 0 "}#/#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 3810000 -5080000))
+  (pad:name "13")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 26 pad
+  (parent 22439 0 "}#0#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 3810000 -7620000))
+  (pad:name "14")
+  (pcb:stack
+   (ref 22439 8)))
+ (obj 22439 27 path
+  (parent 22439 0 "}#1#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -2175000 -9525000)
+    (l 3175000 -9525000)
+    (l 3175000 9525000)
+    (l -3175000 9525000)
+    (l -3175000 -8525000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 28 path
+  (parent 22439 0 "}#2#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1000000 -9635000)
+    (c -1000000 -9082715 -552285 -8635000 0 -8635000)
+    (c 552285 -8635000 1000000 -9082715 1000000 -9635000)))
+  (pcb:width 120000))
+ (obj 22439 29 path
+  (parent 22439 0 "}#3#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1000000 -9635000)
+    (l -2750000 -9635000)
+    (l -2750000 9635000)
+    (l 2750000 9635000)
+    (l 2750000 -9635000)
+    (l 1000000 -9635000)))
+  (pcb:width 120000))
+ (obj 22439 30 path
+  (parent 22439 0 "}#4#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -4870000 -9780000)
+    (l 4870000 -9780000)
+    (l 4870000 9780000)
+    (l -4870000 9780000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 31 text
+  (parent 22439 0 "}#5#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000003166ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 32 body
+  (parent 22439 0 "}#6#Xd%")
+  (body:color 707406591)
+  (body:height 3800000)
+  (body:kind "extruded")
+  (body:standoff 500000)
+  (doc:name "DIP-14_W7.62mm body")
+  (geom
+   (path
+    (m -3175000 -9525000)
+    (l 3175000 -9525000)
+    (l 3175000 9525000)
+    (l -3175000 9525000)
+    (z))))
+ (obj 22439 33 body
+  (parent 22439 0 "}#7#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "DIP-14_W7.62mm pin 1 leg")
+  (geom
+   (path
+    (m -4060000 -7870000)
+    (l -3560000 -7870000)
+    (l -3560000 -7370000)
+    (l -4060000 -7370000)
+    (z))))
+ (obj 22439 34 body
+  (parent 22439 0 "}#8#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 1600000)
+  (doc:name "DIP-14_W7.62mm pin 1 shoulder")
+  (geom
+   (path
+    (m -4060000 -8370000)
+    (l -3175000 -8370000)
+    (l -3175000 -6870000)
+    (l -4060000 -6870000)
+    (z))))
+ (obj 22439 35 body
+  (parent 22439 0 "}#9#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "DIP-14_W7.62mm pin 2 leg")
+  (geom
+   (path
+    (m -4060000 -5330000)
+    (l -3560000 -5330000)
+    (l -3560000 -4830000)
+    (l -4060000 -4830000)
+    (z))))
+ (obj 22439 36 body
+  (parent 22439 0 "}#:#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 1600000)
+  (doc:name "DIP-14_W7.62mm pin 2 shoulder")
+  (geom
+   (path
+    (m -4060000 -5830000)
+    (l -3175000 -5830000)
+    (l -3175000 -4330000)
+    (l -4060000 -4330000)
+    (z))))
+ (obj 22439 37 body
+  (parent 22439 0 "}#;#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "DIP-14_W7.62mm pin 3 leg")
+  (geom
+   (path
+    (m -4060000 -2790000)
+    (l -3560000 -2790000)
+    (l -3560000 -2290000)
+    (l -4060000 -2290000)
+    (z))))
+ (obj 22439 38 body
+  (parent 22439 0 "}#<#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 1600000)
+  (doc:name "DIP-14_W7.62mm pin 3 shoulder")
+  (geom
+   (path
+    (m -4060000 -3290000)
+    (l -3175000 -3290000)
+    (l -3175000 -1790000)
+    (l -4060000 -1790000)
+    (z))))
+ (obj 22439 39 body
+  (parent 22439 0 "}#=#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "DIP-14_W7.62mm pin 4 leg")
+  (geom
+   (path
+    (m -4060000 -250000)
+    (l -3560000 -250000)
+    (l -3560000 250000)
+    (l -4060000 250000)
+    (z))))
+ (obj 22439 40 body
+  (parent 22439 0 "}#>#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 1600000)
+  (doc:name "DIP-14_W7.62mm pin 4 shoulder")
+  (geom
+   (path
+    (m -4060000 -750000)
+    (l -3175000 -750000)
+    (l -3175000 750000)
+    (l -4060000 750000)
+    (z))))
+ (obj 22439 41 body
+  (parent 22439 0 "}#?#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "DIP-14_W7.62mm pin 5 leg")
+  (geom
+   (path
+    (m -4060000 2290000)
+    (l -3560000 2290000)
+    (l -3560000 2790000)
+    (l -4060000 2790000)
+    (z))))
+ (obj 22439 42 body
+  (parent 22439 0 "}#@#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 1600000)
+  (doc:name "DIP-14_W7.62mm pin 5 shoulder")
+  (geom
+   (path
+    (m -4060000 1790000)
+    (l -3175000 1790000)
+    (l -3175000 3290000)
+    (l -4060000 3290000)
+    (z))))
+ (obj 22439 43 body
+  (parent 22439 0 "}#A#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "DIP-14_W7.62mm pin 6 leg")
+  (geom
+   (path
+    (m -4060000 4830000)
+    (l -3560000 4830000)
+    (l -3560000 5330000)
+    (l -4060000 5330000)
+    (z))))
+ (obj 22439 44 body
+  (parent 22439 0 "}#B#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 1600000)
+  (doc:name "DIP-14_W7.62mm pin 6 shoulder")
+  (geom
+   (path
+    (m -4060000 4330000)
+    (l -3175000 4330000)
+    (l -3175000 5830000)
+    (l -4060000 5830000)
+    (z))))
+ (obj 22439 45 body
+  (parent 22439 0 "}#C#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "DIP-14_W7.62mm pin 7 leg")
+  (geom
+   (path
+    (m -4060000 7370000)
+    (l -3560000 7370000)
+    (l -3560000 7870000)
+    (l -4060000 7870000)
+    (z))))
+ (obj 22439 46 body
+  (parent 22439 0 "}#D#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 1600000)
+  (doc:name "DIP-14_W7.62mm pin 7 shoulder")
+  (geom
+   (path
+    (m -4060000 6870000)
+    (l -3175000 6870000)
+    (l -3175000 8370000)
+    (l -4060000 8370000)
+    (z))))
+ (obj 22439 47 body
+  (parent 22439 0 "}#E#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "DIP-14_W7.62mm pin 8 leg")
+  (geom
+   (path
+    (m 3560000 7370000)
+    (l 4060000 7370000)
+    (l 4060000 7870000)
+    (l 3560000 7870000)
+    (z))))
+ (obj 22439 48 body
+  (parent 22439 0 "}#F#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 1600000)
+  (doc:name "DIP-14_W7.62mm pin 8 shoulder")
+  (geom
+   (path
+    (m 3175000 6870000)
+    (l 4060000 6870000)
+    (l 4060000 8370000)
+    (l 3175000 8370000)
+    (z))))
+ (obj 22439 49 body
+  (parent 22439 0 "}#G#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "DIP-14_W7.62mm pin 9 leg")
+  (geom
+   (path
+    (m 3560000 4830000)
+    (l 4060000 4830000)
+    (l 4060000 5330000)
+    (l 3560000 5330000)
+    (z))))
+ (obj 22439 50 body
+  (parent 22439 0 "}#H#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 1600000)
+  (doc:name "DIP-14_W7.62mm pin 9 shoulder")
+  (geom
+   (path
+    (m 3175000 4330000)
+    (l 4060000 4330000)
+    (l 4060000 5830000)
+    (l 3175000 5830000)
+    (z))))
+ (obj 22439 51 body
+  (parent 22439 0 "}#I#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "DIP-14_W7.62mm pin 10 leg")
+  (geom
+   (path
+    (m 3560000 2290000)
+    (l 4060000 2290000)
+    (l 4060000 2790000)
+    (l 3560000 2790000)
+    (z))))
+ (obj 22439 52 body
+  (parent 22439 0 "}#J#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 1600000)
+  (doc:name "DIP-14_W7.62mm pin 10 shoulder")
+  (geom
+   (path
+    (m 3175000 1790000)
+    (l 4060000 1790000)
+    (l 4060000 3290000)
+    (l 3175000 3290000)
+    (z))))
+ (obj 22439 53 body
+  (parent 22439 0 "}#K#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "DIP-14_W7.62mm pin 11 leg")
+  (geom
+   (path
+    (m 3560000 -250000)
+    (l 4060000 -250000)
+    (l 4060000 250000)
+    (l 3560000 250000)
+    (z))))
+ (obj 22439 54 body
+  (parent 22439 0 "}#L#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 1600000)
+  (doc:name "DIP-14_W7.62mm pin 11 shoulder")
+  (geom
+   (path
+    (m 3175000 -750000)
+    (l 4060000 -750000)
+    (l 4060000 750000)
+    (l 3175000 750000)
+    (z))))
+ (obj 22439 55 body
+  (parent 22439 0 "}#M#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "DIP-14_W7.62mm pin 12 leg")
+  (geom
+   (path
+    (m 3560000 -2790000)
+    (l 4060000 -2790000)
+    (l 4060000 -2290000)
+    (l 3560000 -2290000)
+    (z))))
+ (obj 22439 56 body
+  (parent 22439 0 "}#N#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 1600000)
+  (doc:name "DIP-14_W7.62mm pin 12 shoulder")
+  (geom
+   (path
+    (m 3175000 -3290000)
+    (l 4060000 -3290000)
+    (l 4060000 -1790000)
+    (l 3175000 -1790000)
+    (z))))
+ (obj 22439 57 body
+  (parent 22439 0 "}#O#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "DIP-14_W7.62mm pin 13 leg")
+  (geom
+   (path
+    (m 3560000 -5330000)
+    (l 4060000 -5330000)
+    (l 4060000 -4830000)
+    (l 3560000 -4830000)
+    (z))))
+ (obj 22439 58 body
+  (parent 22439 0 "}#P#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 1600000)
+  (doc:name "DIP-14_W7.62mm pin 13 shoulder")
+  (geom
+   (path
+    (m 3175000 -5830000)
+    (l 4060000 -5830000)
+    (l 4060000 -4330000)
+    (l 3175000 -4330000)
+    (z))))
+ (obj 22439 59 body
+  (parent 22439 0 "}#Q#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "DIP-14_W7.62mm pin 14 leg")
+  (geom
+   (path
+    (m 3560000 -7870000)
+    (l 4060000 -7870000)
+    (l 4060000 -7370000)
+    (l 3560000 -7370000)
+    (z))))
+ (obj 22439 60 body
+  (parent 22439 0 "}#R#Xd%")
+  (body:color 3368600831)
+  (body:height 2000000)
+  (body:kind "extruded")
+  (body:standoff 1600000)
+  (doc:name "DIP-14_W7.62mm pin 14 shoulder")
+  (geom
+   (path
+    (m 3175000 -8370000)
+    (l 4060000 -8370000)
+    (l 4060000 -6870000)
+    (l 3175000 -6870000)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-a5afaa432537590d-1")
+  (ps:drill 800000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht square 1.60x1.60/0.80"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -800000 -800000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "010080a8c30180a8c3010000000000")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -800000 -800000))
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "010080a8c30180a8c3010000000000")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -800000 -800000))
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "010080a8c30180a8c3010000000000")))
+ (obj 22439 5 shape
+  (parent 22439 1 "}#&#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -800000 -800000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "010080a8c30180a8c3010000000000")))
+ (obj 22439 6 shape
+  (parent 22439 1 "}#'#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -800000 -800000))
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "010080a8c30180a8c3010000000000")))
+ (obj 22439 8 symbol
+  (parent 0 0 "}#%#Xd%")
+  (doc:uid "000057a7-a5afaa432537590d-2")
+  (ps:drill 800000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht round 1.60x1.60/0.80"))
+ (obj 22439 9 shape
+  (parent 22439 8 "}###Xd%")
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "010180a8c30180a8c3010080f92b00")))
+ (obj 22439 10 shape
+  (parent 22439 8 "}#$#Xd%")
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "010180a8c30180a8c3010080f92b00")))
+ (obj 22439 11 shape
+  (parent 22439 8 "}#%#Xd%")
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "010180a8c30180a8c3010080f92b00")))
+ (obj 22439 12 shape
+  (parent 22439 8 "}#&#Xd%")
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "010180a8c30180a8c3010080f92b00")))
+ (obj 22439 13 shape
+  (parent 22439 8 "}#'#Xd%")
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "010180a8c30180a8c3010080f92b00"))))

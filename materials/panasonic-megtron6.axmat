@@ -1,0 +1,10 @@
+(axmat
+ (format axmat 1)
+ (material "starter-panasonic-megtron6-mt")
+ (name "Panasonic MEGTRON 6 R-5775(K)")
+ (tag "axiode-starter")
+ (tag "laminate")
+ (category "Laminates/Panasonic")
+ (er "3.62")
+ (df "0.0046")
+ (freq "13000000000"))

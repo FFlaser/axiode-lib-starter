@@ -1,0 +1,25 @@
+(axpart
+ (format axpart 1)
+ (part "starter-mmbt3906-pt")
+ (name "MMBT3906 PNP (SOT-23)")
+ (tag "axiode-starter")
+ (category "Semiconductors/Transistors")
+ (unit
+  (symbol "starter-pnp-sot23-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (footprint "starter-sot-23-fp")
+ (mpn "MMBT3906LT1G")
+ (param "Datasheet" "https://www.onsemi.com/pdf/datasheet/mmbt3906lt1-d.pdf")
+ (param "MPN" "MMBT3906LT1G")
+ (param "Manufacturer" "onsemi")
+ (param "RefDes" "Q")
+ (param "Value" "MMBT3906"))

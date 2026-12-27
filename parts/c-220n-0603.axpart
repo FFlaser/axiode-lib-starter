@@ -1,0 +1,27 @@
+(axpart
+ (format axpart 1)
+ (part "starter-c-220n-0603-pt")
+ (name "Capacitor 220 nF 25 V X7R (0603)")
+ (tag "0.22uF")
+ (tag "0.22µF")
+ (tag "220n")
+ (tag "220nF")
+ (tag "axiode-starter")
+ (category "Passives/Capacitors")
+ (unit
+  (symbol "starter-capacitor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-c-0603-fp")
+ (mpn "CL10B224KA8NNNC")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C21120.html")
+ (param "LCSC" "C21120")
+ (param "MPN" "CL10B224KA8NNNC")
+ (param "Manufacturer" "Samsung Electro-Mechanics")
+ (param "RefDes" "C")
+ (param "Value" "220n"))

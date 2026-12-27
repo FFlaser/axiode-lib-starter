@@ -1,0 +1,25 @@
+(axpart
+ (format axpart 1)
+ (part "starter-c-22p-0603-pt")
+ (name "Capacitor 22 pF 50 V C0G (0603)")
+ (tag "22p")
+ (tag "22pF")
+ (tag "axiode-starter")
+ (category "Passives/Capacitors")
+ (unit
+  (symbol "starter-capacitor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-c-0603-fp")
+ (mpn "CL10C220JB8NNNC")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C1653.html")
+ (param "LCSC" "C1653")
+ (param "MPN" "CL10C220JB8NNNC")
+ (param "Manufacturer" "Samsung Electro-Mechanics")
+ (param "RefDes" "C")
+ (param "Value" "22p"))

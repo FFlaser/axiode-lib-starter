@@ -1,0 +1,28 @@
+(axpart
+ (format axpart 1)
+ (part "starter-jst-ph-1x04-pt")
+ (name "JST PH 4 pins, 2.0 mm (vertical)")
+ (tag "axiode-starter")
+ (category "Connectors/JST")
+ (unit
+  (symbol "starter-conn-1x04-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "passive")
+  (pads "4"))
+ (footprint "starter-jst-ph-1x04-vertical-fp")
+ (mpn "B4B-PH-K-S")
+ (param "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf")
+ (param "MPN" "B4B-PH-K-S")
+ (param "Manufacturer" "JST")
+ (param "RefDes" "J")
+ (param "Value" "PH 4"))

@@ -1,0 +1,530 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-msop-8-3x3-p0.65-fp")
+ (name "MSOP-8 (3x3 mm, pitch 0.65 mm)")
+ (tag "MSOP-8_3x3mm_P0.65mm")
+ (tag "axiode-starter")
+ (category "SMD/SOIC")
+ (pad "1")
+ (pad "2")
+ (pad "3")
+ (pad "4")
+ (pad "5")
+ (pad "6")
+ (pad "7")
+ (pad "8")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-000000000000000045feb493a5b8245c"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-45feb493a5b8245c-0")
+  (sym:kind "footprint")
+  (sym:name "MSOP-8 (3x3 mm, pitch 0.65 mm)"))
+ (obj 22439 5 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2150000 -975000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 6 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2150000 -325000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 7 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2150000 325000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 8 pad
+  (parent 22439 0 "}#&#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2150000 975000))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 9 pad
+  (parent 22439 0 "}#'#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2150000 975000))
+  (pad:name "5")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 10 pad
+  (parent 22439 0 "}#(#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2150000 325000))
+  (pad:name "6")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 11 pad
+  (parent 22439 0 "}#)#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2150000 -325000))
+  (pad:name "7")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 12 pad
+  (parent 22439 0 "}#*#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2150000 -975000))
+  (pad:name "8")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 13 path
+  (parent 22439 0 "}#+#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -750000 -1500000)
+    (l 1500000 -1500000)
+    (l 1500000 1500000)
+    (l -1500000 1500000)
+    (l -1500000 -750000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 14 path
+  (parent 22439 0 "}#,#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1610000 -1610000)
+    (l 1610000 -1610000)))
+  (pcb:width 120000))
+ (obj 22439 15 path
+  (parent 22439 0 "}#-#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1610000 1610000)
+    (l 1610000 1610000)))
+  (pcb:width 120000))
+ (obj 22439 16 path
+  (parent 22439 0 "}#.#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3158260 -1477583)
+    (c -3158260 -1422354 -3203031 -1377583 -3258260 -1377583)
+    (c -3313488 -1377583 -3358260 -1422354 -3358260 -1477583)
+    (c -3358260 -1532811 -3313488 -1577583 -3258260 -1577583)
+    (c -3203031 -1577583 -3158260 -1532811 -3158260 -1477583)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 17 path
+  (parent 22439 0 "}#/#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -3130000 -1760000)
+    (l 3130000 -1760000)
+    (l 3130000 1760000)
+    (l -3130000 1760000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 18 text
+  (parent 22439 0 "}#0#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "00000000000000002091e0ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 19 body
+  (parent 22439 0 "}#1#Xd%")
+  (body:color 707406591)
+  (body:height 950000)
+  (body:kind "extruded")
+  (body:standoff 75000)
+  (doc:name "MSOP-8_3x3mm_P0.65mm body")
+  (geom
+   (path
+    (m -1500000 -1500000)
+    (l 1500000 -1500000)
+    (l 1500000 1500000)
+    (l -1500000 1500000)
+    (z))))
+ (obj 22439 20 body
+  (parent 22439 0 "}#2#Xd%")
+  (body:color 3368600831)
+  (body:height 155000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 1 foot")
+  (geom
+   (path
+    (m -2450000 -1130000)
+    (l -1900000 -1130000)
+    (l -1900000 -820000)
+    (l -2450000 -820000)
+    (z))))
+ (obj 22439 21 body
+  (parent 22439 0 "}#3#Xd%")
+  (body:color 3368600831)
+  (body:height 590000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 1 riser")
+  (geom
+   (path
+    (m -2055000 -1130000)
+    (l -1900000 -1130000)
+    (l -1900000 -820000)
+    (l -2055000 -820000)
+    (z))))
+ (obj 22439 22 body
+  (parent 22439 0 "}#4#Xd%")
+  (body:color 3368600831)
+  (body:height 590000)
+  (body:kind "extruded")
+  (body:standoff 435000)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 1 shoulder")
+  (geom
+   (path
+    (m -1900000 -1130000)
+    (l -1500000 -1130000)
+    (l -1500000 -820000)
+    (l -1900000 -820000)
+    (z))))
+ (obj 22439 23 body
+  (parent 22439 0 "}#5#Xd%")
+  (body:color 3368600831)
+  (body:height 155000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 2 foot")
+  (geom
+   (path
+    (m -2450000 -480000)
+    (l -1900000 -480000)
+    (l -1900000 -170000)
+    (l -2450000 -170000)
+    (z))))
+ (obj 22439 24 body
+  (parent 22439 0 "}#6#Xd%")
+  (body:color 3368600831)
+  (body:height 590000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 2 riser")
+  (geom
+   (path
+    (m -2055000 -480000)
+    (l -1900000 -480000)
+    (l -1900000 -170000)
+    (l -2055000 -170000)
+    (z))))
+ (obj 22439 25 body
+  (parent 22439 0 "}#7#Xd%")
+  (body:color 3368600831)
+  (body:height 590000)
+  (body:kind "extruded")
+  (body:standoff 435000)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 2 shoulder")
+  (geom
+   (path
+    (m -1900000 -480000)
+    (l -1500000 -480000)
+    (l -1500000 -170000)
+    (l -1900000 -170000)
+    (z))))
+ (obj 22439 26 body
+  (parent 22439 0 "}#8#Xd%")
+  (body:color 3368600831)
+  (body:height 155000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 3 foot")
+  (geom
+   (path
+    (m -2450000 170000)
+    (l -1900000 170000)
+    (l -1900000 480000)
+    (l -2450000 480000)
+    (z))))
+ (obj 22439 27 body
+  (parent 22439 0 "}#9#Xd%")
+  (body:color 3368600831)
+  (body:height 590000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 3 riser")
+  (geom
+   (path
+    (m -2055000 170000)
+    (l -1900000 170000)
+    (l -1900000 480000)
+    (l -2055000 480000)
+    (z))))
+ (obj 22439 28 body
+  (parent 22439 0 "}#:#Xd%")
+  (body:color 3368600831)
+  (body:height 590000)
+  (body:kind "extruded")
+  (body:standoff 435000)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 3 shoulder")
+  (geom
+   (path
+    (m -1900000 170000)
+    (l -1500000 170000)
+    (l -1500000 480000)
+    (l -1900000 480000)
+    (z))))
+ (obj 22439 29 body
+  (parent 22439 0 "}#;#Xd%")
+  (body:color 3368600831)
+  (body:height 155000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 4 foot")
+  (geom
+   (path
+    (m -2450000 820000)
+    (l -1900000 820000)
+    (l -1900000 1130000)
+    (l -2450000 1130000)
+    (z))))
+ (obj 22439 30 body
+  (parent 22439 0 "}#<#Xd%")
+  (body:color 3368600831)
+  (body:height 590000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 4 riser")
+  (geom
+   (path
+    (m -2055000 820000)
+    (l -1900000 820000)
+    (l -1900000 1130000)
+    (l -2055000 1130000)
+    (z))))
+ (obj 22439 31 body
+  (parent 22439 0 "}#=#Xd%")
+  (body:color 3368600831)
+  (body:height 590000)
+  (body:kind "extruded")
+  (body:standoff 435000)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 4 shoulder")
+  (geom
+   (path
+    (m -1900000 820000)
+    (l -1500000 820000)
+    (l -1500000 1130000)
+    (l -1900000 1130000)
+    (z))))
+ (obj 22439 32 body
+  (parent 22439 0 "}#>#Xd%")
+  (body:color 3368600831)
+  (body:height 155000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 5 foot")
+  (geom
+   (path
+    (m 1900000 820000)
+    (l 2450000 820000)
+    (l 2450000 1130000)
+    (l 1900000 1130000)
+    (z))))
+ (obj 22439 33 body
+  (parent 22439 0 "}#?#Xd%")
+  (body:color 3368600831)
+  (body:height 590000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 5 riser")
+  (geom
+   (path
+    (m 1900000 820000)
+    (l 2055000 820000)
+    (l 2055000 1130000)
+    (l 1900000 1130000)
+    (z))))
+ (obj 22439 34 body
+  (parent 22439 0 "}#@#Xd%")
+  (body:color 3368600831)
+  (body:height 590000)
+  (body:kind "extruded")
+  (body:standoff 435000)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 5 shoulder")
+  (geom
+   (path
+    (m 1500000 820000)
+    (l 1900000 820000)
+    (l 1900000 1130000)
+    (l 1500000 1130000)
+    (z))))
+ (obj 22439 35 body
+  (parent 22439 0 "}#A#Xd%")
+  (body:color 3368600831)
+  (body:height 155000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 6 foot")
+  (geom
+   (path
+    (m 1900000 170000)
+    (l 2450000 170000)
+    (l 2450000 480000)
+    (l 1900000 480000)
+    (z))))
+ (obj 22439 36 body
+  (parent 22439 0 "}#B#Xd%")
+  (body:color 3368600831)
+  (body:height 590000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 6 riser")
+  (geom
+   (path
+    (m 1900000 170000)
+    (l 2055000 170000)
+    (l 2055000 480000)
+    (l 1900000 480000)
+    (z))))
+ (obj 22439 37 body
+  (parent 22439 0 "}#C#Xd%")
+  (body:color 3368600831)
+  (body:height 590000)
+  (body:kind "extruded")
+  (body:standoff 435000)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 6 shoulder")
+  (geom
+   (path
+    (m 1500000 170000)
+    (l 1900000 170000)
+    (l 1900000 480000)
+    (l 1500000 480000)
+    (z))))
+ (obj 22439 38 body
+  (parent 22439 0 "}#D#Xd%")
+  (body:color 3368600831)
+  (body:height 155000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 7 foot")
+  (geom
+   (path
+    (m 1900000 -480000)
+    (l 2450000 -480000)
+    (l 2450000 -170000)
+    (l 1900000 -170000)
+    (z))))
+ (obj 22439 39 body
+  (parent 22439 0 "}#E#Xd%")
+  (body:color 3368600831)
+  (body:height 590000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 7 riser")
+  (geom
+   (path
+    (m 1900000 -480000)
+    (l 2055000 -480000)
+    (l 2055000 -170000)
+    (l 1900000 -170000)
+    (z))))
+ (obj 22439 40 body
+  (parent 22439 0 "}#F#Xd%")
+  (body:color 3368600831)
+  (body:height 590000)
+  (body:kind "extruded")
+  (body:standoff 435000)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 7 shoulder")
+  (geom
+   (path
+    (m 1500000 -480000)
+    (l 1900000 -480000)
+    (l 1900000 -170000)
+    (l 1500000 -170000)
+    (z))))
+ (obj 22439 41 body
+  (parent 22439 0 "}#G#Xd%")
+  (body:color 3368600831)
+  (body:height 155000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 8 foot")
+  (geom
+   (path
+    (m 1900000 -1130000)
+    (l 2450000 -1130000)
+    (l 2450000 -820000)
+    (l 1900000 -820000)
+    (z))))
+ (obj 22439 42 body
+  (parent 22439 0 "}#H#Xd%")
+  (body:color 3368600831)
+  (body:height 590000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 8 riser")
+  (geom
+   (path
+    (m 1900000 -1130000)
+    (l 2055000 -1130000)
+    (l 2055000 -820000)
+    (l 1900000 -820000)
+    (z))))
+ (obj 22439 43 body
+  (parent 22439 0 "}#I#Xd%")
+  (body:color 3368600831)
+  (body:height 590000)
+  (body:kind "extruded")
+  (body:standoff 435000)
+  (doc:name "MSOP-8_3x3mm_P0.65mm pin 8 shoulder")
+  (geom
+   (path
+    (m 1500000 -1130000)
+    (l 1900000 -1130000)
+    (l 1900000 -820000)
+    (l 1500000 -820000)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-45feb493a5b8245c-1")
+  (sym:kind "padstack")
+  (sym:name "smd 1.45x0.50"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -725000 -250000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100a080b101c0843d90a10f90a10f90a10f90a10f00")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -725000 -250000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100a080b101c0843d90a10f90a10f90a10f90a10f00")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -725000 -250000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "0100a080b101c0843d90a10f90a10f90a10f90a10f00"))))

@@ -1,0 +1,27 @@
+(axpart
+ (format axpart 1)
+ (part "starter-c-10n-0603-pt")
+ (name "Capacitor 10 nF 50 V X7R (0603)")
+ (tag "0.01uF")
+ (tag "0.01µF")
+ (tag "10n")
+ (tag "10nF")
+ (tag "axiode-starter")
+ (category "Passives/Capacitors")
+ (unit
+  (symbol "starter-capacitor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-c-0603-fp")
+ (mpn "0603B103K500NT")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C57112.html")
+ (param "LCSC" "C57112")
+ (param "MPN" "0603B103K500NT")
+ (param "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)")
+ (param "RefDes" "C")
+ (param "Value" "10n"))

@@ -1,0 +1,22 @@
+(axpart
+ (format axpart 1)
+ (part "starter-1n5819-pt")
+ (name "1N5819 (DO-41)")
+ (tag "axiode-starter")
+ (category "Semiconductors/Diodes")
+ (unit
+  (symbol "starter-schottky-diode-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-d-do-41-p10.16-fp")
+ (mpn "1N5819")
+ (param "Datasheet" "https://www.onsemi.com/pdf/datasheet/1n5817-d.pdf")
+ (param "MPN" "1N5819")
+ (param "Manufacturer" "onsemi")
+ (param "RefDes" "D")
+ (param "Value" "1N5819"))

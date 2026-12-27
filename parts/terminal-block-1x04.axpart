@@ -1,0 +1,28 @@
+(axpart
+ (format axpart 1)
+ (part "starter-terminal-block-1x04-pt")
+ (name "Screw terminal 4 pins, 5.08 mm")
+ (tag "axiode-starter")
+ (category "Connectors/Terminal blocks")
+ (unit
+  (symbol "starter-conn-1x04-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "passive")
+  (pads "4"))
+ (footprint "starter-terminal-block-1x04-p5.08-fp")
+ (mpn "1715747")
+ (param "Datasheet" "https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-15-4-508-1715747")
+ (param "MPN" "1715747")
+ (param "Manufacturer" "Phoenix Contact")
+ (param "RefDes" "J")
+ (param "Value" "Screw 4"))

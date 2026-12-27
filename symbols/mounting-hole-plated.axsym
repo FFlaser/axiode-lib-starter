@@ -1,0 +1,82 @@
+(axsym
+ (format axsym 1)
+ (symbol "starter-mounting-hole-plated-sy")
+ (name "Mounting hole (plated)")
+ (tag "axiode-starter")
+ (category "Mechanical/Mounting holes")
+ (drawings "symbol"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "0000ba5e-0000000000000000236af0c469d13cd8"))
+ (obj 47710 0 path
+  (parent 0 0 "}###=i(")
+  (fill 3874814719)
+  (geom
+   (path
+    (m 2500000 0)
+    (c 2500000 1380712 1380712 2500000 0 2500000)
+    (c -1380712 2500000 -2500000 1380712 -2500000 0)
+    (c -2500000 -1380712 -1380712 -2500000 0 -2500000)
+    (c 1380712 -2500000 2500000 -1380712 2500000 0)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 1 path
+  (parent 0 0 "}#$#=i(")
+  (geom
+   (path
+    (m 1200000 0)
+    (c 1200000 662742 662742 1200000 0 1200000)
+    (c -662742 1200000 -1200000 662742 -1200000 0)
+    (c -1200000 -662742 -662742 -1200000 0 -1200000)
+    (c 662742 -1200000 1200000 -662742 1200000 0)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 2 group
+  (parent 0 0 "}#%#=i(")
+  (doc:name "Pin 1")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "1")
+  (sym:params
+   (params
+    (number "1"))))
+ (obj 47710 3 path
+  (parent 47710 2 "}###=i(")
+  (geom
+   (path
+    (m 0 5000000)
+    (l 0 2500000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 4 text
+  (parent 47710 2 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "4008efffffffffffc400400000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720131")))
+ (obj 47710 5 text
+  (parent 0 0 "}#&#=i(")
+  (doc:name "RefDes")
+  (fill 640827903)
+  (text:anchor
+   (bytes "e067350000000000c0bdf0ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300c096b102000000010b73656c662e5265664465730148")))
+ (obj 47710 6 text
+  (parent 0 0 "}#'#=i(")
+  (doc:name "Value")
+  (fill 1533771007)
+  (text:anchor
+   (bytes "e067350000000000a025260000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300c096b102000000010a73656c662e56616c75650c4d6f756e74696e67486f6c65"))))

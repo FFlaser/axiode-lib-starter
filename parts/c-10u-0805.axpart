@@ -1,0 +1,26 @@
+(axpart
+ (format axpart 1)
+ (part "starter-c-10u-0805-pt")
+ (name "Capacitor 10 µF 25 V X5R (0805)")
+ (tag "10u")
+ (tag "10uF")
+ (tag "10µF")
+ (tag "axiode-starter")
+ (category "Passives/Capacitors")
+ (unit
+  (symbol "starter-capacitor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-c-0805-fp")
+ (mpn "CL21A106KAYNNNE")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C15850.html")
+ (param "LCSC" "C15850")
+ (param "MPN" "CL21A106KAYNNNE")
+ (param "Manufacturer" "Samsung Electro-Mechanics")
+ (param "RefDes" "C")
+ (param "Value" "10u"))

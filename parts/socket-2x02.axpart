@@ -1,0 +1,28 @@
+(axpart
+ (format axpart 1)
+ (part "starter-socket-2x02-pt")
+ (name "Socket 2x02, 2.54 mm")
+ (tag "axiode-starter")
+ (category "Connectors/Sockets")
+ (unit
+  (symbol "starter-conn-2x02-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "passive")
+  (pads "4"))
+ (footprint "starter-socket-2x02-p2.54-fp")
+ (mpn "SSW-102-01-T-D")
+ (param "Datasheet" "https://www.samtec.com/products/ssw")
+ (param "MPN" "SSW-102-01-T-D")
+ (param "Manufacturer" "Samtec")
+ (param "RefDes" "J")
+ (param "Value" "2x02"))

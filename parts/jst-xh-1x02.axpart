@@ -1,0 +1,22 @@
+(axpart
+ (format axpart 1)
+ (part "starter-jst-xh-1x02-pt")
+ (name "JST XH 2 pins, 2.5 mm (vertical)")
+ (tag "axiode-starter")
+ (category "Connectors/JST")
+ (unit
+  (symbol "starter-conn-1x02-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-jst-xh-1x02-vertical-fp")
+ (mpn "B2B-XH-A")
+ (param "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf")
+ (param "MPN" "B2B-XH-A")
+ (param "Manufacturer" "JST")
+ (param "RefDes" "J")
+ (param "Value" "XH 2"))

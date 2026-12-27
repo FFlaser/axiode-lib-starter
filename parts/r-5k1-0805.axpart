@@ -1,0 +1,27 @@
+(axpart
+ (format axpart 1)
+ (part "starter-r-5k1-0805-pt")
+ (name "Resistor 5.1 kΩ 1% (0805)")
+ (tag "5.1kΩ")
+ (tag "5100Ω")
+ (tag "5k1")
+ (tag "axiode-starter")
+ (tag "ohm")
+ (category "Passives/Resistors")
+ (unit
+  (symbol "starter-resistor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-r-0805-fp")
+ (mpn "0805W8F5101T5E")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C27834.html")
+ (param "LCSC" "C27834")
+ (param "MPN" "0805W8F5101T5E")
+ (param "Manufacturer" "UNI-ROYAL (Uniroyal Elec)")
+ (param "RefDes" "R")
+ (param "Value" "5k1"))

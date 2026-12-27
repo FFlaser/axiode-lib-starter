@@ -1,0 +1,34 @@
+(axpart
+ (format axpart 1)
+ (part "starter-usb-micro-b-pt")
+ (name "Micro-USB B receptacle (SMD)")
+ (tag "axiode-starter")
+ (category "Connectors/USB")
+ (unit
+  (symbol "starter-usb-micro-b-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "passive")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "passive")
+  (pads "5"))
+ (pin "A" "S1"
+  (kind "passive")
+  (pads "S1"))
+ (footprint "starter-usb-micro-b-smd-fp")
+ (mpn "UJ2-MIBH-4-SMT")
+ (param "Datasheet" "https://www.sameskydevices.com/product/resource/uj2-mibh-4-smt.pdf")
+ (param "MPN" "UJ2-MIBH-4-SMT")
+ (param "Manufacturer" "Same Sky")
+ (param "RefDes" "J")
+ (param "Value" "Micro-USB"))

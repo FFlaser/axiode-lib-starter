@@ -1,0 +1,70 @@
+(axpart
+ (format axpart 1)
+ (part "starter-esp32-c3-mini-1-pt")
+ (name "ESP32-C3-MINI-1 module")
+ (tag "axiode-starter")
+ (category "Modules/Wireless")
+ (unit
+  (symbol "starter-esp32-c3-mini-1-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "power_in")
+  (pads "1" "11" "14" "2" "36" "37" "38" "39" "40" "41" "42" "43" "44" "45" "46" "47" "48" "49" "50" "51" "52" "53"))
+ (pin "A" "12"
+  (kind "bidirectional")
+  (pads "12"))
+ (pin "A" "13"
+  (kind "bidirectional")
+  (pads "13"))
+ (pin "A" "16"
+  (kind "bidirectional")
+  (pads "16"))
+ (pin "A" "18"
+  (kind "bidirectional")
+  (pads "18"))
+ (pin "A" "19"
+  (kind "bidirectional")
+  (pads "19"))
+ (pin "A" "20"
+  (kind "bidirectional")
+  (pads "20"))
+ (pin "A" "21"
+  (kind "bidirectional")
+  (pads "21"))
+ (pin "A" "22"
+  (kind "bidirectional")
+  (pads "22"))
+ (pin "A" "23"
+  (kind "bidirectional")
+  (pads "23"))
+ (pin "A" "26"
+  (kind "bidirectional")
+  (pads "26"))
+ (pin "A" "27"
+  (kind "bidirectional")
+  (pads "27"))
+ (pin "A" "3"
+  (kind "power_in")
+  (pads "3"))
+ (pin "A" "30"
+  (kind "bidirectional")
+  (pads "30"))
+ (pin "A" "31"
+  (kind "bidirectional")
+  (pads "31"))
+ (pin "A" "5"
+  (kind "bidirectional")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "bidirectional")
+  (pads "6"))
+ (pin "A" "8"
+  (kind "input")
+  (pads "8"))
+ (footprint "starter-esp32-c3-mini-1-fp")
+ (mpn "ESP32-C3-MINI-1")
+ (param "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-c3-mini-1_datasheet_en.pdf")
+ (param "MPN" "ESP32-C3-MINI-1")
+ (param "Manufacturer" "Espressif")
+ (param "RefDes" "U")
+ (param "Value" "ESP32-C3-MINI-1"))

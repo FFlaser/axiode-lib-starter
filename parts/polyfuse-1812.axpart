@@ -1,0 +1,22 @@
+(axpart
+ (format axpart 1)
+ (part "starter-polyfuse-1812-pt")
+ (name "Polyfuse 0.5 A (1812)")
+ (tag "axiode-starter")
+ (category "Protection/Fuses")
+ (unit
+  (symbol "starter-polyfuse-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-fuse-1812-fp")
+ (mpn "MF-MSMF050-2")
+ (param "Datasheet" "https://www.bourns.com/docs/product-datasheets/mf-msmf.pdf")
+ (param "MPN" "MF-MSMF050-2")
+ (param "Manufacturer" "Bourns")
+ (param "RefDes" "F")
+ (param "Value" "0.5A"))

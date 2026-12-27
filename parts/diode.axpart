@@ -1,0 +1,22 @@
+(axpart
+ (format axpart 1)
+ (part "starter-diode-pt")
+ (name "Diode")
+ (tag "axiode-starter")
+ (category "Semiconductors/Diodes")
+ (unit
+  (symbol "starter-diode-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-d-sod-123-fp")
+ (footprint "starter-d-sod-323-fp")
+ (footprint "starter-d-sma-fp")
+ (footprint "starter-d-do-41-p10.16-fp")
+ (footprint "starter-d-do-35-p7.62-fp")
+ (param "RefDes" "D")
+ (param "Value" "Diode"))

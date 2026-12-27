@@ -1,0 +1,194 @@
+(axsym
+ (format axsym 1)
+ (symbol "starter-pmos-sot23-sy")
+ (name "P-channel MOSFET (SOT-23)")
+ (tag "axiode-starter")
+ (category "Semiconductors/Transistors")
+ (drawings "symbol"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "0000ba5e-0000000000000000550397f34f2dcbea"))
+ (obj 47710 0 path
+  (parent 0 0 "}###=i(")
+  (fill 3874814719)
+  (geom
+   (path
+    (m 7500000 0)
+    (c 7500000 2761424 5261424 5000000 2500000 5000000)
+    (c -261424 5000000 -2500000 2761424 -2500000 0)
+    (c -2500000 -2761424 -261424 -5000000 2500000 -5000000)
+    (c 5261424 -5000000 7500000 -2761424 7500000 0)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 1 path
+  (parent 0 0 "}#$#=i(")
+  (geom
+   (path
+    (m -600000 -2800000)
+    (l -600000 2800000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 2 path
+  (parent 0 0 "}#%#=i(")
+  (geom
+   (path
+    (m 700000 -3400000)
+    (l 700000 -1600000)))
+  (stroke 640827903)
+  (stroke_w 600000))
+ (obj 47710 3 path
+  (parent 0 0 "}#&#=i(")
+  (geom
+   (path
+    (m 700000 -900000)
+    (l 700000 900000)))
+  (stroke 640827903)
+  (stroke_w 600000))
+ (obj 47710 4 path
+  (parent 0 0 "}#'#=i(")
+  (geom
+   (path
+    (m 700000 1600000)
+    (l 700000 3400000)))
+  (stroke 640827903)
+  (stroke_w 600000))
+ (obj 47710 5 path
+  (parent 0 0 "}#(#=i(")
+  (geom
+   (path
+    (m 700000 -2500000)
+    (l 5000000 -2500000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 6 path
+  (parent 0 0 "}#)#=i(")
+  (geom
+   (path
+    (m 700000 2500000)
+    (l 5000000 2500000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 7 path
+  (parent 0 0 "}#*#=i(")
+  (geom
+   (path
+    (m 900000 0)
+    (l 5000000 0)
+    (l 5000000 2500000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 8 path
+  (parent 0 0 "}#+#=i(")
+  (fill 640827903)
+  (geom
+   (path
+    (m 3100000 0)
+    (l 1200000 1000000)
+    (l 1200000 -1000000)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 9 group
+  (parent 0 0 "}#,#=i(")
+  (doc:name "Pin 1")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "1")
+  (sym:params
+   (params
+    (number "1"))))
+ (obj 47710 10 path
+  (parent 47710 9 "}###=i(")
+  (geom
+   (path
+    (m -5000000 0)
+    (l -600000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 11 text
+  (parent 47710 9 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "3876cfffffffffffd0a8faffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720131")))
+ (obj 47710 12 group
+  (parent 0 0 "}#-#=i(")
+  (doc:name "Pin 3")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "3")
+  (sym:params
+   (params
+    (number "3"))))
+ (obj 47710 13 path
+  (parent 47710 12 "}###=i(")
+  (geom
+   (path
+    (m 5000000 -10000000)
+    (l 5000000 -2500000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 14 text
+  (parent 47710 12 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "80533b0000000000446aa7ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720133")))
+ (obj 47710 15 group
+  (parent 0 0 "}#.#=i(")
+  (doc:name "Pin 2")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "2")
+  (sym:params
+   (params
+    (number "2"))))
+ (obj 47710 16 path
+  (parent 47710 15 "}###=i(")
+  (geom
+   (path
+    (m 5000000 10000000)
+    (l 5000000 2500000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 17 text
+  (parent 47710 15 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "80533b00000000006426660000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720132")))
+ (obj 47710 18 text
+  (parent 0 0 "}#/#=i(")
+  (doc:name "RefDes")
+  (fill 640827903)
+  (text:anchor
+   (bytes "60f590000000000000cbf3ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300c096b102000000010b73656c662e5265664465730151")))
+ (obj 47710 19 text
+  (parent 0 0 "}#0#=i(")
+  (doc:name "Value")
+  (fill 1533771007)
+  (text:anchor
+   (bytes "60f590000000000040ac270000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300c096b102000000010a73656c662e56616c756504504d4f53"))))

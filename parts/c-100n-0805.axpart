@@ -1,0 +1,27 @@
+(axpart
+ (format axpart 1)
+ (part "starter-c-100n-0805-pt")
+ (name "Capacitor 100 nF 50 V X7R (0805)")
+ (tag "0.1uF")
+ (tag "0.1µF")
+ (tag "100n")
+ (tag "100nF")
+ (tag "axiode-starter")
+ (category "Passives/Capacitors")
+ (unit
+  (symbol "starter-capacitor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-c-0805-fp")
+ (mpn "CC0805KRX7R9BB104")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C49678.html")
+ (param "LCSC" "C49678")
+ (param "MPN" "CC0805KRX7R9BB104")
+ (param "Manufacturer" "YAGEO")
+ (param "RefDes" "C")
+ (param "Value" "100n"))

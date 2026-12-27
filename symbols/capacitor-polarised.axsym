@@ -1,0 +1,127 @@
+(axsym
+ (format axsym 1)
+ (symbol "starter-capacitor-polarised-sy")
+ (name "Capacitor, polarised")
+ (tag "axiode-starter")
+ (category "Passives/Capacitors")
+ (drawings "symbol"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "0000ba5e-00000000000000001d0833abb99d0461"))
+ (obj 47710 0 path
+  (parent 0 0 "}###=i(")
+  (geom
+   (path
+    (m -800000 -3500000)
+    (l -800000 3500000)))
+  (stroke 640827903)
+  (stroke_w 600000))
+ (obj 47710 1 path
+  (parent 0 0 "}#$#=i(")
+  (geom
+   (path
+    (m 1600000 -3500000)
+    (q 0 0 1600000 3500000)))
+  (stroke 640827903)
+  (stroke_w 600000))
+ (obj 47710 2 path
+  (parent 0 0 "}#%#=i(")
+  (geom
+   (path
+    (m -3200000 -2600000)
+    (l -1800000 -2600000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 3 path
+  (parent 0 0 "}#&#=i(")
+  (geom
+   (path
+    (m -2500000 -3300000)
+    (l -2500000 -1900000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 4 group
+  (parent 0 0 "}#'#=i(")
+  (doc:name "Pin 1")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "1")
+  (sym:params
+   (params
+    (number "1"))))
+ (obj 47710 5 path
+  (parent 47710 4 "}###=i(")
+  (geom
+   (path
+    (m -5000000 0)
+    (l -800000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 6 text
+  (parent 47710 4 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "98efcdffffffffffd0a8faffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720131")))
+ (obj 47710 7 group
+  (parent 0 0 "}#(#=i(")
+  (doc:name "Pin 2")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "2")
+  (sym:params
+   (params
+    (number "2"))))
+ (obj 47710 8 path
+  (parent 47710 7 "}###=i(")
+  (geom
+   (path
+    (m 5000000 0)
+    (l 800000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 9 text
+  (parent 47710 7 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "d86f260000000000d0a8faffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720132")))
+ (obj 47710 10 text
+  (parent 0 0 "}#)#=i(")
+  (doc:name "RefDes")
+  (fill 640827903)
+  (text:anchor
+   (bytes "0000000000000000e055bbffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "03010300c096b102000000010b73656c662e5265664465730143")))
+ (obj 47710 11 text
+  (parent 0 0 "}#*#=i(")
+  (doc:name "Value")
+  (fill 1533771007)
+  (text:anchor
+   (bytes "0000000000000000a02e630000000000"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "03010300c096b102000000010a73656c662e56616c756503313075"))))

@@ -1,0 +1,40 @@
+(axpart
+ (format axpart 1)
+ (part "starter-w25q16jv-pt")
+ (name "W25Q16JV flash (SOIC-8)")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Memory")
+ (unit
+  (symbol "starter-w25q16jv-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "input")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "bidirectional")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "bidirectional")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "power_in")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "bidirectional")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "input")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "bidirectional")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "power_in")
+  (pads "8"))
+ (footprint "starter-soic-8-3.9x4.9-p1.27-fp")
+ (mpn "W25Q16JVSSIQ")
+ (param "Datasheet" "https://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/?__locale=en&partNo=W25Q16JV")
+ (param "MPN" "W25Q16JVSSIQ")
+ (param "Manufacturer" "Winbond")
+ (param "RefDes" "U")
+ (param "Value" "W25Q16JV"))

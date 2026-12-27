@@ -1,0 +1,23 @@
+(axpart
+ (format axpart 1)
+ (part "starter-1n4148w-pt")
+ (name "1N4148W (SOD-123)")
+ (tag "axiode-starter")
+ (category "Semiconductors/Diodes")
+ (unit
+  (symbol "starter-diode-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-d-sod-123-fp")
+ (mpn "1N4148W")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C81598.html")
+ (param "LCSC" "C81598")
+ (param "MPN" "1N4148W")
+ (param "Manufacturer" "Semtech")
+ (param "RefDes" "D")
+ (param "Value" "1N4148W"))

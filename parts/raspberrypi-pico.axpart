@@ -1,0 +1,118 @@
+(axpart
+ (format axpart 1)
+ (part "starter-raspberrypi-pico-pt")
+ (name "Raspberry Pi Pico")
+ (tag "axiode-starter")
+ (category "Modules/Development boards")
+ (unit
+  (symbol "starter-raspberrypi-pico-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "bidirectional")
+  (pads "1"))
+ (pin "A" "10"
+  (kind "bidirectional")
+  (pads "10"))
+ (pin "A" "11"
+  (kind "bidirectional")
+  (pads "11"))
+ (pin "A" "12"
+  (kind "bidirectional")
+  (pads "12"))
+ (pin "A" "14"
+  (kind "bidirectional")
+  (pads "14"))
+ (pin "A" "15"
+  (kind "bidirectional")
+  (pads "15"))
+ (pin "A" "16"
+  (kind "bidirectional")
+  (pads "16"))
+ (pin "A" "17"
+  (kind "bidirectional")
+  (pads "17"))
+ (pin "A" "19"
+  (kind "bidirectional")
+  (pads "19"))
+ (pin "A" "2"
+  (kind "bidirectional")
+  (pads "2"))
+ (pin "A" "20"
+  (kind "bidirectional")
+  (pads "20"))
+ (pin "A" "21"
+  (kind "bidirectional")
+  (pads "21"))
+ (pin "A" "22"
+  (kind "bidirectional")
+  (pads "22"))
+ (pin "A" "24"
+  (kind "bidirectional")
+  (pads "24"))
+ (pin "A" "25"
+  (kind "bidirectional")
+  (pads "25"))
+ (pin "A" "26"
+  (kind "bidirectional")
+  (pads "26"))
+ (pin "A" "27"
+  (kind "bidirectional")
+  (pads "27"))
+ (pin "A" "29"
+  (kind "bidirectional")
+  (pads "29"))
+ (pin "A" "3"
+  (kind "power_in")
+  (pads "13" "18" "23" "28" "3" "38" "8"))
+ (pin "A" "30"
+  (kind "input")
+  (pads "30"))
+ (pin "A" "31"
+  (kind "bidirectional")
+  (pads "31"))
+ (pin "A" "32"
+  (kind "bidirectional")
+  (pads "32"))
+ (pin "A" "33"
+  (kind "power_in")
+  (pads "33"))
+ (pin "A" "34"
+  (kind "bidirectional")
+  (pads "34"))
+ (pin "A" "35"
+  (kind "passive")
+  (pads "35"))
+ (pin "A" "36"
+  (kind "power_out")
+  (pads "36"))
+ (pin "A" "37"
+  (kind "input")
+  (pads "37"))
+ (pin "A" "39"
+  (kind "passive")
+  (pads "39"))
+ (pin "A" "4"
+  (kind "bidirectional")
+  (pads "4"))
+ (pin "A" "40"
+  (kind "passive")
+  (pads "40"))
+ (pin "A" "5"
+  (kind "bidirectional")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "bidirectional")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "bidirectional")
+  (pads "7"))
+ (pin "A" "9"
+  (kind "bidirectional")
+  (pads "9"))
+ (footprint "starter-raspberrypi-pico-fp")
+ (mpn "SC0915")
+ (param "Datasheet" "https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf")
+ (param "MPN" "SC0915")
+ (param "Manufacturer" "Raspberry Pi")
+ (param "RefDes" "A")
+ (param "Value" "Pico"))

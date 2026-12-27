@@ -1,0 +1,135 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-crystal-hc49-us-fp")
+ (name "Crystal HC-49/US")
+ (tag "Crystal_HC49-US")
+ (tag "axiode-starter")
+ (category "THT/Crystals")
+ (pad "1")
+ (pad "2")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-000000000000000082894724fdb2785d"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-82894724fdb2785d-0")
+  (sym:kind "footprint")
+  (sym:name "Crystal HC-49/US"))
+ (obj 22439 7 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2440000 0))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 8 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2440000 0))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 9 path
+  (parent 22439 0 "}#%#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -3175000 2325000)
+    (c -4459062 2325000 -5500000 1284062 -5500000 0)
+    (c -5500000 -1284062 -4459062 -2325000 -3175000 -2325000)
+    (l 3175000 -2325000)
+    (c 4459062 -2325000 5500000 -1284062 5500000 0)
+    (c 5500000 1284062 4459062 2325000 3175000 2325000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 10 path
+  (parent 22439 0 "}#&#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3175000 2445000)
+    (c -4525336 2445000 -5620000 1350336 -5620000 0)
+    (c -5620000 -1350336 -4525336 -2445000 -3175000 -2445000)
+    (l 3175000 -2445000)
+    (c 4525336 -2445000 5620000 -1350336 5620000 0)
+    (c 5620000 1350336 4525336 2445000 3175000 2445000)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 11 path
+  (parent 22439 0 "}#'#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -5760000 -2580000)
+    (l 5760000 -2580000)
+    (l 5760000 2580000)
+    (l -5760000 2580000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 12 text
+  (parent 22439 0 "}#(#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000000ed4ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 13 body
+  (parent 22439 0 "}#)#Xd%")
+  (body:color 3099378431)
+  (body:height 3500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Crystal_HC49-US can")
+  (geom
+   (path
+    (m -3175000 2325000)
+    (c -4459062 2325000 -5500000 1284062 -5500000 0)
+    (c -5500000 -1284062 -4459062 -2325000 -3175000 -2325000)
+    (l 3175000 -2325000)
+    (c 4459062 -2325000 5500000 -1284062 5500000 0)
+    (c 5500000 1284062 4459062 2325000 3175000 2325000)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-82894724fdb2785d-1")
+  (ps:drill 800000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht round 1.50x1.50/0.80"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0101c08db701c08db7010080f92b00")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "0101c08db701c08db7010080f92b00")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "0101c08db701c08db7010080f92b00")))
+ (obj 22439 5 shape
+  (parent 22439 1 "}#&#Xd%")
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0101c08db701c08db7010080f92b00")))
+ (obj 22439 6 shape
+  (parent 22439 1 "}#'#Xd%")
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "0101c08db701c08db7010080f92b00"))))

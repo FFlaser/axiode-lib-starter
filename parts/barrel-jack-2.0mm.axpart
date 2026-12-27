@@ -1,0 +1,25 @@
+(axpart
+ (format axpart 1)
+ (part "starter-barrel-jack-2.0mm-pt")
+ (name "DC barrel jack 2.0 mm pin (through-hole)")
+ (tag "axiode-starter")
+ (category "Connectors/Power")
+ (unit
+  (symbol "starter-barrel-jack-2.0mm-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (footprint "starter-barrel-jack-2.0mm-tht-fp")
+ (mpn "PJ-002A")
+ (param "Datasheet" "https://www.sameskydevices.com/product/resource/pj-002a.pdf")
+ (param "MPN" "PJ-002A")
+ (param "Manufacturer" "Same Sky")
+ (param "RefDes" "J")
+ (param "Value" "Barrel jack"))

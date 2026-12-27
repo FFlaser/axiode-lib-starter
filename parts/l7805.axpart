@@ -1,0 +1,26 @@
+(axpart
+ (format axpart 1)
+ (part "starter-l7805-pt")
+ (name "L7805 (TO-220)")
+ (tag "5V")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Regulators")
+ (unit
+  (symbol "starter-l7805-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "power_in")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "power_in")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "power_out")
+  (pads "3"))
+ (footprint "starter-to-220-3-vertical-fp")
+ (mpn "L7805CV")
+ (param "Datasheet" "https://www.st.com/resource/en/datasheet/l78.pdf")
+ (param "MPN" "L7805CV")
+ (param "Manufacturer" "STMicroelectronics")
+ (param "RefDes" "U")
+ (param "Value" "L7805"))

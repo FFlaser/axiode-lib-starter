@@ -1,0 +1,31 @@
+(axpart
+ (format axpart 1)
+ (part "starter-jst-xh-1x05-pt")
+ (name "JST XH 5 pins, 2.5 mm (vertical)")
+ (tag "axiode-starter")
+ (category "Connectors/JST")
+ (unit
+  (symbol "starter-conn-1x05-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "passive")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "passive")
+  (pads "5"))
+ (footprint "starter-jst-xh-1x05-vertical-fp")
+ (mpn "B5B-XH-A")
+ (param "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf")
+ (param "MPN" "B5B-XH-A")
+ (param "Manufacturer" "JST")
+ (param "RefDes" "J")
+ (param "Value" "XH 5"))

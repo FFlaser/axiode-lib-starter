@@ -1,0 +1,10 @@
+(axmat
+ (format axmat 1)
+ (material "starter-pyralux-lf-mt")
+ (name "Pyralux LF (acrylic-adhesive polyimide)")
+ (tag "axiode-starter")
+ (tag "flex")
+ (category "Materials/Flex")
+ (er "3")
+ (df "0.02")
+ (freq "10000000000"))

@@ -1,0 +1,22 @@
+(axpart
+ (format axpart 1)
+ (part "starter-jst-ph-1x02-pt")
+ (name "JST PH 2 pins, 2.0 mm (vertical)")
+ (tag "axiode-starter")
+ (category "Connectors/JST")
+ (unit
+  (symbol "starter-conn-1x02-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-jst-ph-1x02-vertical-fp")
+ (mpn "B2B-PH-K-S")
+ (param "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf")
+ (param "MPN" "B2B-PH-K-S")
+ (param "Manufacturer" "JST")
+ (param "RefDes" "J")
+ (param "Value" "PH 2"))

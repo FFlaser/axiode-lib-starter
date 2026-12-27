@@ -1,0 +1,55 @@
+(axpart
+ (format axpart 1)
+ (part "starter-l293d-pt")
+ (name "L293D motor driver (DIP-16)")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Drivers")
+ (unit
+  (symbol "starter-l293d-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "input")
+  (pads "1"))
+ (pin "A" "10"
+  (kind "input")
+  (pads "10"))
+ (pin "A" "11"
+  (kind "output")
+  (pads "11"))
+ (pin "A" "14"
+  (kind "output")
+  (pads "14"))
+ (pin "A" "15"
+  (kind "input")
+  (pads "15"))
+ (pin "A" "16"
+  (kind "power_in")
+  (pads "16"))
+ (pin "A" "2"
+  (kind "input")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "output")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "power_in")
+  (pads "12" "13" "4" "5"))
+ (pin "A" "6"
+  (kind "output")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "input")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "power_in")
+  (pads "8"))
+ (pin "A" "9"
+  (kind "input")
+  (pads "9"))
+ (footprint "starter-dip-16-w7.62-fp")
+ (mpn "L293DNE")
+ (param "Datasheet" "https://www.ti.com/lit/ds/symlink/l293.pdf")
+ (param "MPN" "L293DNE")
+ (param "Manufacturer" "Texas Instruments")
+ (param "RefDes" "U")
+ (param "Value" "L293D"))

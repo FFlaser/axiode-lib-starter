@@ -1,0 +1,229 @@
+(axsym
+ (format axsym 1)
+ (symbol "starter-relay-srd-05vdc-sy")
+ (name "Relay SRD 5 V SPDT (through-hole)")
+ (tag "axiode-starter")
+ (category "Electromechanical/Relays")
+ (drawings "symbol"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "0000ba5e-0000000000000000850c44b115394b45"))
+ (obj 47710 0 path
+  (parent 0 0 "}###=i(")
+  (fill 3874814719)
+  (geom
+   (path
+    (m -7500000 -2500000)
+    (l -2500000 -2500000)
+    (l -2500000 2500000)
+    (l -7500000 2500000)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 1 path
+  (parent 0 0 "}#$#=i(")
+  (geom
+   (path
+    (m -7500000 2500000)
+    (l -2500000 -2500000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 2 path
+  (parent 0 0 "}#%#=i(")
+  (geom
+   (path
+    (m -2500000 0)
+    (l 7500000 0)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 3 path
+  (parent 0 0 "}#&#=i(")
+  (geom
+   (path
+    (m 5600000 -4000000)
+    (c 5600000 -3668629 5331371 -3400000 5000000 -3400000)
+    (c 4668629 -3400000 4400000 -3668629 4400000 -4000000)
+    (c 4400000 -4331371 4668629 -4600000 5000000 -4600000)
+    (c 5331371 -4600000 5600000 -4331371 5600000 -4000000)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 4 path
+  (parent 0 0 "}#'#=i(")
+  (geom
+   (path
+    (m 15600000 -4000000)
+    (c 15600000 -3668629 15331371 -3400000 15000000 -3400000)
+    (c 14668629 -3400000 14400000 -3668629 14400000 -4000000)
+    (c 14400000 -4331371 14668629 -4600000 15000000 -4600000)
+    (c 15331371 -4600000 15600000 -4331371 15600000 -4000000)
+    (z)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 5 path
+  (parent 0 0 "}#(#=i(")
+  (geom
+   (path
+    (m 10000000 4000000)
+    (l 5500000 -3400000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 6 group
+  (parent 0 0 "}#)#=i(")
+  (doc:name "Pin 2")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "2")
+  (sym:params
+   (params
+    (number "2"))))
+ (obj 47710 7 path
+  (parent 47710 6 "}###=i(")
+  (geom
+   (path
+    (m -5000000 -10000000)
+    (l -5000000 -2500000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 8 text
+  (parent 47710 6 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "00bda2ffffffffff446aa7ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720132")))
+ (obj 47710 9 group
+  (parent 0 0 "}#*#=i(")
+  (doc:name "Pin 3")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "3")
+  (sym:params
+   (params
+    (number "3"))))
+ (obj 47710 10 path
+  (parent 47710 9 "}###=i(")
+  (geom
+   (path
+    (m -5000000 10000000)
+    (l -5000000 2500000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 11 text
+  (parent 47710 9 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "00bda2ffffffffff6426660000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720133")))
+ (obj 47710 12 group
+  (parent 0 0 "}#+#=i(")
+  (doc:name "Pin 1")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "1")
+  (sym:params
+   (params
+    (number "1"))))
+ (obj 47710 13 path
+  (parent 47710 12 "}###=i(")
+  (geom
+   (path
+    (m 10000000 10000000)
+    (l 10000000 4000000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 14 text
+  (parent 47710 12 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "c09e8700000000001498710000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720131")))
+ (obj 47710 15 group
+  (parent 0 0 "}#,#=i(")
+  (doc:name "Pin 4")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "4")
+  (sym:params
+   (params
+    (number "4"))))
+ (obj 47710 16 path
+  (parent 47710 15 "}###=i(")
+  (geom
+   (path
+    (m 5000000 -10000000)
+    (l 5000000 -4600000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 17 text
+  (parent 47710 15 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "80533b0000000000b46497ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720134")))
+ (obj 47710 18 group
+  (parent 0 0 "}#-#=i(")
+  (doc:name "Pin 5")
+  (doc:role "pin")
+  (pin:hide_num true)
+  (pin:kind "passive")
+  (pin:number "5")
+  (sym:params
+   (params
+    (number "5"))))
+ (obj 47710 19 path
+  (parent 47710 18 "}###=i(")
+  (geom
+   (path
+    (m 15000000 -10000000)
+    (l 15000000 -4600000)))
+  (stroke 640827903)
+  (stroke_w 250000))
+ (obj 47710 20 text
+  (parent 47710 18 "}#$#=i(")
+  (doc:hidden true)
+  (doc:name "number")
+  (fill 255)
+  (text:anchor
+   (bytes "00ead30000000000b46497ffffffffff"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300e0839b01000000010b73656c662e6e756d6265720135")))
+ (obj 47710 21 text
+  (parent 0 0 "}#.#=i(")
+  (doc:name "RefDes")
+  (fill 640827903)
+  (text:anchor
+   (bytes "40660301000000000000000000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300c096b102000000010b73656c662e526566446573014b")))
+ (obj 47710 22 text
+  (parent 0 0 "}#/#=i(")
+  (doc:name "Value")
+  (fill 1533771007)
+  (text:anchor
+   (bytes "406603010000000000093d0000000000"))
+  (text:content "￼")
+  (text:runs
+   (bytes "03010300c096b102000000010a73656c662e56616c75650552656c6179"))))

@@ -1,0 +1,303 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-jst-sh-1x05-side-fp")
+ (name "JST SH 5 pins, 1.0 mm (side entry)")
+ (tag "SM05B-SRSS-TB")
+ (tag "axiode-starter")
+ (category "SMD/Connectors")
+ (pad "1")
+ (pad "2")
+ (pad "3")
+ (pad "4")
+ (pad "5")
+ (pad "MP")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-00000000000000004c3a6f94694be155"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-4c3a6f94694be155-0")
+  (sym:kind "footprint")
+  (sym:name "JST SH 5 pins, 1.0 mm (side entry)"))
+ (obj 22439 5 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -2000000 -1937500))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 6 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -1000000 -1937500))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 7 pad
+  (parent 22439 0 "}#%#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -1937500))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 8 pad
+  (parent 22439 0 "}#&#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 1000000 -1937500))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 9 pad
+  (parent 22439 0 "}#'#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 2000000 -1937500))
+  (pad:name "5")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 14 pad
+  (parent 22439 0 "}#(#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -3300000 1937500))
+  (pad:name "MP")
+  (pcb:stack
+   (ref 22439 10)))
+ (obj 22439 15 pad
+  (parent 22439 0 "}#)#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 3300000 1937500))
+  (pad:name "MP")
+  (pcb:stack
+   (ref 22439 10)))
+ (obj 22439 16 path
+  (parent 22439 0 "}#*#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -3500000 -1612500)
+    (l 3500000 -1612500)
+    (l 3500000 2637500)
+    (l -3500000 2637500)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 17 path
+  (parent 22439 0 "}#+#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3610000 -1722500)
+    (l -2560000 -1722500)))
+  (pcb:width 120000))
+ (obj 22439 18 path
+  (parent 22439 0 "}#,#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 2560000 -1722500)
+    (l 3610000 -1722500)))
+  (pcb:width 120000))
+ (obj 22439 19 path
+  (parent 22439 0 "}#-#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2440000 2747500)
+    (l 2440000 2747500)))
+  (pcb:width 120000))
+ (obj 22439 20 path
+  (parent 22439 0 "}#.#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3610000 -1722500)
+    (l -3610000 777500)))
+  (pcb:width 120000))
+ (obj 22439 21 path
+  (parent 22439 0 "}#/#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 3610000 -1722500)
+    (l 3610000 777500)))
+  (pcb:width 120000))
+ (obj 22439 22 path
+  (parent 22439 0 "}#0#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -3020772 -2557927)
+    (c -3020772 -2502699 -3065543 -2457927 -3120772 -2457927)
+    (c -3176000 -2457927 -3220772 -2502699 -3220772 -2557927)
+    (c -3220772 -2613156 -3176000 -2657927 -3120772 -2657927)
+    (c -3065543 -2657927 -3020772 -2613156 -3020772 -2557927)
+    (z)))
+  (pcb:width 120000))
+ (obj 22439 23 path
+  (parent 22439 0 "}#1#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -4160000 -2970000)
+    (l 4160000 -2970000)
+    (l 4160000 3090000)
+    (l -4160000 3090000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 24 text
+  (parent 22439 0 "}#2#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000901aceffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 25 body
+  (parent 22439 0 "}#3#Xd%")
+  (body:color 3991659519)
+  (body:height 2900000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "JST SH 5 pins, 1.0 mm (side entry) housing")
+  (geom
+   (path
+    (m -3500000 -1612500)
+    (l 3500000 -1612500)
+    (l 3500000 2637500)
+    (l -3500000 2637500)
+    (z))))
+ (obj 22439 26 body
+  (parent 22439 0 "}#4#Xd%")
+  (body:color 3368600831)
+  (body:height 200000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "JST SH 5 pins, 1.0 mm (side entry) pin 1 tail")
+  (geom
+   (path
+    (m -2150000 -2312500)
+    (l -1850000 -2312500)
+    (l -1850000 -1612500)
+    (l -2150000 -1612500)
+    (z))))
+ (obj 22439 27 body
+  (parent 22439 0 "}#5#Xd%")
+  (body:color 3368600831)
+  (body:height 200000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "JST SH 5 pins, 1.0 mm (side entry) pin 2 tail")
+  (geom
+   (path
+    (m -1150000 -2312500)
+    (l -850000 -2312500)
+    (l -850000 -1612500)
+    (l -1150000 -1612500)
+    (z))))
+ (obj 22439 28 body
+  (parent 22439 0 "}#6#Xd%")
+  (body:color 3368600831)
+  (body:height 200000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "JST SH 5 pins, 1.0 mm (side entry) pin 3 tail")
+  (geom
+   (path
+    (m -150000 -2312500)
+    (l 150000 -2312500)
+    (l 150000 -1612500)
+    (l -150000 -1612500)
+    (z))))
+ (obj 22439 29 body
+  (parent 22439 0 "}#7#Xd%")
+  (body:color 3368600831)
+  (body:height 200000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "JST SH 5 pins, 1.0 mm (side entry) pin 4 tail")
+  (geom
+   (path
+    (m 850000 -2312500)
+    (l 1150000 -2312500)
+    (l 1150000 -1612500)
+    (l 850000 -1612500)
+    (z))))
+ (obj 22439 30 body
+  (parent 22439 0 "}#8#Xd%")
+  (body:color 3368600831)
+  (body:height 200000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "JST SH 5 pins, 1.0 mm (side entry) pin 5 tail")
+  (geom
+   (path
+    (m 1850000 -2312500)
+    (l 2150000 -2312500)
+    (l 2150000 -1612500)
+    (l 1850000 -1612500)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-4c3a6f94694be155-1")
+  (sym:kind "padstack")
+  (sym:name "smd 0.60x1.55"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -300000 -775000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100809f49e09abd01e0a712e0a712e0a712e0a71200")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -300000 -775000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100809f49e09abd01e0a712e0a712e0a712e0a71200")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -300000 -775000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "0100809f49e09abd01e0a712e0a712e0a712e0a71200")))
+ (obj 22439 10 symbol
+  (parent 0 0 "}#%#Xd%")
+  (doc:uid "000057a7-4c3a6f94694be155-2")
+  (sym:kind "padstack")
+  (sym:name "smd 1.20x1.80"))
+ (obj 22439 11 shape
+  (parent 22439 10 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -600000 -900000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "010080be920180dddb01a0c21ea0c21ea0c21ea0c21e00")))
+ (obj 22439 12 shape
+  (parent 22439 10 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -600000 -900000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "010080be920180dddb01a0c21ea0c21ea0c21ea0c21e00")))
+ (obj 22439 13 shape
+  (parent 22439 10 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -600000 -900000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "010080be920180dddb01a0c21ea0c21ea0c21ea0c21e00"))))

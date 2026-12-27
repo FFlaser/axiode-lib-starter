@@ -1,0 +1,2221 @@
+(axboard
+ (format axboard 1)
+ (board "starter-adafruit-feather-bd")
+ (name "Adafruit Feather")
+ (tag "axiode-starter")
+ (tag "template")
+ (category "Boards")
+ (size "50800000" "22860000")
+ (layers "2")
+ (drawings "board"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057b0-000000000000000054efc58451dc69fd"))
+ (obj 22448 0 artboard
+  (parent 0 0 "}###bd%")
+  (doc:ab_frame
+   (ref 22448 1))
+  (doc:ab_rect
+   (bytes "000000000000000000000000000000008025070300000000e0d05c0100000000"))
+  (doc:name "Board")
+  (doc:role "board")
+  (doc:uid "000057b0-54efc58451dc69fd-0")
+  (pcb:stackup
+   (ref 22448 2)))
+ (obj 22448 1 path
+  (parent 22448 0 "}###bd%")
+  (board:corners "0:f2540000;1:f2540000;2:f2540000;3:f2540000")
+  (doc:role "board_outline")
+  (geom
+   (path
+    (m 0 0)
+    (l 50800000 0)
+    (l 50800000 22860000)
+    (l 0 22860000)
+    (z)))
+  (geom_ids
+   (bytes "04000000000000000000000000000000000000000100000001000000000000000200000002000000000000000300000003000000")))
+ (obj 22448 26 group
+  (parent 22448 0 "}#$#bd%")
+  (doc:role "component")
+  (doc:transform
+   (affine 1 0 0 1 2540000 2540000))
+  (doc:uid "000057b0-54efc58451dc69fd-3")
+  (pcb:side "top")
+  (sym:of
+   (ref 22448 21))
+  (sym:params
+   (params
+    (RefDes "H1"))))
+ (obj 22448 27 pad
+  (parent 22448 26 "}###bd%")
+  (doc:master_src
+   (ref 22448 22))
+  (doc:role "pad")
+  (pad:name "")
+  (pcb:stack
+   (ref 22448 18)))
+ (obj 22448 28 path
+  (parent 22448 26 "}#$#bd%")
+  (doc:master_src
+   (ref 22448 23))
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m 2500000 0)
+    (c 2500000 1380712 1380712 2500000 0 2500000)
+    (c -1380712 2500000 -2500000 1380712 -2500000 0)
+    (c -2500000 -1380712 -1380712 -2500000 0 -2500000)
+    (c 1380712 -2500000 2500000 -1380712 2500000 0)
+    (z)))
+  (pcb:width 100000))
+ (obj 22448 29 path
+  (parent 22448 26 "}#%#bd%")
+  (doc:master_src
+   (ref 22448 24))
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -2760000 -2760000)
+    (l 2760000 -2760000)
+    (l 2760000 2760000)
+    (l -2760000 2760000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22448 30 text
+  (parent 22448 26 "}#&#bd%")
+  (doc:master_src
+   (ref 22448 25))
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000e04ed1ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22448 31 group
+  (parent 22448 0 "}#%#bd%")
+  (doc:role "component")
+  (doc:transform
+   (affine 1 0 0 1 48260000 2540000))
+  (doc:uid "000057b0-54efc58451dc69fd-4")
+  (pcb:side "top")
+  (sym:of
+   (ref 22448 21))
+  (sym:params
+   (params
+    (RefDes "H2"))))
+ (obj 22448 32 pad
+  (parent 22448 31 "}###bd%")
+  (doc:master_src
+   (ref 22448 22))
+  (doc:role "pad")
+  (pad:name "")
+  (pcb:stack
+   (ref 22448 18)))
+ (obj 22448 33 path
+  (parent 22448 31 "}#$#bd%")
+  (doc:master_src
+   (ref 22448 23))
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m 2500000 0)
+    (c 2500000 1380712 1380712 2500000 0 2500000)
+    (c -1380712 2500000 -2500000 1380712 -2500000 0)
+    (c -2500000 -1380712 -1380712 -2500000 0 -2500000)
+    (c 1380712 -2500000 2500000 -1380712 2500000 0)
+    (z)))
+  (pcb:width 100000))
+ (obj 22448 34 path
+  (parent 22448 31 "}#%#bd%")
+  (doc:master_src
+   (ref 22448 24))
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -2760000 -2760000)
+    (l 2760000 -2760000)
+    (l 2760000 2760000)
+    (l -2760000 2760000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22448 35 text
+  (parent 22448 31 "}#&#bd%")
+  (doc:master_src
+   (ref 22448 25))
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000e04ed1ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22448 36 group
+  (parent 22448 0 "}#&#bd%")
+  (doc:role "component")
+  (doc:transform
+   (affine 1 0 0 1 48260000 20320000))
+  (doc:uid "000057b0-54efc58451dc69fd-5")
+  (pcb:side "top")
+  (sym:of
+   (ref 22448 21))
+  (sym:params
+   (params
+    (RefDes "H3"))))
+ (obj 22448 37 pad
+  (parent 22448 36 "}###bd%")
+  (doc:master_src
+   (ref 22448 22))
+  (doc:role "pad")
+  (pad:name "")
+  (pcb:stack
+   (ref 22448 18)))
+ (obj 22448 38 path
+  (parent 22448 36 "}#$#bd%")
+  (doc:master_src
+   (ref 22448 23))
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m 2500000 0)
+    (c 2500000 1380712 1380712 2500000 0 2500000)
+    (c -1380712 2500000 -2500000 1380712 -2500000 0)
+    (c -2500000 -1380712 -1380712 -2500000 0 -2500000)
+    (c 1380712 -2500000 2500000 -1380712 2500000 0)
+    (z)))
+  (pcb:width 100000))
+ (obj 22448 39 path
+  (parent 22448 36 "}#%#bd%")
+  (doc:master_src
+   (ref 22448 24))
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -2760000 -2760000)
+    (l 2760000 -2760000)
+    (l 2760000 2760000)
+    (l -2760000 2760000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22448 40 text
+  (parent 22448 36 "}#&#bd%")
+  (doc:master_src
+   (ref 22448 25))
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000e04ed1ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22448 41 group
+  (parent 22448 0 "}#'#bd%")
+  (doc:role "component")
+  (doc:transform
+   (affine 1 0 0 1 2540000 20320000))
+  (doc:uid "000057b0-54efc58451dc69fd-6")
+  (pcb:side "top")
+  (sym:of
+   (ref 22448 21))
+  (sym:params
+   (params
+    (RefDes "H4"))))
+ (obj 22448 42 pad
+  (parent 22448 41 "}###bd%")
+  (doc:master_src
+   (ref 22448 22))
+  (doc:role "pad")
+  (pad:name "")
+  (pcb:stack
+   (ref 22448 18)))
+ (obj 22448 43 path
+  (parent 22448 41 "}#$#bd%")
+  (doc:master_src
+   (ref 22448 23))
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m 2500000 0)
+    (c 2500000 1380712 1380712 2500000 0 2500000)
+    (c -1380712 2500000 -2500000 1380712 -2500000 0)
+    (c -2500000 -1380712 -1380712 -2500000 0 -2500000)
+    (c 1380712 -2500000 2500000 -1380712 2500000 0)
+    (z)))
+  (pcb:width 100000))
+ (obj 22448 44 path
+  (parent 22448 41 "}#%#bd%")
+  (doc:master_src
+   (ref 22448 24))
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -2760000 -2760000)
+    (l 2760000 -2760000)
+    (l 2760000 2760000)
+    (l -2760000 2760000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22448 45 text
+  (parent 22448 41 "}#&#bd%")
+  (doc:master_src
+   (ref 22448 25))
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000e04ed1ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22448 89 group
+  (parent 22448 0 "}#(#bd%")
+  (doc:role "component")
+  (doc:transform
+   (affine 0.00000000000000006123233995736766 -1 1 0.00000000000000006123233995736766 30480000 1270000))
+  (doc:uid "000057b0-54efc58451dc69fd-a")
+  (pcb:side "top")
+  (sym:of
+   (ref 22448 58))
+  (sym:params
+   (params
+    (RefDes "J1"))))
+ (obj 22448 90 pad
+  (parent 22448 89 "}###bd%")
+  (doc:master_src
+   (ref 22448 59))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -13970000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22448 46)))
+ (obj 22448 91 pad
+  (parent 22448 89 "}#$#bd%")
+  (doc:master_src
+   (ref 22448 60))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -11430000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 92 pad
+  (parent 22448 89 "}#%#bd%")
+  (doc:master_src
+   (ref 22448 61))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -8890000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 93 pad
+  (parent 22448 89 "}#&#bd%")
+  (doc:master_src
+   (ref 22448 62))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -6350000))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 94 pad
+  (parent 22448 89 "}#'#bd%")
+  (doc:master_src
+   (ref 22448 63))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -3810000))
+  (pad:name "5")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 95 pad
+  (parent 22448 89 "}#(#bd%")
+  (doc:master_src
+   (ref 22448 64))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -1270000))
+  (pad:name "6")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 96 pad
+  (parent 22448 89 "}#)#bd%")
+  (doc:master_src
+   (ref 22448 65))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 1270000))
+  (pad:name "7")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 97 pad
+  (parent 22448 89 "}#*#bd%")
+  (doc:master_src
+   (ref 22448 66))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 3810000))
+  (pad:name "8")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 98 pad
+  (parent 22448 89 "}#+#bd%")
+  (doc:master_src
+   (ref 22448 67))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 6350000))
+  (pad:name "9")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 99 pad
+  (parent 22448 89 "}#,#bd%")
+  (doc:master_src
+   (ref 22448 68))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 8890000))
+  (pad:name "10")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 100 pad
+  (parent 22448 89 "}#-#bd%")
+  (doc:master_src
+   (ref 22448 69))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 11430000))
+  (pad:name "11")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 101 pad
+  (parent 22448 89 "}#.#bd%")
+  (doc:master_src
+   (ref 22448 70))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 13970000))
+  (pad:name "12")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 102 path
+  (parent 22448 89 "}#/#bd%")
+  (doc:master_src
+   (ref 22448 71))
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -635000 -15240000)
+    (l 1270000 -15240000)
+    (l 1270000 15240000)
+    (l -1270000 15240000)
+    (l -1270000 -14605000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22448 103 path
+  (parent 22448 89 "}#0#bd%")
+  (doc:master_src
+   (ref 22448 72))
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1330000 -15300000)
+    (l 1330000 -15300000)
+    (l 1330000 15300000)
+    (l -1330000 15300000)
+    (z)))
+  (pcb:width 120000))
+ (obj 22448 104 path
+  (parent 22448 89 "}#1#bd%")
+  (doc:master_src
+   (ref 22448 73))
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1660000 -14820000)
+    (l -1660000 -13120000)))
+  (pcb:width 120000))
+ (obj 22448 105 path
+  (parent 22448 89 "}#2#bd%")
+  (doc:master_src
+   (ref 22448 74))
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -1530000 -15500000)
+    (l 1530000 -15500000)
+    (l 1530000 15500000)
+    (l -1530000 15500000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22448 106 text
+  (parent 22448 89 "}#3#bd%")
+  (doc:master_src
+   (ref 22448 75))
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "000000000000000040e90effffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22448 107 body
+  (parent 22448 89 "}#4#bd%")
+  (body:color 724249599)
+  (body:height 2500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 76))
+  (doc:name "Pin header 1x12, 2.54 mm housing")
+  (geom
+   (path
+    (m -1270000 -15240000)
+    (l 1270000 -15240000)
+    (l 1270000 15240000)
+    (l -1270000 15240000)
+    (z))))
+ (obj 22448 108 body
+  (parent 22448 89 "}#5#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 77))
+  (doc:name "Pin header 1x12, 2.54 mm pin 1")
+  (geom
+   (path
+    (m -320000 -14290000)
+    (l 320000 -14290000)
+    (l 320000 -13650000)
+    (l -320000 -13650000)
+    (z))))
+ (obj 22448 109 body
+  (parent 22448 89 "}#6#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 78))
+  (doc:name "Pin header 1x12, 2.54 mm pin 2")
+  (geom
+   (path
+    (m -320000 -11750000)
+    (l 320000 -11750000)
+    (l 320000 -11110000)
+    (l -320000 -11110000)
+    (z))))
+ (obj 22448 110 body
+  (parent 22448 89 "}#7#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 79))
+  (doc:name "Pin header 1x12, 2.54 mm pin 3")
+  (geom
+   (path
+    (m -320000 -9210000)
+    (l 320000 -9210000)
+    (l 320000 -8570000)
+    (l -320000 -8570000)
+    (z))))
+ (obj 22448 111 body
+  (parent 22448 89 "}#8#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 80))
+  (doc:name "Pin header 1x12, 2.54 mm pin 4")
+  (geom
+   (path
+    (m -320000 -6670000)
+    (l 320000 -6670000)
+    (l 320000 -6030000)
+    (l -320000 -6030000)
+    (z))))
+ (obj 22448 112 body
+  (parent 22448 89 "}#9#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 81))
+  (doc:name "Pin header 1x12, 2.54 mm pin 5")
+  (geom
+   (path
+    (m -320000 -4130000)
+    (l 320000 -4130000)
+    (l 320000 -3490000)
+    (l -320000 -3490000)
+    (z))))
+ (obj 22448 113 body
+  (parent 22448 89 "}#:#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 82))
+  (doc:name "Pin header 1x12, 2.54 mm pin 6")
+  (geom
+   (path
+    (m -320000 -1590000)
+    (l 320000 -1590000)
+    (l 320000 -950000)
+    (l -320000 -950000)
+    (z))))
+ (obj 22448 114 body
+  (parent 22448 89 "}#;#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 83))
+  (doc:name "Pin header 1x12, 2.54 mm pin 7")
+  (geom
+   (path
+    (m -320000 950000)
+    (l 320000 950000)
+    (l 320000 1590000)
+    (l -320000 1590000)
+    (z))))
+ (obj 22448 115 body
+  (parent 22448 89 "}#<#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 84))
+  (doc:name "Pin header 1x12, 2.54 mm pin 8")
+  (geom
+   (path
+    (m -320000 3490000)
+    (l 320000 3490000)
+    (l 320000 4130000)
+    (l -320000 4130000)
+    (z))))
+ (obj 22448 116 body
+  (parent 22448 89 "}#=#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 85))
+  (doc:name "Pin header 1x12, 2.54 mm pin 9")
+  (geom
+   (path
+    (m -320000 6030000)
+    (l 320000 6030000)
+    (l 320000 6670000)
+    (l -320000 6670000)
+    (z))))
+ (obj 22448 117 body
+  (parent 22448 89 "}#>#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 86))
+  (doc:name "Pin header 1x12, 2.54 mm pin 10")
+  (geom
+   (path
+    (m -320000 8570000)
+    (l 320000 8570000)
+    (l 320000 9210000)
+    (l -320000 9210000)
+    (z))))
+ (obj 22448 118 body
+  (parent 22448 89 "}#?#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 87))
+  (doc:name "Pin header 1x12, 2.54 mm pin 11")
+  (geom
+   (path
+    (m -320000 11110000)
+    (l 320000 11110000)
+    (l 320000 11750000)
+    (l -320000 11750000)
+    (z))))
+ (obj 22448 119 body
+  (parent 22448 89 "}#@#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 88))
+  (doc:name "Pin header 1x12, 2.54 mm pin 12")
+  (geom
+   (path
+    (m -320000 13650000)
+    (l 320000 13650000)
+    (l 320000 14290000)
+    (l -320000 14290000)
+    (z))))
+ (obj 22448 159 group
+  (parent 22448 0 "}#)#bd%")
+  (doc:role "component")
+  (doc:transform
+   (affine -0.00000000000000018369701987210297 1 -1 -0.00000000000000018369701987210297 25400000 21590000))
+  (doc:uid "000057b0-54efc58451dc69fd-c")
+  (pcb:side "top")
+  (sym:of
+   (ref 22448 120))
+  (sym:params
+   (params
+    (RefDes "J2"))))
+ (obj 22448 160 pad
+  (parent 22448 159 "}###bd%")
+  (doc:master_src
+   (ref 22448 121))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -19050000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22448 46)))
+ (obj 22448 161 pad
+  (parent 22448 159 "}#$#bd%")
+  (doc:master_src
+   (ref 22448 122))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -16510000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 162 pad
+  (parent 22448 159 "}#%#bd%")
+  (doc:master_src
+   (ref 22448 123))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -13970000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 163 pad
+  (parent 22448 159 "}#&#bd%")
+  (doc:master_src
+   (ref 22448 124))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -11430000))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 164 pad
+  (parent 22448 159 "}#'#bd%")
+  (doc:master_src
+   (ref 22448 125))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -8890000))
+  (pad:name "5")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 165 pad
+  (parent 22448 159 "}#(#bd%")
+  (doc:master_src
+   (ref 22448 126))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -6350000))
+  (pad:name "6")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 166 pad
+  (parent 22448 159 "}#)#bd%")
+  (doc:master_src
+   (ref 22448 127))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -3810000))
+  (pad:name "7")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 167 pad
+  (parent 22448 159 "}#*#bd%")
+  (doc:master_src
+   (ref 22448 128))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -1270000))
+  (pad:name "8")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 168 pad
+  (parent 22448 159 "}#+#bd%")
+  (doc:master_src
+   (ref 22448 129))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 1270000))
+  (pad:name "9")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 169 pad
+  (parent 22448 159 "}#,#bd%")
+  (doc:master_src
+   (ref 22448 130))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 3810000))
+  (pad:name "10")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 170 pad
+  (parent 22448 159 "}#-#bd%")
+  (doc:master_src
+   (ref 22448 131))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 6350000))
+  (pad:name "11")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 171 pad
+  (parent 22448 159 "}#.#bd%")
+  (doc:master_src
+   (ref 22448 132))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 8890000))
+  (pad:name "12")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 172 pad
+  (parent 22448 159 "}#/#bd%")
+  (doc:master_src
+   (ref 22448 133))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 11430000))
+  (pad:name "13")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 173 pad
+  (parent 22448 159 "}#0#bd%")
+  (doc:master_src
+   (ref 22448 134))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 13970000))
+  (pad:name "14")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 174 pad
+  (parent 22448 159 "}#1#bd%")
+  (doc:master_src
+   (ref 22448 135))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 16510000))
+  (pad:name "15")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 175 pad
+  (parent 22448 159 "}#2#bd%")
+  (doc:master_src
+   (ref 22448 136))
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 19050000))
+  (pad:name "16")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 176 path
+  (parent 22448 159 "}#3#bd%")
+  (doc:master_src
+   (ref 22448 137))
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -635000 -20320000)
+    (l 1270000 -20320000)
+    (l 1270000 20320000)
+    (l -1270000 20320000)
+    (l -1270000 -19685000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22448 177 path
+  (parent 22448 159 "}#4#bd%")
+  (doc:master_src
+   (ref 22448 138))
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1330000 -20380000)
+    (l 1330000 -20380000)
+    (l 1330000 20380000)
+    (l -1330000 20380000)
+    (z)))
+  (pcb:width 120000))
+ (obj 22448 178 path
+  (parent 22448 159 "}#5#bd%")
+  (doc:master_src
+   (ref 22448 139))
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1660000 -19900000)
+    (l -1660000 -18200000)))
+  (pcb:width 120000))
+ (obj 22448 179 path
+  (parent 22448 159 "}#6#bd%")
+  (doc:master_src
+   (ref 22448 140))
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -1530000 -20580000)
+    (l 1530000 -20580000)
+    (l 1530000 20580000)
+    (l -1530000 20580000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22448 180 text
+  (parent 22448 159 "}#7#bd%")
+  (doc:master_src
+   (ref 22448 141))
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "00000000000000008065c1feffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22448 181 body
+  (parent 22448 159 "}#8#bd%")
+  (body:color 724249599)
+  (body:height 2500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 142))
+  (doc:name "Pin header 1x16, 2.54 mm housing")
+  (geom
+   (path
+    (m -1270000 -20320000)
+    (l 1270000 -20320000)
+    (l 1270000 20320000)
+    (l -1270000 20320000)
+    (z))))
+ (obj 22448 182 body
+  (parent 22448 159 "}#9#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 143))
+  (doc:name "Pin header 1x16, 2.54 mm pin 1")
+  (geom
+   (path
+    (m -320000 -19370000)
+    (l 320000 -19370000)
+    (l 320000 -18730000)
+    (l -320000 -18730000)
+    (z))))
+ (obj 22448 183 body
+  (parent 22448 159 "}#:#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 144))
+  (doc:name "Pin header 1x16, 2.54 mm pin 2")
+  (geom
+   (path
+    (m -320000 -16830000)
+    (l 320000 -16830000)
+    (l 320000 -16190000)
+    (l -320000 -16190000)
+    (z))))
+ (obj 22448 184 body
+  (parent 22448 159 "}#;#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 145))
+  (doc:name "Pin header 1x16, 2.54 mm pin 3")
+  (geom
+   (path
+    (m -320000 -14290000)
+    (l 320000 -14290000)
+    (l 320000 -13650000)
+    (l -320000 -13650000)
+    (z))))
+ (obj 22448 185 body
+  (parent 22448 159 "}#<#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 146))
+  (doc:name "Pin header 1x16, 2.54 mm pin 4")
+  (geom
+   (path
+    (m -320000 -11750000)
+    (l 320000 -11750000)
+    (l 320000 -11110000)
+    (l -320000 -11110000)
+    (z))))
+ (obj 22448 186 body
+  (parent 22448 159 "}#=#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 147))
+  (doc:name "Pin header 1x16, 2.54 mm pin 5")
+  (geom
+   (path
+    (m -320000 -9210000)
+    (l 320000 -9210000)
+    (l 320000 -8570000)
+    (l -320000 -8570000)
+    (z))))
+ (obj 22448 187 body
+  (parent 22448 159 "}#>#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 148))
+  (doc:name "Pin header 1x16, 2.54 mm pin 6")
+  (geom
+   (path
+    (m -320000 -6670000)
+    (l 320000 -6670000)
+    (l 320000 -6030000)
+    (l -320000 -6030000)
+    (z))))
+ (obj 22448 188 body
+  (parent 22448 159 "}#?#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 149))
+  (doc:name "Pin header 1x16, 2.54 mm pin 7")
+  (geom
+   (path
+    (m -320000 -4130000)
+    (l 320000 -4130000)
+    (l 320000 -3490000)
+    (l -320000 -3490000)
+    (z))))
+ (obj 22448 189 body
+  (parent 22448 159 "}#@#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 150))
+  (doc:name "Pin header 1x16, 2.54 mm pin 8")
+  (geom
+   (path
+    (m -320000 -1590000)
+    (l 320000 -1590000)
+    (l 320000 -950000)
+    (l -320000 -950000)
+    (z))))
+ (obj 22448 190 body
+  (parent 22448 159 "}#A#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 151))
+  (doc:name "Pin header 1x16, 2.54 mm pin 9")
+  (geom
+   (path
+    (m -320000 950000)
+    (l 320000 950000)
+    (l 320000 1590000)
+    (l -320000 1590000)
+    (z))))
+ (obj 22448 191 body
+  (parent 22448 159 "}#B#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 152))
+  (doc:name "Pin header 1x16, 2.54 mm pin 10")
+  (geom
+   (path
+    (m -320000 3490000)
+    (l 320000 3490000)
+    (l 320000 4130000)
+    (l -320000 4130000)
+    (z))))
+ (obj 22448 192 body
+  (parent 22448 159 "}#C#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 153))
+  (doc:name "Pin header 1x16, 2.54 mm pin 11")
+  (geom
+   (path
+    (m -320000 6030000)
+    (l 320000 6030000)
+    (l 320000 6670000)
+    (l -320000 6670000)
+    (z))))
+ (obj 22448 193 body
+  (parent 22448 159 "}#D#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 154))
+  (doc:name "Pin header 1x16, 2.54 mm pin 12")
+  (geom
+   (path
+    (m -320000 8570000)
+    (l 320000 8570000)
+    (l 320000 9210000)
+    (l -320000 9210000)
+    (z))))
+ (obj 22448 194 body
+  (parent 22448 159 "}#E#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 155))
+  (doc:name "Pin header 1x16, 2.54 mm pin 13")
+  (geom
+   (path
+    (m -320000 11110000)
+    (l 320000 11110000)
+    (l 320000 11750000)
+    (l -320000 11750000)
+    (z))))
+ (obj 22448 195 body
+  (parent 22448 159 "}#F#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 156))
+  (doc:name "Pin header 1x16, 2.54 mm pin 14")
+  (geom
+   (path
+    (m -320000 13650000)
+    (l 320000 13650000)
+    (l 320000 14290000)
+    (l -320000 14290000)
+    (z))))
+ (obj 22448 196 body
+  (parent 22448 159 "}#G#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 157))
+  (doc:name "Pin header 1x16, 2.54 mm pin 15")
+  (geom
+   (path
+    (m -320000 16190000)
+    (l 320000 16190000)
+    (l 320000 16830000)
+    (l -320000 16830000)
+    (z))))
+ (obj 22448 197 body
+  (parent 22448 159 "}#H#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:master_src
+   (ref 22448 158))
+  (doc:name "Pin header 1x16, 2.54 mm pin 16")
+  (geom
+   (path
+    (m -320000 18730000)
+    (l 320000 18730000)
+    (l 320000 19370000)
+    (l -320000 19370000)
+    (z))))
+ (obj 22448 2 stackup
+  (parent 0 0 "}#$#bd%"))
+ (obj 22448 3 board_layer
+  (parent 22448 2 "}###bd%")
+  (doc:name "Top Courtyard")
+  (pcb:key "crtyd_t")
+  (pcb:kind "courtyard")
+  (pcb:pair "crtyd_b")
+  (pcb:side "top"))
+ (obj 22448 4 board_layer
+  (parent 22448 2 "}#$#bd%")
+  (doc:name "Top Fab")
+  (pcb:key "fab_t")
+  (pcb:kind "fab")
+  (pcb:pair "fab_b")
+  (pcb:side "top"))
+ (obj 22448 5 board_layer
+  (parent 22448 2 "}#%#bd%")
+  (doc:name "Top Silk")
+  (pcb:key "silk_t")
+  (pcb:kind "silk")
+  (pcb:pair "silk_b")
+  (pcb:side "top"))
+ (obj 22448 6 board_layer
+  (parent 22448 2 "}#&#bd%")
+  (doc:name "Top Paste")
+  (pcb:key "paste_t")
+  (pcb:kind "paste")
+  (pcb:pair "paste_b")
+  (pcb:side "top"))
+ (obj 22448 7 board_layer
+  (parent 22448 2 "}#'#bd%")
+  (doc:name "Top Mask")
+  (pcb:key "mask_t")
+  (pcb:kind "mask")
+  (pcb:pair "mask_b")
+  (pcb:side "top"))
+ (obj 22448 8 board_layer
+  (parent 22448 2 "}#(#bd%")
+  (doc:name "Top")
+  (pcb:copper "signal")
+  (pcb:key "c1")
+  (pcb:kind "copper")
+  (pcb:side "top")
+  (pcb:thick 35000))
+ (obj 22448 9 board_layer
+  (parent 22448 2 "}#)#bd%")
+  (doc:name "Dielectric 1")
+  (pcb:dielectric "core")
+  (pcb:key "d1")
+  (pcb:kind "dielectric")
+  (pcb:material "FR4")
+  (pcb:side "inner")
+  (pcb:thick 1530000))
+ (obj 22448 10 board_layer
+  (parent 22448 2 "}#*#bd%")
+  (doc:name "Bottom")
+  (pcb:copper "signal")
+  (pcb:key "c2")
+  (pcb:kind "copper")
+  (pcb:side "bottom")
+  (pcb:thick 35000))
+ (obj 22448 11 board_layer
+  (parent 22448 2 "}#+#bd%")
+  (doc:name "Bottom Mask")
+  (pcb:key "mask_b")
+  (pcb:kind "mask")
+  (pcb:pair "mask_t")
+  (pcb:side "bottom"))
+ (obj 22448 12 board_layer
+  (parent 22448 2 "}#,#bd%")
+  (doc:name "Bottom Paste")
+  (pcb:key "paste_b")
+  (pcb:kind "paste")
+  (pcb:pair "paste_t")
+  (pcb:side "bottom"))
+ (obj 22448 13 board_layer
+  (parent 22448 2 "}#-#bd%")
+  (doc:name "Bottom Silk")
+  (pcb:key "silk_b")
+  (pcb:kind "silk")
+  (pcb:pair "silk_t")
+  (pcb:side "bottom"))
+ (obj 22448 14 board_layer
+  (parent 22448 2 "}#.#bd%")
+  (doc:name "Bottom Fab")
+  (pcb:key "fab_b")
+  (pcb:kind "fab")
+  (pcb:pair "fab_t")
+  (pcb:side "bottom"))
+ (obj 22448 15 board_layer
+  (parent 22448 2 "}#/#bd%")
+  (doc:name "Bottom Courtyard")
+  (pcb:key "crtyd_b")
+  (pcb:kind "courtyard")
+  (pcb:pair "crtyd_t")
+  (pcb:side "bottom"))
+ (obj 22448 16 board_layer
+  (parent 22448 2 "}#0#bd%")
+  (doc:name "Keep-Out")
+  (pcb:key "keepout")
+  (pcb:kind "keepout")
+  (pcb:side "none"))
+ (obj 22448 17 board_nets
+  (parent 0 0 "}#%#bd%"))
+ (obj 22448 18 symbol
+  (parent 0 0 "}#&#bd%")
+  (doc:uid "000057b0-54efc58451dc69fd-1")
+  (ps:drill 2700000)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "npth 2.70"))
+ (obj 22448 19 shape
+  (parent 22448 18 "}###bd%")
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0101c0cbc902c0cbc9020080f92b00")))
+ (obj 22448 20 shape
+  (parent 22448 18 "}#$#bd%")
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "0101c0cbc902c0cbc9020080f92b00")))
+ (obj 22448 21 symbol
+  (parent 0 0 "}#'#bd%")
+  (doc:uid "000057b0-54efc58451dc69fd-2")
+  (sym:kind "footprint")
+  (sym:name "Mounting hole M2.5")
+  (sym:src "starter-mounting-hole-m2.5-fp"))
+ (obj 22448 22 pad
+  (parent 22448 21 "}###bd%")
+  (doc:role "pad")
+  (pad:name "")
+  (pcb:stack
+   (ref 22448 18)))
+ (obj 22448 23 path
+  (parent 22448 21 "}#$#bd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m 2500000 0)
+    (c 2500000 1380712 1380712 2500000 0 2500000)
+    (c -1380712 2500000 -2500000 1380712 -2500000 0)
+    (c -2500000 -1380712 -1380712 -2500000 0 -2500000)
+    (c 1380712 -2500000 2500000 -1380712 2500000 0)
+    (z)))
+  (pcb:width 100000))
+ (obj 22448 24 path
+  (parent 22448 21 "}#%#bd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -2760000 -2760000)
+    (l 2760000 -2760000)
+    (l 2760000 2760000)
+    (l -2760000 2760000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22448 25 text
+  (parent 22448 21 "}#&#bd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "0000000000000000e04ed1ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22448 46 symbol
+  (parent 0 0 "}#(#bd%")
+  (doc:uid "000057b0-54efc58451dc69fd-7")
+  (ps:drill 1000000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht square 1.70x1.70/1.00"))
+ (obj 22448 47 shape
+  (parent 22448 46 "}###bd%")
+  (doc:transform
+   (affine 1 0 0 1 -850000 -850000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100c0c2cf01c0c2cf010000000000")))
+ (obj 22448 48 shape
+  (parent 22448 46 "}#$#bd%")
+  (doc:transform
+   (affine 1 0 0 1 -850000 -850000))
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "0100c0c2cf01c0c2cf010000000000")))
+ (obj 22448 49 shape
+  (parent 22448 46 "}#%#bd%")
+  (doc:transform
+   (affine 1 0 0 1 -850000 -850000))
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "0100c0c2cf01c0c2cf010000000000")))
+ (obj 22448 50 shape
+  (parent 22448 46 "}#&#bd%")
+  (doc:transform
+   (affine 1 0 0 1 -850000 -850000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100c0c2cf01c0c2cf010000000000")))
+ (obj 22448 51 shape
+  (parent 22448 46 "}#'#bd%")
+  (doc:transform
+   (affine 1 0 0 1 -850000 -850000))
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "0100c0c2cf01c0c2cf010000000000")))
+ (obj 22448 52 symbol
+  (parent 0 0 "}#)#bd%")
+  (doc:uid "000057b0-54efc58451dc69fd-8")
+  (ps:drill 1000000)
+  (ps:plated true)
+  (ps:span "through")
+  (sym:kind "padstack")
+  (sym:name "tht round 1.70x1.70/1.00"))
+ (obj 22448 53 shape
+  (parent 22448 52 "}###bd%")
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0101c0c2cf01c0c2cf010080f92b00")))
+ (obj 22448 54 shape
+  (parent 22448 52 "}#$#bd%")
+  (fp:layer "inner.cu")
+  (shape:params
+   (bytes "0101c0c2cf01c0c2cf010080f92b00")))
+ (obj 22448 55 shape
+  (parent 22448 52 "}#%#bd%")
+  (fp:layer "opp.cu")
+  (shape:params
+   (bytes "0101c0c2cf01c0c2cf010080f92b00")))
+ (obj 22448 56 shape
+  (parent 22448 52 "}#&#bd%")
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0101c0c2cf01c0c2cf010080f92b00")))
+ (obj 22448 57 shape
+  (parent 22448 52 "}#'#bd%")
+  (fp:layer "opp.mask")
+  (shape:params
+   (bytes "0101c0c2cf01c0c2cf010080f92b00")))
+ (obj 22448 58 symbol
+  (parent 0 0 "}#*#bd%")
+  (doc:uid "000057b0-54efc58451dc69fd-9")
+  (sym:kind "footprint")
+  (sym:name "Pin header 1x12, 2.54 mm")
+  (sym:src "starter-pin-header-1x12-p2.54-fp"))
+ (obj 22448 59 pad
+  (parent 22448 58 "}###bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -13970000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22448 46)))
+ (obj 22448 60 pad
+  (parent 22448 58 "}#$#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -11430000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 61 pad
+  (parent 22448 58 "}#%#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -8890000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 62 pad
+  (parent 22448 58 "}#&#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -6350000))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 63 pad
+  (parent 22448 58 "}#'#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -3810000))
+  (pad:name "5")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 64 pad
+  (parent 22448 58 "}#(#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -1270000))
+  (pad:name "6")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 65 pad
+  (parent 22448 58 "}#)#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 1270000))
+  (pad:name "7")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 66 pad
+  (parent 22448 58 "}#*#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 3810000))
+  (pad:name "8")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 67 pad
+  (parent 22448 58 "}#+#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 6350000))
+  (pad:name "9")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 68 pad
+  (parent 22448 58 "}#,#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 8890000))
+  (pad:name "10")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 69 pad
+  (parent 22448 58 "}#-#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 11430000))
+  (pad:name "11")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 70 pad
+  (parent 22448 58 "}#.#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 13970000))
+  (pad:name "12")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 71 path
+  (parent 22448 58 "}#/#bd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -635000 -15240000)
+    (l 1270000 -15240000)
+    (l 1270000 15240000)
+    (l -1270000 15240000)
+    (l -1270000 -14605000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22448 72 path
+  (parent 22448 58 "}#0#bd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1330000 -15300000)
+    (l 1330000 -15300000)
+    (l 1330000 15300000)
+    (l -1330000 15300000)
+    (z)))
+  (pcb:width 120000))
+ (obj 22448 73 path
+  (parent 22448 58 "}#1#bd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1660000 -14820000)
+    (l -1660000 -13120000)))
+  (pcb:width 120000))
+ (obj 22448 74 path
+  (parent 22448 58 "}#2#bd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -1530000 -15500000)
+    (l 1530000 -15500000)
+    (l 1530000 15500000)
+    (l -1530000 15500000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22448 75 text
+  (parent 22448 58 "}#3#bd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "000000000000000040e90effffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22448 76 body
+  (parent 22448 58 "}#4#bd%")
+  (body:color 724249599)
+  (body:height 2500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x12, 2.54 mm housing")
+  (geom
+   (path
+    (m -1270000 -15240000)
+    (l 1270000 -15240000)
+    (l 1270000 15240000)
+    (l -1270000 15240000)
+    (z))))
+ (obj 22448 77 body
+  (parent 22448 58 "}#5#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x12, 2.54 mm pin 1")
+  (geom
+   (path
+    (m -320000 -14290000)
+    (l 320000 -14290000)
+    (l 320000 -13650000)
+    (l -320000 -13650000)
+    (z))))
+ (obj 22448 78 body
+  (parent 22448 58 "}#6#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x12, 2.54 mm pin 2")
+  (geom
+   (path
+    (m -320000 -11750000)
+    (l 320000 -11750000)
+    (l 320000 -11110000)
+    (l -320000 -11110000)
+    (z))))
+ (obj 22448 79 body
+  (parent 22448 58 "}#7#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x12, 2.54 mm pin 3")
+  (geom
+   (path
+    (m -320000 -9210000)
+    (l 320000 -9210000)
+    (l 320000 -8570000)
+    (l -320000 -8570000)
+    (z))))
+ (obj 22448 80 body
+  (parent 22448 58 "}#8#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x12, 2.54 mm pin 4")
+  (geom
+   (path
+    (m -320000 -6670000)
+    (l 320000 -6670000)
+    (l 320000 -6030000)
+    (l -320000 -6030000)
+    (z))))
+ (obj 22448 81 body
+  (parent 22448 58 "}#9#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x12, 2.54 mm pin 5")
+  (geom
+   (path
+    (m -320000 -4130000)
+    (l 320000 -4130000)
+    (l 320000 -3490000)
+    (l -320000 -3490000)
+    (z))))
+ (obj 22448 82 body
+  (parent 22448 58 "}#:#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x12, 2.54 mm pin 6")
+  (geom
+   (path
+    (m -320000 -1590000)
+    (l 320000 -1590000)
+    (l 320000 -950000)
+    (l -320000 -950000)
+    (z))))
+ (obj 22448 83 body
+  (parent 22448 58 "}#;#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x12, 2.54 mm pin 7")
+  (geom
+   (path
+    (m -320000 950000)
+    (l 320000 950000)
+    (l 320000 1590000)
+    (l -320000 1590000)
+    (z))))
+ (obj 22448 84 body
+  (parent 22448 58 "}#<#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x12, 2.54 mm pin 8")
+  (geom
+   (path
+    (m -320000 3490000)
+    (l 320000 3490000)
+    (l 320000 4130000)
+    (l -320000 4130000)
+    (z))))
+ (obj 22448 85 body
+  (parent 22448 58 "}#=#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x12, 2.54 mm pin 9")
+  (geom
+   (path
+    (m -320000 6030000)
+    (l 320000 6030000)
+    (l 320000 6670000)
+    (l -320000 6670000)
+    (z))))
+ (obj 22448 86 body
+  (parent 22448 58 "}#>#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x12, 2.54 mm pin 10")
+  (geom
+   (path
+    (m -320000 8570000)
+    (l 320000 8570000)
+    (l 320000 9210000)
+    (l -320000 9210000)
+    (z))))
+ (obj 22448 87 body
+  (parent 22448 58 "}#?#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x12, 2.54 mm pin 11")
+  (geom
+   (path
+    (m -320000 11110000)
+    (l 320000 11110000)
+    (l 320000 11750000)
+    (l -320000 11750000)
+    (z))))
+ (obj 22448 88 body
+  (parent 22448 58 "}#@#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x12, 2.54 mm pin 12")
+  (geom
+   (path
+    (m -320000 13650000)
+    (l 320000 13650000)
+    (l 320000 14290000)
+    (l -320000 14290000)
+    (z))))
+ (obj 22448 120 symbol
+  (parent 0 0 "}#+#bd%")
+  (doc:uid "000057b0-54efc58451dc69fd-b")
+  (sym:kind "footprint")
+  (sym:name "Pin header 1x16, 2.54 mm")
+  (sym:src "starter-pin-header-1x16-p2.54-fp"))
+ (obj 22448 121 pad
+  (parent 22448 120 "}###bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -19050000))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22448 46)))
+ (obj 22448 122 pad
+  (parent 22448 120 "}#$#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -16510000))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 123 pad
+  (parent 22448 120 "}#%#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -13970000))
+  (pad:name "3")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 124 pad
+  (parent 22448 120 "}#&#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -11430000))
+  (pad:name "4")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 125 pad
+  (parent 22448 120 "}#'#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -8890000))
+  (pad:name "5")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 126 pad
+  (parent 22448 120 "}#(#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -6350000))
+  (pad:name "6")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 127 pad
+  (parent 22448 120 "}#)#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -3810000))
+  (pad:name "7")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 128 pad
+  (parent 22448 120 "}#*#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 -1270000))
+  (pad:name "8")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 129 pad
+  (parent 22448 120 "}#+#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 1270000))
+  (pad:name "9")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 130 pad
+  (parent 22448 120 "}#,#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 3810000))
+  (pad:name "10")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 131 pad
+  (parent 22448 120 "}#-#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 6350000))
+  (pad:name "11")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 132 pad
+  (parent 22448 120 "}#.#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 8890000))
+  (pad:name "12")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 133 pad
+  (parent 22448 120 "}#/#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 11430000))
+  (pad:name "13")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 134 pad
+  (parent 22448 120 "}#0#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 13970000))
+  (pad:name "14")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 135 pad
+  (parent 22448 120 "}#1#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 16510000))
+  (pad:name "15")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 136 pad
+  (parent 22448 120 "}#2#bd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 0 19050000))
+  (pad:name "16")
+  (pcb:stack
+   (ref 22448 52)))
+ (obj 22448 137 path
+  (parent 22448 120 "}#3#bd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -635000 -20320000)
+    (l 1270000 -20320000)
+    (l 1270000 20320000)
+    (l -1270000 20320000)
+    (l -1270000 -19685000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22448 138 path
+  (parent 22448 120 "}#4#bd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1330000 -20380000)
+    (l 1330000 -20380000)
+    (l 1330000 20380000)
+    (l -1330000 20380000)
+    (z)))
+  (pcb:width 120000))
+ (obj 22448 139 path
+  (parent 22448 120 "}#5#bd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -1660000 -19900000)
+    (l -1660000 -18200000)))
+  (pcb:width 120000))
+ (obj 22448 140 path
+  (parent 22448 120 "}#6#bd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -1530000 -20580000)
+    (l 1530000 -20580000)
+    (l 1530000 20580000)
+    (l -1530000 20580000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22448 141 text
+  (parent 22448 120 "}#7#bd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "00000000000000008065c1feffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22448 142 body
+  (parent 22448 120 "}#8#bd%")
+  (body:color 724249599)
+  (body:height 2500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm housing")
+  (geom
+   (path
+    (m -1270000 -20320000)
+    (l 1270000 -20320000)
+    (l 1270000 20320000)
+    (l -1270000 20320000)
+    (z))))
+ (obj 22448 143 body
+  (parent 22448 120 "}#9#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm pin 1")
+  (geom
+   (path
+    (m -320000 -19370000)
+    (l 320000 -19370000)
+    (l 320000 -18730000)
+    (l -320000 -18730000)
+    (z))))
+ (obj 22448 144 body
+  (parent 22448 120 "}#:#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm pin 2")
+  (geom
+   (path
+    (m -320000 -16830000)
+    (l 320000 -16830000)
+    (l 320000 -16190000)
+    (l -320000 -16190000)
+    (z))))
+ (obj 22448 145 body
+  (parent 22448 120 "}#;#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm pin 3")
+  (geom
+   (path
+    (m -320000 -14290000)
+    (l 320000 -14290000)
+    (l 320000 -13650000)
+    (l -320000 -13650000)
+    (z))))
+ (obj 22448 146 body
+  (parent 22448 120 "}#<#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm pin 4")
+  (geom
+   (path
+    (m -320000 -11750000)
+    (l 320000 -11750000)
+    (l 320000 -11110000)
+    (l -320000 -11110000)
+    (z))))
+ (obj 22448 147 body
+  (parent 22448 120 "}#=#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm pin 5")
+  (geom
+   (path
+    (m -320000 -9210000)
+    (l 320000 -9210000)
+    (l 320000 -8570000)
+    (l -320000 -8570000)
+    (z))))
+ (obj 22448 148 body
+  (parent 22448 120 "}#>#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm pin 6")
+  (geom
+   (path
+    (m -320000 -6670000)
+    (l 320000 -6670000)
+    (l 320000 -6030000)
+    (l -320000 -6030000)
+    (z))))
+ (obj 22448 149 body
+  (parent 22448 120 "}#?#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm pin 7")
+  (geom
+   (path
+    (m -320000 -4130000)
+    (l 320000 -4130000)
+    (l 320000 -3490000)
+    (l -320000 -3490000)
+    (z))))
+ (obj 22448 150 body
+  (parent 22448 120 "}#@#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm pin 8")
+  (geom
+   (path
+    (m -320000 -1590000)
+    (l 320000 -1590000)
+    (l 320000 -950000)
+    (l -320000 -950000)
+    (z))))
+ (obj 22448 151 body
+  (parent 22448 120 "}#A#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm pin 9")
+  (geom
+   (path
+    (m -320000 950000)
+    (l 320000 950000)
+    (l 320000 1590000)
+    (l -320000 1590000)
+    (z))))
+ (obj 22448 152 body
+  (parent 22448 120 "}#B#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm pin 10")
+  (geom
+   (path
+    (m -320000 3490000)
+    (l 320000 3490000)
+    (l 320000 4130000)
+    (l -320000 4130000)
+    (z))))
+ (obj 22448 153 body
+  (parent 22448 120 "}#C#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm pin 11")
+  (geom
+   (path
+    (m -320000 6030000)
+    (l 320000 6030000)
+    (l 320000 6670000)
+    (l -320000 6670000)
+    (z))))
+ (obj 22448 154 body
+  (parent 22448 120 "}#D#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm pin 12")
+  (geom
+   (path
+    (m -320000 8570000)
+    (l 320000 8570000)
+    (l 320000 9210000)
+    (l -320000 9210000)
+    (z))))
+ (obj 22448 155 body
+  (parent 22448 120 "}#E#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm pin 13")
+  (geom
+   (path
+    (m -320000 11110000)
+    (l 320000 11110000)
+    (l 320000 11750000)
+    (l -320000 11750000)
+    (z))))
+ (obj 22448 156 body
+  (parent 22448 120 "}#F#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm pin 14")
+  (geom
+   (path
+    (m -320000 13650000)
+    (l 320000 13650000)
+    (l 320000 14290000)
+    (l -320000 14290000)
+    (z))))
+ (obj 22448 157 body
+  (parent 22448 120 "}#G#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm pin 15")
+  (geom
+   (path
+    (m -320000 16190000)
+    (l 320000 16190000)
+    (l 320000 16830000)
+    (l -320000 16830000)
+    (z))))
+ (obj 22448 158 body
+  (parent 22448 120 "}#H#bd%")
+  (body:color 3568252927)
+  (body:height 8500000)
+  (body:kind "extruded")
+  (body:standoff 0)
+  (doc:name "Pin header 1x16, 2.54 mm pin 16")
+  (geom
+   (path
+    (m -320000 18730000)
+    (l 320000 18730000)
+    (l 320000 19370000)
+    (l -320000 19370000)
+    (z)))))

@@ -1,0 +1,31 @@
+(axpart
+ (format axpart 1)
+ (part "starter-trimmer-1k-3362p-pt")
+ (name "Trimmer potentiometer 1 kΩ (3362P)")
+ (tag "1000Ω")
+ (tag "1k")
+ (tag "1kΩ")
+ (tag "JLCPCB extended")
+ (tag "axiode-starter")
+ (tag "trimpot")
+ (category "Passives/Resistors")
+ (unit
+  (symbol "starter-potentiometer-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "passive")
+  (pads "3"))
+ (footprint "starter-trimmer-3362p-fp")
+ (mpn "3362P-1-102LF")
+ (param "Datasheet" "https://www.bourns.com/docs/product-datasheets/3362.pdf")
+ (param "LCSC" "C58161")
+ (param "MPN" "3362P-1-102LF")
+ (param "Manufacturer" "Bourns")
+ (param "RefDes" "RV")
+ (param "Value" "1k"))

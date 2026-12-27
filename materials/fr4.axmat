@@ -1,0 +1,10 @@
+(axmat
+ (format axmat 1)
+ (material "starter-fr4-mt")
+ (name "FR-4 (generic)")
+ (tag "axiode-starter")
+ (tag "laminate")
+ (category "Laminates/FR-4")
+ (er "4.3")
+ (df "0.02")
+ (freq "1000000000"))

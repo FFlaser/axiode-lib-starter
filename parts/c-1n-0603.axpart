@@ -1,0 +1,26 @@
+(axpart
+ (format axpart 1)
+ (part "starter-c-1n-0603-pt")
+ (name "Capacitor 1 nF 50 V X7R (0603)")
+ (tag "1000pF")
+ (tag "1n")
+ (tag "1nF")
+ (tag "axiode-starter")
+ (category "Passives/Capacitors")
+ (unit
+  (symbol "starter-capacitor-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "passive")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "passive")
+  (pads "2"))
+ (footprint "starter-c-0603-fp")
+ (mpn "CL10B102KB8NNNC")
+ (param "Datasheet" "https://www.lcsc.com/product-detail/C1588.html")
+ (param "LCSC" "C1588")
+ (param "MPN" "CL10B102KB8NNNC")
+ (param "Manufacturer" "Samsung Electro-Mechanics")
+ (param "RefDes" "C")
+ (param "Value" "1n"))
