@@ -38,7 +38,7 @@
   (kind "input")
   (pads "3"))
  (pin "A" "4"
-  (kind "power_in")
+  (kind "passive")
   (pads "4"))
  (pin "A" "5"
   (kind "bidirectional")

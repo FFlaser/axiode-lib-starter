@@ -9,4 +9,5 @@
   (letters "A"))
  (footprint "starter-mounting-hole-m2.5-fp")
  (param "RefDes" "H")
- (param "Value" "M2.5"))
+ (param "Value" "M2.5")
+ (param "in_bom" "no"))

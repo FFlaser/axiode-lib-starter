@@ -120,5 +120,6 @@
  (param "Datasheet" "https://docs.espressif.com/projects/esp-idf/en/latest/esp32/hw-reference/esp32/get-started-devkitc.html")
  (param "MPN" "ESP32-DevKitC-32E")
  (param "Manufacturer" "Espressif")
+ (param "Polarity" "pin 1")
  (param "RefDes" "A")
  (param "Value" "ESP32-DevKitC"))

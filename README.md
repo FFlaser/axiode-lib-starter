@@ -5,11 +5,11 @@ symbol, a footprint, a plain 3D body and, where it could be confirmed, a maker,
 a part number, a datasheet link and an LCSC number for JLCPCB assembly. It
 stands on its own: you do not need the base library beside it.
 
-- **Parts** (301):
+- **Parts** (302):
   - 57 resistors and 18 capacitors by value, 1, 10 and 100 kΩ trimmer
     potentiometers, crystals and fuses.
   - Diodes, LEDs, transistors, MOSFETs and an optocoupler.
-  - NE555, LM358, LM393, 74HC595, regulators, motor and relay drivers, a Li-ion
+  - NE555 and TLC555, LM358, LM393, 74HC595, regulators, motor and relay drivers, a Li-ion
     charger, USB-serial, flash memory, ATmega328P, STM32F103, RP2040 and
     ESP32-C3.
   - USB-C and Micro-USB, a DC jack, JST PH, XH and SH, screw terminals, and pin
@@ -25,6 +25,8 @@ Search by value the way you say it: `4.7k`, `4k7`, `100nF`, `0.1uF`.
 
 ## Before you order a board
 
+- The NE555 needs 4.5 V at least, so it does not run from two AA cells or a CR2032.
+  The TLC555 has the same pins and runs from 2 V.
 - Footprints follow IPC-7351B or the maker's published dimensions, and each
   file names its source. Still check a footprint against the datasheet of the
   exact part you buy, as with any library.

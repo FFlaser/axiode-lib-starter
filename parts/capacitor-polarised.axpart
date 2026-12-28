@@ -16,5 +16,6 @@
  (footprint "starter-cp-radial-d5.0-p2.00-fp")
  (footprint "starter-cp-radial-d6.3-p2.50-fp")
  (footprint "starter-cp-radial-d8.0-p3.50-fp")
+ (param "Polarity" "pin 1")
  (param "RefDes" "C")
  (param "Value" "10u"))

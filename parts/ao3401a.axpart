@@ -22,5 +22,6 @@
  (param "LCSC" "C15127")
  (param "MPN" "AO3401A")
  (param "Manufacturer" "Alpha & Omega Semiconductor")
+ (param "Polarity" "P-channel")
  (param "RefDes" "Q")
  (param "Value" "AO3401A"))

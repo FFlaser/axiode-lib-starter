@@ -12,4 +12,5 @@
   (pads "1"))
  (footprint "starter-mounting-hole-m2.5-pad-fp")
  (param "RefDes" "H")
- (param "Value" "M2.5"))
+ (param "Value" "M2.5")
+ (param "in_bom" "no"))

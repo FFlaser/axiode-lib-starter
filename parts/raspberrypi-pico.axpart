@@ -114,5 +114,6 @@
  (param "Datasheet" "https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf")
  (param "MPN" "SC0915")
  (param "Manufacturer" "Raspberry Pi")
+ (param "Polarity" "pin 1")
  (param "RefDes" "A")
  (param "Value" "Pico"))

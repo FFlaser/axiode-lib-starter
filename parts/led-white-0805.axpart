@@ -19,5 +19,6 @@
  (param "LCSC" "C34499")
  (param "MPN" "KT-0805W")
  (param "Manufacturer" "Hubei KENTO")
+ (param "Polarity" "pin 1")
  (param "RefDes" "D")
  (param "Value" "White"))

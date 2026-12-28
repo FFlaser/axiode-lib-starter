@@ -18,5 +18,6 @@
  (param "Datasheet" "https://www.onsemi.com/pdf/datasheet/1n5817-d.pdf")
  (param "MPN" "1N5819")
  (param "Manufacturer" "onsemi")
+ (param "Polarity" "pin 1")
  (param "RefDes" "D")
  (param "Value" "1N5819"))

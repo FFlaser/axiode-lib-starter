@@ -362,46 +362,67 @@
   (fp:layer "side.fab")
   (geom
    (path
-    (m -13950000 -27200000)
-    (l 13950000 -27200000)
-    (l 13950000 27200000)
-    (l -13950000 27200000)
+    (m -13970000 -24130000)
+    (l 13970000 -24130000)
+    (l 13970000 24130000)
+    (l -13970000 24130000)
     (z)))
   (pcb:width 100000))
  (obj 22439 52 path
   (parent 22439 0 "}#J#Xd%")
-  (fp:layer "side.silk")
+  (fp:layer "side.fab")
   (geom
    (path
-    (m -14060000 -27310000)
-    (l 14060000 -27310000)))
-  (pcb:width 120000))
+    (m -4000000 24240000)
+    (l -4000000 25130000)
+    (l 4000000 25130000)
+    (l 4000000 24240000)))
+  (pcb:width 100000))
  (obj 22439 53 path
   (parent 22439 0 "}#K#Xd%")
-  (fp:layer "side.silk")
+  (fp:layer "side.fab")
   (geom
    (path
-    (m -14060000 27310000)
-    (l 14060000 27310000)))
-  (pcb:width 120000))
+    (m -9000000 -30170000)
+    (l 9000000 -30170000)
+    (l 9000000 -24130000)
+    (l -9000000 -24130000)
+    (z)))
+  (pcb:width 100000))
  (obj 22439 54 path
   (parent 22439 0 "}#L#Xd%")
   (fp:layer "side.silk")
   (geom
    (path
-    (m -14060000 -27310000)
-    (l -14060000 27310000)))
+    (m -14080000 -24240000)
+    (l 14080000 -24240000)))
   (pcb:width 120000))
  (obj 22439 55 path
   (parent 22439 0 "}#M#Xd%")
   (fp:layer "side.silk")
   (geom
    (path
-    (m 14060000 -27310000)
-    (l 14060000 27310000)))
+    (m -14080000 24240000)
+    (l 14080000 24240000)))
   (pcb:width 120000))
  (obj 22439 56 path
   (parent 22439 0 "}#N#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -14080000 -24240000)
+    (l -14080000 24240000)))
+  (pcb:width 120000))
+ (obj 22439 57 path
+  (parent 22439 0 "}#O#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m 14080000 -24240000)
+    (l 14080000 24240000)))
+  (pcb:width 120000))
+ (obj 22439 58 path
+  (parent 22439 0 "}#P#Xd%")
   (fp:layer "side.silk")
   (geom
    (path
@@ -412,23 +433,33 @@
     (c -13447093 -24404179 -13402322 -24359408 -13402322 -24304179)
     (z)))
   (pcb:width 120000))
- (obj 22439 57 path
-  (parent 22439 0 "}#O#Xd%")
+ (obj 22439 59 path
+  (parent 22439 0 "}#Q#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -4000000 24240000)
+    (l -4000000 25130000)
+    (l 4000000 25130000)
+    (l 4000000 24240000)))
+  (pcb:width 120000))
+ (obj 22439 60 path
+  (parent 22439 0 "}#R#Xd%")
   (fp:layer "side.courtyard")
   (geom
    (path
-    (m -14230000 -27460000)
-    (l 14230000 -27460000)
-    (l 14230000 28460000)
-    (l -14230000 28460000)
+    (m -14230000 -30430000)
+    (l 14230000 -30430000)
+    (l 14230000 25390000)
+    (l -14230000 25390000)
     (z)))
   (pcb:width 50000))
- (obj 22439 58 text
-  (parent 22439 0 "}#P#Xd%")
+ (obj 22439 61 text
+  (parent 22439 0 "}#S#Xd%")
   (fill 255)
   (fp:layer "side.silk")
   (text:anchor
-   (bytes "0000000000000000806a58feffffffff"))
+   (bytes "0000000000000000f0182bfeffffffff"))
   (text:content "￼")
   (text:paras
    (paras
@@ -437,8 +468,8 @@
      (align 1))))
   (text:runs
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
- (obj 22439 59 body
-  (parent 22439 0 "}#Q#Xd%")
+ (obj 22439 62 body
+  (parent 22439 0 "}#T#Xd%")
   (body:color 724249599)
   (body:height 2500000)
   (body:kind "extruded")
@@ -451,8 +482,8 @@
     (l -11430000 24130000)
     (l -13970000 24130000)
     (z))))
- (obj 22439 60 body
-  (parent 22439 0 "}#R#Xd%")
+ (obj 22439 63 body
+  (parent 22439 0 "}#U#Xd%")
   (body:color 724249599)
   (body:height 2500000)
   (body:kind "extruded")
@@ -465,8 +496,8 @@
     (l 13970000 24130000)
     (l 11430000 24130000)
     (z))))
- (obj 22439 61 body
-  (parent 22439 0 "}#S#Xd%")
+ (obj 22439 64 body
+  (parent 22439 0 "}#V#Xd%")
   (body:color 707406591)
   (body:height 4100000)
   (body:kind "extruded")
@@ -474,13 +505,13 @@
   (doc:name "ESP32-DevKitC board")
   (geom
    (path
-    (m -13950000 -27200000)
-    (l 13950000 -27200000)
-    (l 13950000 27200000)
-    (l -13950000 27200000)
+    (m -13970000 -24130000)
+    (l 13970000 -24130000)
+    (l 13970000 24130000)
+    (l -13970000 24130000)
     (z))))
- (obj 22439 62 body
-  (parent 22439 0 "}#T#Xd%")
+ (obj 22439 65 body
+  (parent 22439 0 "}#W#Xd%")
   (body:color 3099378431)
   (body:height 7000000)
   (body:kind "extruded")
@@ -488,10 +519,24 @@
   (doc:name "ESP32-DevKitC USB")
   (geom
    (path
-    (m -4000000 22700000)
-    (l 4000000 22700000)
-    (l 4000000 28200000)
-    (l -4000000 28200000)
+    (m -4000000 19630000)
+    (l 4000000 19630000)
+    (l 4000000 25130000)
+    (l -4000000 25130000)
+    (z))))
+ (obj 22439 66 body
+  (parent 22439 0 "}#X#Xd%")
+  (body:color 707406591)
+  (body:height 4900000)
+  (body:kind "extruded")
+  (body:standoff 4100000)
+  (doc:name "ESP32-DevKitC antenna")
+  (geom
+   (path
+    (m -9000000 -30170000)
+    (l 9000000 -30170000)
+    (l 9000000 -24130000)
+    (l -9000000 -24130000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

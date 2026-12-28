@@ -19,5 +19,6 @@
  (param "LCSC" "C84256")
  (param "MPN" "NCD0805R1")
  (param "Manufacturer" "Foshan NationStar Optoelectronics")
+ (param "Polarity" "pin 1")
  (param "RefDes" "D")
  (param "Value" "Red"))

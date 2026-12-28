@@ -62,7 +62,7 @@
   (parent 0 0 "}#%#=i(")
   (doc:name "Pin 4")
   (doc:role "pin")
-  (pin:kind "power_in")
+  (pin:kind "passive")
   (pin:name "V3")
   (pin:number "4")
   (sym:params

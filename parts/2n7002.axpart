@@ -22,5 +22,6 @@
  (param "LCSC" "C8545")
  (param "MPN" "2N7002")
  (param "Manufacturer" "CJ (Jiangsu Changjing)")
+ (param "Polarity" "N-channel")
  (param "RefDes" "Q")
  (param "Value" "2N7002"))

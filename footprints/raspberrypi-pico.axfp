@@ -388,38 +388,48 @@
   (pcb:width 100000))
  (obj 22439 54 path
   (parent 22439 0 "}#L#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -4000000 -25610000)
+    (l -4000000 -26500000)
+    (l 4000000 -26500000)
+    (l 4000000 -25610000)))
+  (pcb:width 100000))
+ (obj 22439 55 path
+  (parent 22439 0 "}#M#Xd%")
   (fp:layer "side.silk")
   (geom
    (path
     (m -10610000 -25610000)
     (l 10610000 -25610000)))
   (pcb:width 120000))
- (obj 22439 55 path
-  (parent 22439 0 "}#M#Xd%")
+ (obj 22439 56 path
+  (parent 22439 0 "}#N#Xd%")
   (fp:layer "side.silk")
   (geom
    (path
     (m -10610000 25610000)
     (l 10610000 25610000)))
   (pcb:width 120000))
- (obj 22439 56 path
-  (parent 22439 0 "}#N#Xd%")
+ (obj 22439 57 path
+  (parent 22439 0 "}#O#Xd%")
   (fp:layer "side.silk")
   (geom
    (path
     (m -10610000 -25610000)
     (l -10610000 25610000)))
   (pcb:width 120000))
- (obj 22439 57 path
-  (parent 22439 0 "}#O#Xd%")
+ (obj 22439 58 path
+  (parent 22439 0 "}#P#Xd%")
   (fp:layer "side.silk")
   (geom
    (path
     (m 10610000 -25610000)
     (l 10610000 25610000)))
   (pcb:width 120000))
- (obj 22439 58 path
-  (parent 22439 0 "}#P#Xd%")
+ (obj 22439 59 path
+  (parent 22439 0 "}#Q#Xd%")
   (fp:layer "side.silk")
   (geom
    (path
@@ -430,8 +440,18 @@
     (c -9405905 -25780219 -9361133 -25735448 -9361133 -25680219)
     (z)))
   (pcb:width 120000))
- (obj 22439 59 path
-  (parent 22439 0 "}#Q#Xd%")
+ (obj 22439 60 path
+  (parent 22439 0 "}#R#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -4000000 -25610000)
+    (l -4000000 -26500000)
+    (l 4000000 -26500000)
+    (l 4000000 -25610000)))
+  (pcb:width 120000))
+ (obj 22439 61 path
+  (parent 22439 0 "}#S#Xd%")
   (fp:layer "side.courtyard")
   (geom
    (path
@@ -441,8 +461,8 @@
     (l -10760000 25760000)
     (z)))
   (pcb:width 50000))
- (obj 22439 60 text
-  (parent 22439 0 "}#R#Xd%")
+ (obj 22439 62 text
+  (parent 22439 0 "}#T#Xd%")
   (fill 255)
   (fp:layer "side.silk")
   (text:anchor
@@ -455,8 +475,8 @@
      (align 1))))
   (text:runs
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
- (obj 22439 61 body
-  (parent 22439 0 "}#S#Xd%")
+ (obj 22439 63 body
+  (parent 22439 0 "}#U#Xd%")
   (body:color 724249599)
   (body:height 2500000)
   (body:kind "extruded")
@@ -469,8 +489,8 @@
     (l -7620000 25400000)
     (l -10160000 25400000)
     (z))))
- (obj 22439 62 body
-  (parent 22439 0 "}#T#Xd%")
+ (obj 22439 64 body
+  (parent 22439 0 "}#V#Xd%")
   (body:color 724249599)
   (body:height 2500000)
   (body:kind "extruded")
@@ -483,8 +503,8 @@
     (l 10160000 25400000)
     (l 7620000 25400000)
     (z))))
- (obj 22439 63 body
-  (parent 22439 0 "}#U#Xd%")
+ (obj 22439 65 body
+  (parent 22439 0 "}#W#Xd%")
   (body:color 510343935)
   (body:height 4100000)
   (body:kind "extruded")
@@ -497,8 +517,8 @@
     (l 10500000 25500000)
     (l -10500000 25500000)
     (z))))
- (obj 22439 64 body
-  (parent 22439 0 "}#V#Xd%")
+ (obj 22439 66 body
+  (parent 22439 0 "}#X#Xd%")
   (body:color 3099378431)
   (body:height 7000000)
   (body:kind "extruded")

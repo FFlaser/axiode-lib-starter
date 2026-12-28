@@ -17,5 +17,6 @@
  (mpn "2462")
  (param "MPN" "2462")
  (param "Manufacturer" "Keystone Electronics")
+ (param "Polarity" "pin 1")
  (param "RefDes" "BT")
  (param "Value" "2xAA"))

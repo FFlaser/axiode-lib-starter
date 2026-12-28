@@ -21,5 +21,6 @@
  (param "Datasheet" "https://www.onsemi.com/pdf/datasheet/mmbt3906lt1-d.pdf")
  (param "MPN" "MMBT3906LT1G")
  (param "Manufacturer" "onsemi")
+ (param "Polarity" "PNP")
  (param "RefDes" "Q")
  (param "Value" "MMBT3906"))

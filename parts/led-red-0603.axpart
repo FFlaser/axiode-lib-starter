@@ -19,5 +19,6 @@
  (param "LCSC" "C2286")
  (param "MPN" "KT-0603R")
  (param "Manufacturer" "Hubei KENTO")
+ (param "Polarity" "pin 1")
  (param "RefDes" "D")
  (param "Value" "Red"))

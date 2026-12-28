@@ -18,5 +18,6 @@
  (footprint "starter-d-sma-fp")
  (footprint "starter-d-do-41-p10.16-fp")
  (footprint "starter-d-do-35-p7.62-fp")
+ (param "Polarity" "pin 1")
  (param "RefDes" "D")
  (param "Value" "Schottky"))

@@ -62,7 +62,7 @@
   (parent 0 0 "}#%#=i(")
   (doc:name "Pin 4")
   (doc:role "pin")
-  (pin:kind "power_in")
+  (pin:kind "passive")
   (pin:name "V3")
   (pin:number "4")
   (sym:params
@@ -247,12 +247,12 @@
   (parent 0 0 "}#*#=i(")
   (doc:name "Pin 8")
   (doc:role "pin")
-  (pin:kind "no_connect")
-  (pin:name "NC")
+  (pin:kind "output")
+  (pin:name "OUT#")
   (pin:number "8")
   (sym:params
    (params
-    (name "NC")
+    (name "OUT#")
     (number "8"))))
  (obj 47710 26 path
   (parent 47710 25 "}###=i(")
@@ -279,7 +279,7 @@
    (bytes "a00a6fffffffffff54f5370100000000"))
   (text:content "￼")
   (text:runs
-   (bytes "03010300e0839b01000000010973656c662e6e616d65024e43")))
+   (bytes "03010300e0839b01000000010973656c662e6e616d65044f555423")))
  (obj 47710 29 group
   (parent 0 0 "}#+#=i(")
   (doc:name "Pin 2")

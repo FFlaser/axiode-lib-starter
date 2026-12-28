@@ -22,5 +22,6 @@
  (param "LCSC" "C20526")
  (param "MPN" "MMBT3904")
  (param "Manufacturer" "CJ (Jiangsu Changjing)")
+ (param "Polarity" "NPN")
  (param "RefDes" "Q")
  (param "Value" "MMBT3904"))

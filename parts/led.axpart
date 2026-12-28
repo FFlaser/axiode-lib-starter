@@ -17,5 +17,6 @@
  (footprint "starter-led-0805-fp")
  (footprint "starter-led-d3.0-fp")
  (footprint "starter-led-d5.0-fp")
+ (param "Polarity" "pin 1")
  (param "RefDes" "D")
  (param "Value" "LED"))

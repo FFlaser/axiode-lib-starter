@@ -17,5 +17,6 @@
  (mpn "TMB12A05")
  (param "MPN" "TMB12A05")
  (param "Manufacturer" "Jiangsu Huaneng")
+ (param "Polarity" "pin 1")
  (param "RefDes" "BZ")
  (param "Value" "Buzzer"))

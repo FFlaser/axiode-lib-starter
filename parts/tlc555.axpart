@@ -1,0 +1,48 @@
+(axpart
+ (format axpart 1)
+ (part "starter-tlc555-pt")
+ (name "TLC555 low-voltage timer")
+ (tag "axiode-starter")
+ (category "Integrated circuits/Timers")
+ (unit
+  (symbol "starter-ne555-sy")
+  (letters "A"))
+ (pin "A" "1"
+  (kind "power_in")
+  (pads "1"))
+ (pin "A" "2"
+  (kind "input")
+  (pads "2"))
+ (pin "A" "3"
+  (kind "output")
+  (pads "3"))
+ (pin "A" "4"
+  (kind "input")
+  (pads "4"))
+ (pin "A" "5"
+  (kind "input")
+  (pads "5"))
+ (pin "A" "6"
+  (kind "input")
+  (pads "6"))
+ (pin "A" "7"
+  (kind "open_collector")
+  (pads "7"))
+ (pin "A" "8"
+  (kind "power_in")
+  (pads "8"))
+ (footprint "starter-dip-8-w7.62-fp")
+ (footprint "starter-soic-8-3.9x4.9-p1.27-fp")
+ (mpn "TLC555")
+ (variant "starter-dip-8-w7.62-fp"
+  (mpn "TLC555CP")
+  (lcsc "C910886"))
+ (variant "starter-soic-8-3.9x4.9-p1.27-fp"
+  (mpn "TLC555CDR")
+  (lcsc "C6986"))
+ (param "Datasheet" "https://www.ti.com/lit/ds/symlink/tlc555.pdf")
+ (param "MPN" "TLC555")
+ (param "Manufacturer" "Texas Instruments")
+ (param "RefDes" "U")
+ (param "Supply voltage" "2 V to 15 V")
+ (param "Value" "TLC555"))

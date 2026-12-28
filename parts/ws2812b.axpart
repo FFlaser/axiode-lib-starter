@@ -25,5 +25,6 @@
  (param "LCSC" "C114586")
  (param "MPN" "WS2812B-B/W")
  (param "Manufacturer" "Worldsemi")
+ (param "Polarity" "pin 1 (VDD)")
  (param "RefDes" "D")
  (param "Value" "WS2812B"))

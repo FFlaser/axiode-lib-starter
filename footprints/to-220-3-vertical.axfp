@@ -93,6 +93,14 @@
   (pcb:width 120000))
  (obj 22439 22 path
   (parent 22439 0 "}#,#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -5080000 -1750000)
+    (l 5080000 -1750000)))
+  (pcb:width 120000))
+ (obj 22439 23 path
+  (parent 22439 0 "}#-#Xd%")
   (fp:layer "side.courtyard")
   (geom
    (path
@@ -102,8 +110,8 @@
     (l -5340000 1710000)
     (z)))
   (pcb:width 50000))
- (obj 22439 23 text
-  (parent 22439 0 "}#-#Xd%")
+ (obj 22439 24 text
+  (parent 22439 0 "}#.#Xd%")
   (fill 255)
   (fp:layer "side.silk")
   (text:anchor
@@ -116,12 +124,12 @@
      (align 1))))
   (text:runs
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
- (obj 22439 24 body
-  (parent 22439 0 "}#.#Xd%")
+ (obj 22439 25 body
+  (parent 22439 0 "}#/#Xd%")
   (body:color 707406591)
-  (body:height 11200000)
+  (body:height 12900000)
   (body:kind "extruded")
-  (body:standoff 2000000)
+  (body:standoff 3700000)
   (doc:name "TO-220-3_Vertical body")
   (geom
    (path
@@ -130,12 +138,12 @@
     (l 5080000 1450000)
     (l -5080000 1450000)
     (z))))
- (obj 22439 25 body
-  (parent 22439 0 "}#/#Xd%")
+ (obj 22439 26 body
+  (parent 22439 0 "}#0#Xd%")
   (body:color 3099378431)
-  (body:height 17600000)
+  (body:height 19300000)
   (body:kind "extruded")
-  (body:standoff 2000000)
+  (body:standoff 3700000)
   (doc:name "TO-220-3_Vertical tab")
   (geom
    (path
@@ -144,10 +152,10 @@
     (l 5080000 -1750000)
     (l -5080000 -1750000)
     (z))))
- (obj 22439 26 body
-  (parent 22439 0 "}#0#Xd%")
+ (obj 22439 27 body
+  (parent 22439 0 "}#1#Xd%")
   (body:color 3368600831)
-  (body:height 2000000)
+  (body:height 3700000)
   (body:kind "extruded")
   (body:standoff 0)
   (doc:name "TO-220-3_Vertical pin 1 leg")
@@ -158,10 +166,10 @@
     (l -2140000 250000)
     (l -2940000 250000)
     (z))))
- (obj 22439 27 body
-  (parent 22439 0 "}#1#Xd%")
+ (obj 22439 28 body
+  (parent 22439 0 "}#2#Xd%")
   (body:color 3368600831)
-  (body:height 2000000)
+  (body:height 3700000)
   (body:kind "extruded")
   (body:standoff 0)
   (doc:name "TO-220-3_Vertical pin 2 leg")
@@ -172,10 +180,10 @@
     (l 400000 250000)
     (l -400000 250000)
     (z))))
- (obj 22439 28 body
-  (parent 22439 0 "}#2#Xd%")
+ (obj 22439 29 body
+  (parent 22439 0 "}#3#Xd%")
   (body:color 3368600831)
-  (body:height 2000000)
+  (body:height 3700000)
   (body:kind "extruded")
   (body:standoff 0)
   (doc:name "TO-220-3_Vertical pin 3 leg")

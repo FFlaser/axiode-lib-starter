@@ -19,5 +19,6 @@
  (param "LCSC" "C2480")
  (param "MPN" "SS14")
  (param "Manufacturer" "MDD (Microdiode)")
+ (param "Polarity" "pin 1")
  (param "RefDes" "D")
  (param "Value" "SS14"))

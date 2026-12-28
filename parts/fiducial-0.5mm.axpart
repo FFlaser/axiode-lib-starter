@@ -9,4 +9,5 @@
   (letters "A"))
  (footprint "starter-fiducial-0.5mm-fp")
  (param "RefDes" "FID")
- (param "Value" "Fiducial"))
+ (param "Value" "Fiducial")
+ (param "in_bom" "no"))

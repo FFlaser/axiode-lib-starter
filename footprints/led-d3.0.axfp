@@ -127,6 +127,14 @@
   (pcb:width 120000))
  (obj 22439 19 path
   (parent 22439 0 "}#)#Xd%")
+  (fp:layer "side.silk")
+  (geom
+   (path
+    (m -2540000 -900000)
+    (l -2540000 900000)))
+  (pcb:width 120000))
+ (obj 22439 20 path
+  (parent 22439 0 "}#*#Xd%")
   (fp:layer "side.courtyard")
   (geom
    (path
@@ -136,8 +144,8 @@
     (l -2430000 2160000)
     (z)))
   (pcb:width 50000))
- (obj 22439 20 text
-  (parent 22439 0 "}#*#Xd%")
+ (obj 22439 21 text
+  (parent 22439 0 "}#+#Xd%")
   (fill 255)
   (fp:layer "side.silk")
   (text:anchor
@@ -150,8 +158,8 @@
      (align 1))))
   (text:runs
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
- (obj 22439 21 body
-  (parent 22439 0 "}#+#Xd%")
+ (obj 22439 22 body
+  (parent 22439 0 "}#,#Xd%")
   (body:color 3628350719)
   (body:height 1000000)
   (body:kind "extruded")
@@ -192,8 +200,8 @@
     (l 1755371 -727099)
     (l 1863492 -370672)
     (z))))
- (obj 22439 22 body
-  (parent 22439 0 "}#,#Xd%")
+ (obj 22439 23 body
+  (parent 22439 0 "}#-#Xd%")
   (body:color 3628350719)
   (body:height 5300000)
   (body:kind "extruded")

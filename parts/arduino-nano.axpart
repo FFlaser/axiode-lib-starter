@@ -96,5 +96,6 @@
  (param "Datasheet" "https://docs.arduino.cc/hardware/nano")
  (param "MPN" "A000005")
  (param "Manufacturer" "Arduino")
+ (param "Polarity" "pin 1")
  (param "RefDes" "A")
  (param "Value" "Arduino Nano"))

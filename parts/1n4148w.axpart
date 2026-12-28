@@ -19,5 +19,6 @@
  (param "LCSC" "C81598")
  (param "MPN" "1N4148W")
  (param "Manufacturer" "Semtech")
+ (param "Polarity" "pin 1")
  (param "RefDes" "D")
  (param "Value" "1N4148W"))

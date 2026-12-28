@@ -45,10 +45,10 @@
   (fp:layer "side.fab")
   (geom
    (path
-    (m -7620000 -4200000)
-    (l 7620000 -4200000)
-    (l 7620000 4000000)
-    (l -7620000 4000000)
+    (m -7620000 -5200000)
+    (l 7620000 -5200000)
+    (l 7620000 4600000)
+    (l -7620000 4600000)
     (z)))
   (pcb:width 100000))
  (obj 22439 17 path
@@ -56,42 +56,42 @@
   (fp:layer "side.silk")
   (geom
    (path
-    (m -7730000 -4310000)
-    (l 7730000 -4310000)))
+    (m -7730000 -5310000)
+    (l 7730000 -5310000)))
   (pcb:width 120000))
  (obj 22439 18 path
   (parent 22439 0 "}#(#Xd%")
   (fp:layer "side.silk")
   (geom
    (path
-    (m -7730000 4110000)
-    (l 7730000 4110000)))
+    (m -7730000 4710000)
+    (l 7730000 4710000)))
   (pcb:width 120000))
  (obj 22439 19 path
   (parent 22439 0 "}#)#Xd%")
   (fp:layer "side.silk")
   (geom
    (path
-    (m -7730000 -4310000)
-    (l -7730000 4110000)))
+    (m -7730000 -5310000)
+    (l -7730000 4710000)))
   (pcb:width 120000))
  (obj 22439 20 path
   (parent 22439 0 "}#*#Xd%")
   (fp:layer "side.silk")
   (geom
    (path
-    (m 7730000 -4310000)
-    (l 7730000 4110000)))
+    (m 7730000 -5310000)
+    (l 7730000 4710000)))
   (pcb:width 120000))
  (obj 22439 21 path
   (parent 22439 0 "}#+#Xd%")
   (fp:layer "side.courtyard")
   (geom
    (path
-    (m -7880000 -4460000)
-    (l 7880000 -4460000)
-    (l 7880000 4260000)
-    (l -7880000 4260000)
+    (m -7880000 -5460000)
+    (l 7880000 -5460000)
+    (l 7880000 4860000)
+    (l -7880000 4860000)
     (z)))
   (pcb:width 50000))
  (obj 22439 22 text
@@ -99,7 +99,7 @@
   (fill 255)
   (fp:layer "side.silk")
   (text:anchor
-   (bytes "0000000000000000405eb7ffffffffff"))
+   (bytes "0000000000000000001ca8ffffffffff"))
   (text:content "￼")
   (text:paras
    (paras
@@ -111,23 +111,23 @@
  (obj 22439 23 body
   (parent 22439 0 "}#-#Xd%")
   (body:color 797921023)
-  (body:height 10000000)
+  (body:height 13800000)
   (body:kind "extruded")
   (body:standoff 0)
   (doc:name "TerminalBlock_1x03_P5.08mm housing")
   (geom
    (path
-    (m -7620000 -4200000)
-    (l 7620000 -4200000)
-    (l 7620000 4000000)
-    (l -7620000 4000000)
+    (m -7620000 -5200000)
+    (l 7620000 -5200000)
+    (l 7620000 4600000)
+    (l -7620000 4600000)
     (z))))
  (obj 22439 24 body
   (parent 22439 0 "}#.#Xd%")
   (body:color 3099378431)
-  (body:height 10200000)
+  (body:height 14000000)
   (body:kind "extruded")
-  (body:standoff 10000000)
+  (body:standoff 13800000)
   (doc:name "TerminalBlock_1x03_P5.08mm screw 1")
   (geom
    (path
@@ -167,9 +167,9 @@
  (obj 22439 25 body
   (parent 22439 0 "}#/#Xd%")
   (body:color 3099378431)
-  (body:height 10200000)
+  (body:height 14000000)
   (body:kind "extruded")
-  (body:standoff 10000000)
+  (body:standoff 13800000)
   (doc:name "TerminalBlock_1x03_P5.08mm screw 2")
   (geom
    (path
@@ -209,9 +209,9 @@
  (obj 22439 26 body
   (parent 22439 0 "}#0#Xd%")
   (body:color 3099378431)
-  (body:height 10200000)
+  (body:height 14000000)
   (body:kind "extruded")
-  (body:standoff 10000000)
+  (body:standoff 13800000)
   (doc:name "TerminalBlock_1x03_P5.08mm screw 3")
   (geom
    (path

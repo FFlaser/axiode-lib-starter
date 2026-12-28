@@ -48,4 +48,5 @@
  (param "MPN" "NE555")
  (param "Manufacturer" "Texas Instruments")
  (param "RefDes" "U")
+ (param "Supply voltage" "4.5 V to 16 V (not 2xAA or CR2032)")
  (param "Value" "NE555"))
