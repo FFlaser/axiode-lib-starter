@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-jst-xh-1x05-vertical-md")
+ (name "JST XH 5 pins, 2.5 mm (vertical)")
+ (tag "JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical")
+ (tag "axiode-starter")
+ (category "THT/Connectors")
+ (model-key "sha256:e07ec18c625a6d5a83f2411c1118a7edd1fb4d999d8425d397873ff90b8f1501")
+ (model-file "jst-xh-1x05-vertical.step"))

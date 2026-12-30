@@ -132,143 +132,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 17 body
   (parent 22439 0 "}#/#Xd%")
-  (body:color 707406591)
-  (body:height 1005000)
-  (body:kind "extruded")
-  (body:standoff 55000)
-  (doc:name "SOT-23 body")
+  (body:bounds "-1200000 -1450000 0 1200000 1450000 1000000")
+  (body:kind "model")
+  (body:model "sha256:cd391d1f8eea8b14bfec1d40fedca1325afb042a342f2471707f6fb6cd88511f")
+  (doc:name "sot-23.step")
   (geom
    (path
-    (m -650000 -1450000)
-    (l 650000 -1450000)
-    (l 650000 1450000)
-    (l -650000 1450000)
-    (z))))
- (obj 22439 18 body
-  (parent 22439 0 "}#0#Xd%")
-  (body:color 3368600831)
-  (body:height 140000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SOT-23 pin 1 foot")
-  (geom
-   (path
-    (m -1185000 -1150000)
-    (l -685000 -1150000)
-    (l -685000 -750000)
-    (l -1185000 -750000)
-    (z))))
- (obj 22439 19 body
-  (parent 22439 0 "}#1#Xd%")
-  (body:color 3368600831)
-  (body:height 600000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SOT-23 pin 1 riser")
-  (geom
-   (path
-    (m -825000 -1150000)
-    (l -685000 -1150000)
-    (l -685000 -750000)
-    (l -825000 -750000)
-    (z))))
- (obj 22439 20 body
-  (parent 22439 0 "}#2#Xd%")
-  (body:color 3368600831)
-  (body:height 600000)
-  (body:kind "extruded")
-  (body:standoff 460000)
-  (doc:name "SOT-23 pin 1 shoulder")
-  (geom
-   (path
-    (m -685000 -1150000)
-    (l -650000 -1150000)
-    (l -650000 -750000)
-    (l -685000 -750000)
-    (z))))
- (obj 22439 21 body
-  (parent 22439 0 "}#3#Xd%")
-  (body:color 3368600831)
-  (body:height 140000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SOT-23 pin 2 foot")
-  (geom
-   (path
-    (m -1185000 750000)
-    (l -685000 750000)
-    (l -685000 1150000)
-    (l -1185000 1150000)
-    (z))))
- (obj 22439 22 body
-  (parent 22439 0 "}#4#Xd%")
-  (body:color 3368600831)
-  (body:height 600000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SOT-23 pin 2 riser")
-  (geom
-   (path
-    (m -825000 750000)
-    (l -685000 750000)
-    (l -685000 1150000)
-    (l -825000 1150000)
-    (z))))
- (obj 22439 23 body
-  (parent 22439 0 "}#5#Xd%")
-  (body:color 3368600831)
-  (body:height 600000)
-  (body:kind "extruded")
-  (body:standoff 460000)
-  (doc:name "SOT-23 pin 2 shoulder")
-  (geom
-   (path
-    (m -685000 750000)
-    (l -650000 750000)
-    (l -650000 1150000)
-    (l -685000 1150000)
-    (z))))
- (obj 22439 24 body
-  (parent 22439 0 "}#6#Xd%")
-  (body:color 3368600831)
-  (body:height 140000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SOT-23 pin 3 foot")
-  (geom
-   (path
-    (m 685000 -200000)
-    (l 1185000 -200000)
-    (l 1185000 200000)
-    (l 685000 200000)
-    (z))))
- (obj 22439 25 body
-  (parent 22439 0 "}#7#Xd%")
-  (body:color 3368600831)
-  (body:height 600000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SOT-23 pin 3 riser")
-  (geom
-   (path
-    (m 685000 -200000)
-    (l 825000 -200000)
-    (l 825000 200000)
-    (l 685000 200000)
-    (z))))
- (obj 22439 26 body
-  (parent 22439 0 "}#8#Xd%")
-  (body:color 3368600831)
-  (body:height 600000)
-  (body:kind "extruded")
-  (body:standoff 460000)
-  (doc:name "SOT-23 pin 3 shoulder")
-  (geom
-   (path
-    (m 650000 -200000)
-    (l 685000 -200000)
-    (l 685000 200000)
-    (l 650000 200000)
+    (m -1200000 -1450000)
+    (l 1200000 -1450000)
+    (l 1200000 1450000)
+    (l -1200000 1450000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

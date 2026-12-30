@@ -140,45 +140,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 22 body
   (parent 22439 0 "}#0#Xd%")
-  (body:color 3991659519)
-  (body:height 2900000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST SH 2 pins, 1.0 mm (side entry) housing")
+  (body:bounds "-2000000 -2637500 0 2000000 2312500 2900000")
+  (body:kind "model")
+  (body:model "sha256:67cd9872b6b7a04099ba2be83896d7c35ce7ca93e369e8988260a37996bdbfce")
+  (doc:name "jst-sh-1x02-side.step")
   (geom
    (path
-    (m -2000000 -1612500)
-    (l 2000000 -1612500)
+    (m -2000000 -2312500)
+    (l 2000000 -2312500)
     (l 2000000 2637500)
     (l -2000000 2637500)
-    (z))))
- (obj 22439 23 body
-  (parent 22439 0 "}#1#Xd%")
-  (body:color 3368600831)
-  (body:height 200000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST SH 2 pins, 1.0 mm (side entry) pin 1 tail")
-  (geom
-   (path
-    (m -650000 -2312500)
-    (l -350000 -2312500)
-    (l -350000 -1612500)
-    (l -650000 -1612500)
-    (z))))
- (obj 22439 24 body
-  (parent 22439 0 "}#2#Xd%")
-  (body:color 3368600831)
-  (body:height 200000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST SH 2 pins, 1.0 mm (side entry) pin 2 tail")
-  (geom
-   (path
-    (m 350000 -2312500)
-    (l 650000 -2312500)
-    (l 650000 -1612500)
-    (l 350000 -1612500)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

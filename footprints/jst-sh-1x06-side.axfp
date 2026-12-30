@@ -176,101 +176,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 26 body
   (parent 22439 0 "}#4#Xd%")
-  (body:color 3991659519)
-  (body:height 2900000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST SH 6 pins, 1.0 mm (side entry) housing")
+  (body:bounds "-4000000 -2637500 0 4000000 2312500 2900000")
+  (body:kind "model")
+  (body:model "sha256:d48d9f2ef5aafa9dd35c086c05f4d66aa2ba5dc15fe687cf7cb1b351d6e73413")
+  (doc:name "jst-sh-1x06-side.step")
   (geom
    (path
-    (m -4000000 -1612500)
-    (l 4000000 -1612500)
+    (m -4000000 -2312500)
+    (l 4000000 -2312500)
     (l 4000000 2637500)
     (l -4000000 2637500)
-    (z))))
- (obj 22439 27 body
-  (parent 22439 0 "}#5#Xd%")
-  (body:color 3368600831)
-  (body:height 200000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST SH 6 pins, 1.0 mm (side entry) pin 1 tail")
-  (geom
-   (path
-    (m -2650000 -2312500)
-    (l -2350000 -2312500)
-    (l -2350000 -1612500)
-    (l -2650000 -1612500)
-    (z))))
- (obj 22439 28 body
-  (parent 22439 0 "}#6#Xd%")
-  (body:color 3368600831)
-  (body:height 200000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST SH 6 pins, 1.0 mm (side entry) pin 2 tail")
-  (geom
-   (path
-    (m -1650000 -2312500)
-    (l -1350000 -2312500)
-    (l -1350000 -1612500)
-    (l -1650000 -1612500)
-    (z))))
- (obj 22439 29 body
-  (parent 22439 0 "}#7#Xd%")
-  (body:color 3368600831)
-  (body:height 200000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST SH 6 pins, 1.0 mm (side entry) pin 3 tail")
-  (geom
-   (path
-    (m -650000 -2312500)
-    (l -350000 -2312500)
-    (l -350000 -1612500)
-    (l -650000 -1612500)
-    (z))))
- (obj 22439 30 body
-  (parent 22439 0 "}#8#Xd%")
-  (body:color 3368600831)
-  (body:height 200000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST SH 6 pins, 1.0 mm (side entry) pin 4 tail")
-  (geom
-   (path
-    (m 350000 -2312500)
-    (l 650000 -2312500)
-    (l 650000 -1612500)
-    (l 350000 -1612500)
-    (z))))
- (obj 22439 31 body
-  (parent 22439 0 "}#9#Xd%")
-  (body:color 3368600831)
-  (body:height 200000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST SH 6 pins, 1.0 mm (side entry) pin 5 tail")
-  (geom
-   (path
-    (m 1350000 -2312500)
-    (l 1650000 -2312500)
-    (l 1650000 -1612500)
-    (l 1350000 -1612500)
-    (z))))
- (obj 22439 32 body
-  (parent 22439 0 "}#:#Xd%")
-  (body:color 3368600831)
-  (body:height 200000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST SH 6 pins, 1.0 mm (side entry) pin 6 tail")
-  (geom
-   (path
-    (m 2350000 -2312500)
-    (l 2650000 -2312500)
-    (l 2650000 -1612500)
-    (l 2350000 -1612500)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

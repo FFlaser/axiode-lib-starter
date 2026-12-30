@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-crystal-smd-3225-4pin-md")
+ (name "Crystal 3225 (3.2x2.5 mm, 4 pads)")
+ (tag "Crystal_SMD_3225-4Pin_3.2x2.5mm")
+ (tag "axiode-starter")
+ (category "SMD/Crystals")
+ (model-key "sha256:fdae9389fd9c90ab939bacc2e6c1823e1056d5e3dff52976066aadf694929f88")
+ (model-file "crystal-smd-3225-4pin.step"))

@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-battery-holder-2xaa-tht-md")
+ (name "Battery holder 2xAA (through-hole)")
+ (tag "Keystone 2462")
+ (tag "axiode-starter")
+ (category "THT/Batteries")
+ (model-key "sha256:4433dc289b09079e9f1cb73d64ed4ee8369d857abf4468f8b07c35be4d3a66d9")
+ (model-file "battery-holder-2xaa-tht.step"))

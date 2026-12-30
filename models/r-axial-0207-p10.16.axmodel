@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-r-axial-0207-p10.16-md")
+ (name "Resistor axial 0207 (pitch 10.16 mm)")
+ (tag "R_Axial_0207_P10.16mm")
+ (tag "axiode-starter")
+ (category "THT/Axial")
+ (model-key "sha256:704be75dbd1857f0993b202ba43ac9142ee5344e8bdaa2bcb8d7d884723ddf59")
+ (model-file "r-axial-0207-p10.16.step"))

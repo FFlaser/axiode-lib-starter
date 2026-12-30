@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-jst-sh-1x06-side-md")
+ (name "JST SH 6 pins, 1.0 mm (side entry)")
+ (tag "SM06B-SRSS-TB")
+ (tag "axiode-starter")
+ (category "SMD/Connectors")
+ (model-key "sha256:d48d9f2ef5aafa9dd35c086c05f4d66aa2ba5dc15fe687cf7cb1b351d6e73413")
+ (model-file "jst-sh-1x06-side.step"))

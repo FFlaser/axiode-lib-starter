@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-to-220-3-vertical-md")
+ (name "TO-220-3 (upright)")
+ (tag "TO-220-3_Vertical")
+ (tag "axiode-starter")
+ (category "THT/Transistors")
+ (model-key "sha256:1ea8f5a839df519c0da1f2fdb07abdf5c4f48e52413880f11a0ce1a7f701008d")
+ (model-file "to-220-3-vertical.step"))

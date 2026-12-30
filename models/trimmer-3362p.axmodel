@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-trimmer-3362p-md")
+ (name "Trimmer potentiometer 3362P, 6.6x7 mm (through-hole)")
+ (tag "3362P")
+ (tag "axiode-starter")
+ (category "THT/Potentiometers")
+ (model-key "sha256:81b1ac538f1348fc196d21220b29732288642bfcb84e26b614b01291679fb884")
+ (model-file "trimmer-3362p.step"))

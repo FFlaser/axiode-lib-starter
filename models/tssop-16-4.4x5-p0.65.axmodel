@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-tssop-16-4.4x5-p0.65-md")
+ (name "TSSOP-16 (4.4 mm, pitch 0.65 mm)")
+ (tag "TSSOP-16_4.4x5mm_P0.65mm")
+ (tag "axiode-starter")
+ (category "SMD/SOIC")
+ (model-key "sha256:4645c8abeefd36ab913cc0524c0389db4fbfabfb9fa90932fd2a9dfbe653a9c3")
+ (model-file "tssop-16-4.4x5-p0.65.step"))

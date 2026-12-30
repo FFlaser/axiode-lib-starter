@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-dip-8-w7.62-md")
+ (name "DIP-8 (7.62 mm)")
+ (tag "DIP-8_W7.62mm")
+ (tag "axiode-starter")
+ (category "THT/DIP")
+ (model-key "sha256:2ad25b5830964d620f299416cfb0b2c7455a4e78d4084b5bddc27e24532aed98")
+ (model-file "dip-8-w7.62.step"))

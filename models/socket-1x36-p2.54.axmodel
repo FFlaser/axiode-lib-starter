@@ -1,0 +1,8 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-socket-1x36-p2.54-md")
+ (name "Socket 1x36, 2.54 mm")
+ (tag "axiode-starter")
+ (category "THT/Sockets")
+ (model-key "sha256:4a46b12301bc9d478cbcdd7f9209941a2df2809258a9469c5146a0c219b6f292")
+ (model-file "socket-1x36-p2.54.step"))

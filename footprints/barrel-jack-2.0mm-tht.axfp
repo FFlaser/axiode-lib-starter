@@ -128,16 +128,15 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 31 body
   (parent 22439 0 "}#/#Xd%")
-  (body:color 724249599)
-  (body:height 11000000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "DC barrel jack 2.0 mm pin (through-hole) housing")
+  (body:bounds "-4500000 0 -3000000 4820000 14400000 11000000")
+  (body:kind "model")
+  (body:model "sha256:e0dbcab1c106dbebb4ee411cd8e4bc7dfdc7e067929a33b9f4b83a5ef45aea79")
+  (doc:name "barrel-jack-2.0mm-tht.step")
   (geom
    (path
     (m -4500000 -14400000)
-    (l 4500000 -14400000)
-    (l 4500000 0)
+    (l 4820000 -14400000)
+    (l 4820000 0)
     (l -4500000 0)
     (z))))
  (obj 22439 1 symbol

@@ -360,17 +360,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 50 body
   (parent 22439 0 "}#H#Xd%")
-  (body:color 724249599)
-  (body:height 8500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Socket 2x16, 2.54 mm housing")
+  (body:bounds "-2475000 -20575000 -2640000 2475000 20575000 8510000")
+  (body:kind "model")
+  (body:model "sha256:447f7d01d73af74f83926a19362a654f4dcfa9ddaea5f426371f7c5ad78097c2")
+  (doc:name "socket-2x16-p2.54.step")
   (geom
    (path
-    (m -2540000 -20320000)
-    (l 2540000 -20320000)
-    (l 2540000 20320000)
-    (l -2540000 20320000)
+    (m -2475000 -20575000)
+    (l 2475000 -20575000)
+    (l 2475000 20575000)
+    (l -2475000 20575000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

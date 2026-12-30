@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-c-disc-d5.0-p5.00-md")
+ (name "Ceramic disc capacitor 5 mm (pitch 5.0 mm)")
+ (tag "C_Disc_D5.0mm_W2.5mm_P5.00mm")
+ (tag "axiode-starter")
+ (category "THT/Capacitors")
+ (model-key "sha256:b973e7bb6ee182b227cd2c575873149efb16091c355414605ad7c5ad257e8dd8")
+ (model-file "c-disc-d5.0-p5.00.step"))

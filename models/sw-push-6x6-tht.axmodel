@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-sw-push-6x6-tht-md")
+ (name "Tactile switch 6x6 mm (through-hole)")
+ (tag "SW_Push_6x6mm_THT")
+ (tag "axiode-starter")
+ (category "THT/Switches")
+ (model-key "sha256:747667fa5a68b7f6f2e3273598a9be5ea112a5e5e3da4fe73fbaa68c0e36387d")
+ (model-file "sw-push-6x6-tht.step"))

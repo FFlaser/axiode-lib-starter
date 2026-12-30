@@ -89,59 +89,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 12 body
   (parent 22439 0 "}#*#Xd%")
-  (body:color 858993663)
-  (body:height 1150000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "D_SOD-123 body")
+  (body:bounds "-1850000 -800000 0 1850000 800000 1110000")
+  (body:kind "model")
+  (body:model "sha256:8d6859ff04c67cae768ad5105a94f4dcd23f25ff4f5d59913915f438b84865da")
+  (doc:name "d-sod-123.step")
   (geom
    (path
-    (m -1350000 -800000)
-    (l 1350000 -800000)
-    (l 1350000 800000)
-    (l -1350000 800000)
-    (z))))
- (obj 22439 13 body
-  (parent 22439 0 "}#+#Xd%")
-  (body:color 3217014783)
-  (body:height 1160000)
-  (body:kind "extruded")
-  (body:standoff 1150000)
-  (doc:name "D_SOD-123 band")
-  (geom
-   (path
-    (m -972000 -800000)
-    (l -648000 -800000)
-    (l -648000 800000)
-    (l -972000 800000)
-    (z))))
- (obj 22439 14 body
-  (parent 22439 0 "}#,#Xd%")
-  (body:color 3368600831)
-  (body:height 150000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "D_SOD-123 terminal 1")
-  (geom
-   (path
-    (m -2000000 -400000)
-    (l -1150000 -400000)
-    (l -1150000 400000)
-    (l -2000000 400000)
-    (z))))
- (obj 22439 15 body
-  (parent 22439 0 "}#-#Xd%")
-  (body:color 3368600831)
-  (body:height 150000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "D_SOD-123 terminal 2")
-  (geom
-   (path
-    (m 1150000 -400000)
-    (l 2000000 -400000)
-    (l 2000000 400000)
-    (l 1150000 400000)
+    (m -1850000 -800000)
+    (l 1850000 -800000)
+    (l 1850000 800000)
+    (l -1850000 800000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

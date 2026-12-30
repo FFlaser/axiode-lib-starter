@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-usb-micro-b-smd-md")
+ (name "Micro-USB B receptacle (SMD)")
+ (tag "UJ2-MIBH-4-SMT")
+ (tag "axiode-starter")
+ (category "SMD/Connectors")
+ (model-key "sha256:0acc4e6732acace858f7ccfe8b049c1126c214af224a8c8ac076128daa19b81f")
+ (model-file "usb-micro-b-smd.step"))

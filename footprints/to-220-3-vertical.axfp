@@ -126,73 +126,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 25 body
   (parent 22439 0 "}#/#Xd%")
-  (body:color 707406591)
-  (body:height 12900000)
-  (body:kind "extruded")
-  (body:standoff 3700000)
-  (doc:name "TO-220-3_Vertical body")
+  (body:bounds "-5100000 -1640000 -3000000 5100000 2860000 19200000")
+  (body:kind "model")
+  (body:model "sha256:1ea8f5a839df519c0da1f2fdb07abdf5c4f48e52413880f11a0ce1a7f701008d")
+  (doc:name "to-220-3-vertical.step")
   (geom
    (path
-    (m -5080000 -1750000)
-    (l 5080000 -1750000)
-    (l 5080000 1450000)
-    (l -5080000 1450000)
-    (z))))
- (obj 22439 26 body
-  (parent 22439 0 "}#0#Xd%")
-  (body:color 3099378431)
-  (body:height 19300000)
-  (body:kind "extruded")
-  (body:standoff 3700000)
-  (doc:name "TO-220-3_Vertical tab")
-  (geom
-   (path
-    (m -5080000 -3050000)
-    (l 5080000 -3050000)
-    (l 5080000 -1750000)
-    (l -5080000 -1750000)
-    (z))))
- (obj 22439 27 body
-  (parent 22439 0 "}#1#Xd%")
-  (body:color 3368600831)
-  (body:height 3700000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "TO-220-3_Vertical pin 1 leg")
-  (geom
-   (path
-    (m -2940000 -250000)
-    (l -2140000 -250000)
-    (l -2140000 250000)
-    (l -2940000 250000)
-    (z))))
- (obj 22439 28 body
-  (parent 22439 0 "}#2#Xd%")
-  (body:color 3368600831)
-  (body:height 3700000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "TO-220-3_Vertical pin 2 leg")
-  (geom
-   (path
-    (m -400000 -250000)
-    (l 400000 -250000)
-    (l 400000 250000)
-    (l -400000 250000)
-    (z))))
- (obj 22439 29 body
-  (parent 22439 0 "}#3#Xd%")
-  (body:color 3368600831)
-  (body:height 3700000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "TO-220-3_Vertical pin 3 leg")
-  (geom
-   (path
-    (m 2140000 -250000)
-    (l 2940000 -250000)
-    (l 2940000 250000)
-    (l 2140000 250000)
+    (m -5100000 -2860000)
+    (l 5100000 -2860000)
+    (l 5100000 1640000)
+    (l -5100000 1640000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

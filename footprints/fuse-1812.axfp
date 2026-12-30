@@ -87,45 +87,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 12 body
   (parent 22439 0 "}#*#Xd%")
-  (body:color 3368600831)
-  (body:height 1000000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Fuse 1812 (4532 metric) terminal 1")
+  (body:bounds "-2275000 -1620000 0 2275000 1620000 700000")
+  (body:kind "model")
+  (body:model "sha256:cd482e84e948e09c02b5fc18e011f1448584ba747722c28c9d40409a71a8a23e")
+  (doc:name "fuse-1812.step")
   (geom
    (path
-    (m -2250000 -1600000)
-    (l -1750000 -1600000)
-    (l -1750000 1600000)
-    (l -2250000 1600000)
-    (z))))
- (obj 22439 13 body
-  (parent 22439 0 "}#+#Xd%")
-  (body:color 3384097535)
-  (body:height 1000000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Fuse 1812 (4532 metric) body")
-  (geom
-   (path
-    (m -1750000 -1600000)
-    (l 1750000 -1600000)
-    (l 1750000 1600000)
-    (l -1750000 1600000)
-    (z))))
- (obj 22439 14 body
-  (parent 22439 0 "}#,#Xd%")
-  (body:color 3368600831)
-  (body:height 1000000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Fuse 1812 (4532 metric) terminal 2")
-  (geom
-   (path
-    (m 1750000 -1600000)
-    (l 2250000 -1600000)
-    (l 2250000 1600000)
-    (l 1750000 1600000)
+    (m -2275000 -1620000)
+    (l 2275000 -1620000)
+    (l 2275000 1620000)
+    (l -2275000 1620000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

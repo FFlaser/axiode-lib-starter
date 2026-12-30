@@ -1,0 +1,8 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-socket-2x02-p2.54-md")
+ (name "Socket 2x02, 2.54 mm")
+ (tag "axiode-starter")
+ (category "THT/Sockets")
+ (model-key "sha256:4666c54b48429f2ba7ccee50a31990e3bdbc3b24efe982ff75534eb68dee1be5")
+ (model-file "socket-2x02-p2.54.step"))

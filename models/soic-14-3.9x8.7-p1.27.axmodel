@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-soic-14-3.9x8.7-p1.27-md")
+ (name "SOIC-14 (3.9 mm, pitch 1.27 mm)")
+ (tag "SOIC-14_3.9x8.7mm_P1.27mm")
+ (tag "axiode-starter")
+ (category "SMD/SOIC")
+ (model-key "sha256:eb2b4cac3d15531cfa16118780bc37abeb2c4a066c9052be224194f738da8a29")
+ (model-file "soic-14-3.9x8.7-p1.27.step"))

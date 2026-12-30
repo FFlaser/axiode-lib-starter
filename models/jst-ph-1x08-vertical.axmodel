@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-jst-ph-1x08-vertical-md")
+ (name "JST PH 8 pins, 2.0 mm (vertical)")
+ (tag "JST_PH_B8B-PH-K_1x08_P2.00mm_Vertical")
+ (tag "axiode-starter")
+ (category "THT/Connectors")
+ (model-key "sha256:34334ff7abb5363e5eadea42808aac6e5fa0686440269fe6bd52f368000bae5f")
+ (model-file "jst-ph-1x08-vertical.step"))

@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-jst-sh-1x02-side-md")
+ (name "JST SH 2 pins, 1.0 mm (side entry)")
+ (tag "SM02B-SRSS-TB")
+ (tag "axiode-starter")
+ (category "SMD/Connectors")
+ (model-key "sha256:67cd9872b6b7a04099ba2be83896d7c35ce7ca93e369e8988260a37996bdbfce")
+ (model-file "jst-sh-1x02-side.step"))

@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-soic-16-3.9x9.9-p1.27-md")
+ (name "SOIC-16 (3.9 mm, pitch 1.27 mm)")
+ (tag "SOIC-16_3.9x9.9mm_P1.27mm")
+ (tag "axiode-starter")
+ (category "SMD/SOIC")
+ (model-key "sha256:6c8d4a07f7f24b4470e67d64c3d5c9ac6888b7ea99a084f607bb15edb7bcec3b")
+ (model-file "soic-16-3.9x9.9-p1.27.step"))

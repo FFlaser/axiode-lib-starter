@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-d-do-41-p10.16-md")
+ (name "Diode DO-41 (pitch 10.16 mm)")
+ (tag "D_DO-41_P10.16mm")
+ (tag "axiode-starter")
+ (category "THT/Axial")
+ (model-key "sha256:04432dc97ababcf61b7fcc42ea4c41649ec4907e97694d6eec09e2862b6cdf4e")
+ (model-file "d-do-41-p10.16.step"))

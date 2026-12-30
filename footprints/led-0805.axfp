@@ -103,45 +103,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 14 body
   (parent 22439 0 "}#,#Xd%")
-  (body:color 3368600831)
-  (body:height 600000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "LED 0805 (2012 metric) terminal 1")
+  (body:bounds "-1000000 -625000 0 1000000 625000 760000")
+  (body:kind "model")
+  (body:model "sha256:4919425c892fbc80b488932ed11bd72eb5b6c2eb1171a65fd2afb49b47e31dd5")
+  (doc:name "led-0805.step")
   (geom
    (path
     (m -1000000 -625000)
-    (l -600000 -625000)
-    (l -600000 625000)
-    (l -1000000 625000)
-    (z))))
- (obj 22439 15 body
-  (parent 22439 0 "}#-#Xd%")
-  (body:color 4076007167)
-  (body:height 600000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "LED 0805 (2012 metric) body")
-  (geom
-   (path
-    (m -600000 -625000)
-    (l 600000 -625000)
-    (l 600000 625000)
-    (l -600000 625000)
-    (z))))
- (obj 22439 16 body
-  (parent 22439 0 "}#.#Xd%")
-  (body:color 3368600831)
-  (body:height 600000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "LED 0805 (2012 metric) terminal 2")
-  (geom
-   (path
-    (m 600000 -625000)
     (l 1000000 -625000)
     (l 1000000 625000)
-    (l 600000 625000)
+    (l -1000000 625000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

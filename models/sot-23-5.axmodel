@@ -1,0 +1,8 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-sot-23-5-md")
+ (name "SOT-23-5")
+ (tag "axiode-starter")
+ (category "SMD/Transistors")
+ (model-key "sha256:f2564b2283fd0167114f69bb71f0c2e13b8a2942f44bcd0ee8d787f4f860e6d5")
+ (model-file "sot-23-5.step"))

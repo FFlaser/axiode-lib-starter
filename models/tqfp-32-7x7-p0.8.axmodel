@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-tqfp-32-7x7-p0.8-md")
+ (name "TQFP-32 (7x7 mm, pitch 0.8 mm)")
+ (tag "TQFP-32_7x7mm_P0.8mm")
+ (tag "axiode-starter")
+ (category "SMD/QFP")
+ (model-key "sha256:9fede5cad9bf9adc942c9117d5d54fb5b60c9403c6edd132a1b6c8896640cb87")
+ (model-file "tqfp-32-7x7-p0.8.step"))

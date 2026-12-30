@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-jst-sh-1x05-side-md")
+ (name "JST SH 5 pins, 1.0 mm (side entry)")
+ (tag "SM05B-SRSS-TB")
+ (tag "axiode-starter")
+ (category "SMD/Connectors")
+ (model-key "sha256:1ed04ab7982a8326b090b6f5511081645a2ae3004d1d42457cc2bf2c8db39bfd")
+ (model-file "jst-sh-1x05-side.step"))

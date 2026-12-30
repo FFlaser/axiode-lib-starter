@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-fuse-1206-md")
+ (name "Fuse 1206 (3216 metric)")
+ (tag "Fuse_1206_3216Metric")
+ (tag "axiode-starter")
+ (category "SMD/Fuses")
+ (model-key "sha256:18369cc8b12fddcb3e1613cac9ce8055191d7e3bd87e1e67747abd1e89f43389")
+ (model-file "fuse-1206.step"))

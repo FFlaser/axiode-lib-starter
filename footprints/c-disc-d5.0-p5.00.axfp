@@ -119,45 +119,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 18 body
   (parent 22439 0 "}#.#Xd%")
-  (body:color 3498060543)
-  (body:height 6000000)
-  (body:kind "extruded")
-  (body:standoff 1000000)
-  (doc:name "C_Disc_D5.0mm_W2.5mm_P5.00mm body")
+  (body:bounds "-2800000 -1250000 -3000000 2800000 1250000 9000000")
+  (body:kind "model")
+  (body:model "sha256:b973e7bb6ee182b227cd2c575873149efb16091c355414605ad7c5ad257e8dd8")
+  (doc:name "c-disc-d5.0-p5.00.step")
   (geom
    (path
-    (m -2500000 -1250000)
-    (l 2500000 -1250000)
-    (l 2500000 1250000)
-    (l -2500000 1250000)
-    (z))))
- (obj 22439 19 body
-  (parent 22439 0 "}#/#Xd%")
-  (body:color 3368600831)
-  (body:height 1000000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "C_Disc_D5.0mm_W2.5mm_P5.00mm lead 1")
-  (geom
-   (path
-    (m -2750000 -250000)
-    (l -2250000 -250000)
-    (l -2250000 250000)
-    (l -2750000 250000)
-    (z))))
- (obj 22439 20 body
-  (parent 22439 0 "}#0#Xd%")
-  (body:color 3368600831)
-  (body:height 1000000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "C_Disc_D5.0mm_W2.5mm_P5.00mm lead 2")
-  (geom
-   (path
-    (m 2250000 -250000)
-    (l 2750000 -250000)
-    (l 2750000 250000)
-    (l 2250000 250000)
+    (m -2800000 -1250000)
+    (l 2800000 -1250000)
+    (l 2800000 1250000)
+    (l -2800000 1250000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

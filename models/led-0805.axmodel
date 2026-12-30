@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-led-0805-md")
+ (name "LED 0805 (2012 metric)")
+ (tag "LED_0805_2012Metric")
+ (tag "axiode-starter")
+ (category "SMD/LEDs")
+ (model-key "sha256:4919425c892fbc80b488932ed11bd72eb5b6c2eb1171a65fd2afb49b47e31dd5")
+ (model-file "led-0805.step"))

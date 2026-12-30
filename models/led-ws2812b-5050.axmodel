@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-led-ws2812b-5050-md")
+ (name "LED WS2812B (5050)")
+ (tag "LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm")
+ (tag "axiode-starter")
+ (category "SMD/LEDs")
+ (model-key "sha256:aab7e240f3cd80f7c5b04a566e57610caa60a3616b502e374711d485130f5e2a")
+ (model-file "led-ws2812b-5050.step"))

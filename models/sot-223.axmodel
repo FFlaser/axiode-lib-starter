@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-sot-223-md")
+ (name "SOT-223 (tab pin 4)")
+ (tag "SOT-223-3_Tab4")
+ (tag "axiode-starter")
+ (category "SMD/Transistors")
+ (model-key "sha256:bf4b58d6be8e530c115da6907b22c022f6b0d07cf84a8e1a74dc312ee015540a")
+ (model-file "sot-223.step"))

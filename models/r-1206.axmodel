@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-r-1206-md")
+ (name "R 1206 (3216 metric)")
+ (tag "R_1206_3216Metric")
+ (tag "axiode-starter")
+ (category "SMD/Chip")
+ (model-key "sha256:8d8662ef2f47ee78d99071f08900a626cde3164b3539bd7c4a7b35168b1caa81")
+ (model-file "r-1206.step"))

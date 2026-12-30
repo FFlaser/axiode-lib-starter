@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-d-sod-123-md")
+ (name "Diode SOD-123")
+ (tag "D_SOD-123")
+ (tag "axiode-starter")
+ (category "SMD/Diodes")
+ (model-key "sha256:8d6859ff04c67cae768ad5105a94f4dcd23f25ff4f5d59913915f438b84865da")
+ (model-file "d-sod-123.step"))

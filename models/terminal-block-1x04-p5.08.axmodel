@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-terminal-block-1x04-p5.08-md")
+ (name "Screw terminal 4 pins, 5.08 mm")
+ (tag "TerminalBlock_1x04_P5.08mm")
+ (tag "axiode-starter")
+ (category "THT/Connectors")
+ (model-key "sha256:44a3338024574c26bd9e5cad87dec590bbd49c8650e49f27a14f2fe1fa729b6d")
+ (model-file "terminal-block-1x04-p5.08.step"))

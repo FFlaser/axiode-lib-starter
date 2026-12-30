@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-d-sma-md")
+ (name "Diode SMA (DO-214AC)")
+ (tag "D_SMA")
+ (tag "axiode-starter")
+ (category "SMD/Diodes")
+ (model-key "sha256:d1da46164c83d016f34321cdaefe2f1a23cdedacc70070a33c77cfb72e2ce14c")
+ (model-file "d-sma.step"))

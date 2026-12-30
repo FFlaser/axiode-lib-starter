@@ -658,31 +658,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 87 body
   (parent 22439 0 "}#j#Xd%")
-  (body:color 707406591)
-  (body:height 800000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "ESP32-C3-MINI-1 module board")
+  (body:bounds "-6600000 -8300000 0 6600000 8300000 2400000")
+  (body:kind "model")
+  (body:model "sha256:5ce22c899cb449d36522c25db3f8f50a784faa6a6534f02e867a19183e09a788")
+  (doc:name "esp32-c3-mini-1.step")
   (geom
    (path
     (m -6600000 -8300000)
     (l 6600000 -8300000)
     (l 6600000 8300000)
     (l -6600000 8300000)
-    (z))))
- (obj 22439 88 body
-  (parent 22439 0 "}#k#Xd%")
-  (body:color 3099378431)
-  (body:height 2400000)
-  (body:kind "extruded")
-  (body:standoff 800000)
-  (doc:name "ESP32-C3-MINI-1 module shield")
-  (geom
-   (path
-    (m -5975000 -2275000)
-    (l 5975000 -2275000)
-    (l 5975000 7675000)
-    (l -5975000 7675000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

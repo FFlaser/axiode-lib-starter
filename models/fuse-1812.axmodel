@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-fuse-1812-md")
+ (name "Fuse 1812 (4532 metric)")
+ (tag "Fuse_1812_4532Metric")
+ (tag "axiode-starter")
+ (category "SMD/Fuses")
+ (model-key "sha256:cd482e84e948e09c02b5fc18e011f1448584ba747722c28c9d40409a71a8a23e")
+ (model-file "fuse-1812.step"))

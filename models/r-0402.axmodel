@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-r-0402-md")
+ (name "R 0402 (1005 metric)")
+ (tag "R_0402_1005Metric")
+ (tag "axiode-starter")
+ (category "SMD/Chip")
+ (model-key "sha256:650b2e922ef26804ff2563cdf689507f8249b06b2053c01d1e3c2b23d82583b2")
+ (model-file "r-0402.step"))

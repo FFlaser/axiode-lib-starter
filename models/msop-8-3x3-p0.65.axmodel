@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-msop-8-3x3-p0.65-md")
+ (name "MSOP-8 (3x3 mm, pitch 0.65 mm)")
+ (tag "MSOP-8_3x3mm_P0.65mm")
+ (tag "axiode-starter")
+ (category "SMD/SOIC")
+ (model-key "sha256:776cd3742a84db5eba450a52a93e047110165be9ccb56d8c62d42ad753b00c1e")
+ (model-file "msop-8-3x3-p0.65.step"))

@@ -324,17 +324,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 46 body
   (parent 22439 0 "}#D#Xd%")
-  (body:color 724249599)
-  (body:height 8500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Socket 1x28, 2.54 mm housing")
+  (body:bounds "-1205000 -35815000 -2640000 1205000 35815000 8510000")
+  (body:kind "model")
+  (body:model "sha256:ec1a24fbd0b3cffd71e8de23e43d7ed40fe30d4240837d9c187df703fd28f531")
+  (doc:name "socket-1x28-p2.54.step")
   (geom
    (path
-    (m -1270000 -35560000)
-    (l 1270000 -35560000)
-    (l 1270000 35560000)
-    (l -1270000 35560000)
+    (m -1205000 -35815000)
+    (l 1205000 -35815000)
+    (l 1205000 35815000)
+    (l -1205000 35815000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

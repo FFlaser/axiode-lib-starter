@@ -151,101 +151,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 27 body
   (parent 22439 0 "}#1#Xd%")
-  (body:color 3991659519)
-  (body:height 6000000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical housing")
+  (body:bounds "-6950000 -2800000 -3000000 6950000 1700000 6000000")
+  (body:kind "model")
+  (body:model "sha256:19c4180e311eb8ce52ec66ea7f7483017059e46e9f30f5c2f2284fa65030a62b")
+  (doc:name "jst-ph-1x06-vertical.step")
   (geom
    (path
     (m -6950000 -1700000)
     (l 6950000 -1700000)
     (l 6950000 2800000)
     (l -6950000 2800000)
-    (z))))
- (obj 22439 28 body
-  (parent 22439 0 "}#2#Xd%")
-  (body:color 3368600831)
-  (body:height 500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical pin 1 leg")
-  (geom
-   (path
-    (m -5320000 -320000)
-    (l -4680000 -320000)
-    (l -4680000 320000)
-    (l -5320000 320000)
-    (z))))
- (obj 22439 29 body
-  (parent 22439 0 "}#3#Xd%")
-  (body:color 3368600831)
-  (body:height 500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical pin 2 leg")
-  (geom
-   (path
-    (m -3320000 -320000)
-    (l -2680000 -320000)
-    (l -2680000 320000)
-    (l -3320000 320000)
-    (z))))
- (obj 22439 30 body
-  (parent 22439 0 "}#4#Xd%")
-  (body:color 3368600831)
-  (body:height 500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical pin 3 leg")
-  (geom
-   (path
-    (m -1320000 -320000)
-    (l -680000 -320000)
-    (l -680000 320000)
-    (l -1320000 320000)
-    (z))))
- (obj 22439 31 body
-  (parent 22439 0 "}#5#Xd%")
-  (body:color 3368600831)
-  (body:height 500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical pin 4 leg")
-  (geom
-   (path
-    (m 680000 -320000)
-    (l 1320000 -320000)
-    (l 1320000 320000)
-    (l 680000 320000)
-    (z))))
- (obj 22439 32 body
-  (parent 22439 0 "}#6#Xd%")
-  (body:color 3368600831)
-  (body:height 500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical pin 5 leg")
-  (geom
-   (path
-    (m 2680000 -320000)
-    (l 3320000 -320000)
-    (l 3320000 320000)
-    (l 2680000 320000)
-    (z))))
- (obj 22439 33 body
-  (parent 22439 0 "}#7#Xd%")
-  (body:color 3368600831)
-  (body:height 500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical pin 6 leg")
-  (geom
-   (path
-    (m 4680000 -320000)
-    (l 5320000 -320000)
-    (l 5320000 320000)
-    (l 4680000 320000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

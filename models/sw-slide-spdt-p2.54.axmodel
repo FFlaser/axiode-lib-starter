@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-sw-slide-spdt-p2.54-md")
+ (name "Slide switch SPDT, 2.54 mm (through-hole)")
+ (tag "MSS-102545-14A-D")
+ (tag "axiode-starter")
+ (category "THT/Switches")
+ (model-key "sha256:82871aebb0d2a6687be7dd59dcee4049db2c2e89f2ea97f9795fe5badfc1ed96")
+ (model-file "sw-slide-spdt-p2.54.step"))

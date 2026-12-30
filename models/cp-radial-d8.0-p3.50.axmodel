@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-cp-radial-d8.0-p3.50-md")
+ (name "Electrolytic capacitor 8 mm (pitch 3.5 mm)")
+ (tag "CP_Radial_D8.0mm_P3.50mm")
+ (tag "axiode-starter")
+ (category "THT/Capacitors")
+ (model-key "sha256:29ebf48543a76c2edd52ca72f99106a878e3fa6a452ed9f0933aae9d84ffbfc5")
+ (model-file "cp-radial-d8.0-p3.50.step"))

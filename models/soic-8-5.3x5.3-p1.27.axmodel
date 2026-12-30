@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-soic-8-5.3x5.3-p1.27-md")
+ (name "SOIC-8 wide (5.3 mm, 208 mil, pitch 1.27 mm)")
+ (tag "SOIC-8_5.3x5.3mm_P1.27mm")
+ (tag "axiode-starter")
+ (category "SMD/SOIC")
+ (model-key "sha256:430d6a0ede6f52241bc2a7588a768d8b5f0574b51d4bd525ff39337bce77226d")
+ (model-file "soic-8-5.3x5.3-p1.27.step"))

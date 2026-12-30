@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-led-d3.0-md")
+ (name "LED 3 mm")
+ (tag "LED_D3.0mm")
+ (tag "axiode-starter")
+ (category "THT/LEDs")
+ (model-key "sha256:b725d7dcf1c692a7c4587e967b40412b21ee7d4be71093c7e3fc9ca7115833b9")
+ (model-file "led-d3.0.step"))

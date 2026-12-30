@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-lqfp-48-7x7-p0.5-md")
+ (name "LQFP-48 (7x7 mm, pitch 0.5 mm)")
+ (tag "LQFP-48_7x7mm_P0.5mm")
+ (tag "axiode-starter")
+ (category "SMD/QFP")
+ (model-key "sha256:d69f046e13b8437e2d3b284219cf9c57181c49a3576d46c2be0aeaaf552f12ad")
+ (model-file "lqfp-48-7x7-p0.5.step"))

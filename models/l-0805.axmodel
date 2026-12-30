@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-l-0805-md")
+ (name "L 0805 (2012 metric)")
+ (tag "L_0805_2012Metric")
+ (tag "axiode-starter")
+ (category "SMD/Chip")
+ (model-key "sha256:1b76713f468e74c703e453d549c79a636fb5a46714014795639142c72d5bbbf5")
+ (model-file "l-0805.step"))

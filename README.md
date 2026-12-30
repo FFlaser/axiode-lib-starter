@@ -1,7 +1,7 @@
 # Axiode starter library
 
 Real parts for a first board in [Axiode](https://axiode.app): each with a
-symbol, a footprint, a plain 3D body and, where it could be confirmed, a maker,
+symbol, a footprint, a 3D model or plain body and, where it could be confirmed, a maker,
 a part number, a datasheet link and an LCSC number for JLCPCB assembly. It
 stands on its own: you do not need the base library beside it.
 
@@ -35,8 +35,8 @@ Search by value the way you say it: `4.7k`, `4k7`, `100nF`, `0.1uF`.
   number means it could not be confirmed. Nothing was filled in by guess.
 - Stock, prices and LCSC's basic and extended lists change. They were last
   checked in December 2026.
-- The 3D bodies are plain shapes at the package's size, not the makers' models.
-  Mounting holes and fiducials have none.
+- Most footprints have a 3D model of our own, made from the makers' or standard
+  dimension drawings; the rest have a plain body or none.
 
 ## Layout
 
@@ -47,6 +47,7 @@ One folder per kind, one file per element.
 | `parts/` | part: pins, units, footprints, parameters | `.axpart` |
 | `symbols/` | symbol | `.axsym` |
 | `footprints/` | footprint and its 3D body | `.axfp` |
+| `models/` | 3D model of a footprint | `.axmodel`, `.step` |
 | `power/` | power symbol | `.axpower` |
 | `boards/` | board: outline, holes, headers | `.axboard` |
 | `materials/` | board material | `.axmat` |

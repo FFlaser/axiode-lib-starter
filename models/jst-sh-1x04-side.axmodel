@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-jst-sh-1x04-side-md")
+ (name "JST SH 4 pins, 1.0 mm (side entry)")
+ (tag "SM04B-SRSS-TB")
+ (tag "axiode-starter")
+ (category "SMD/Connectors")
+ (model-key "sha256:c78f8e875cf44f92334e7efe5c7160ee4016787ae9456d0e79983eb6f87a2c1a")
+ (model-file "jst-sh-1x04-side.step"))

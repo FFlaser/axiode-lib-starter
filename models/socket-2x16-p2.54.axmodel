@@ -1,0 +1,8 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-socket-2x16-p2.54-md")
+ (name "Socket 2x16, 2.54 mm")
+ (tag "axiode-starter")
+ (category "THT/Sockets")
+ (model-key "sha256:447f7d01d73af74f83926a19362a654f4dcfa9ddaea5f426371f7c5ad78097c2")
+ (model-file "socket-2x16-p2.54.step"))

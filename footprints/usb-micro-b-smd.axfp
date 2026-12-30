@@ -203,11 +203,10 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 36 body
   (parent 22439 0 "}#8#Xd%")
-  (body:color 3099378431)
-  (body:height 2600000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Micro-USB B receptacle (SMD) shell")
+  (body:bounds "-3750000 -3000000 -700000 3750000 8800000 2656951")
+  (body:kind "model")
+  (body:model "sha256:0acc4e6732acace858f7ccfe8b049c1126c214af224a8c8ac076128daa19b81f")
+  (doc:name "usb-micro-b-smd.step")
   (geom
    (path
     (m -3750000 -8800000)

@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-l-0603-md")
+ (name "L 0603 (1608 metric)")
+ (tag "L_0603_1608Metric")
+ (tag "axiode-starter")
+ (category "SMD/Chip")
+ (model-key "sha256:5e6c57706c0be15058b9b448f67bc8eb76a75402262cfe849cae7c66c78cf00f")
+ (model-file "l-0603.step"))

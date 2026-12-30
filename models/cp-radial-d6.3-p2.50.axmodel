@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-cp-radial-d6.3-p2.50-md")
+ (name "Electrolytic capacitor 6.3 mm (pitch 2.5 mm)")
+ (tag "CP_Radial_D6.3mm_P2.50mm")
+ (tag "axiode-starter")
+ (category "THT/Capacitors")
+ (model-key "sha256:0a0f01f655e60a001c7251bd9cb21f7e5fb374f0dac0e376babf31956adc36e5")
+ (model-file "cp-radial-d6.3-p2.50.step"))

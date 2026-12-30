@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-battery-holder-cr2032-smd-md")
+ (name "Coin cell holder CR2032 (SMD)")
+ (tag "Keystone 3034")
+ (tag "axiode-starter")
+ (category "SMD/Batteries")
+ (model-key "sha256:dbda173d1fecd97c920d61170e266b9f1fb1df8979f3cdd195940b5a0646e9ad")
+ (model-file "battery-holder-cr2032-smd.step"))

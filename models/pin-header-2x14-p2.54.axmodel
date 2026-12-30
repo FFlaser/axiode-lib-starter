@@ -1,0 +1,8 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-pin-header-2x14-p2.54-md")
+ (name "Pin header 2x14, 2.54 mm")
+ (tag "axiode-starter")
+ (category "THT/Pin headers")
+ (model-key "sha256:bb1ef38e756d8103937c228940c440ce20674548b94ccbcae0c6d46e2b8b9d7d")
+ (model-file "pin-header-2x14-p2.54.step"))

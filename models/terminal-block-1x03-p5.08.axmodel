@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-terminal-block-1x03-p5.08-md")
+ (name "Screw terminal 3 pins, 5.08 mm")
+ (tag "TerminalBlock_1x03_P5.08mm")
+ (tag "axiode-starter")
+ (category "THT/Connectors")
+ (model-key "sha256:a3b69962f44dddb7693419edd60a6efd4870ea00ebcc2420e7fd77527e572721")
+ (model-file "terminal-block-1x03-p5.08.step"))

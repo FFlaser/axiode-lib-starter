@@ -110,31 +110,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 23 body
   (parent 22439 0 "}#-#Xd%")
-  (body:color 779077887)
-  (body:height 5000000)
-  (body:kind "extruded")
-  (body:standoff 500000)
-  (doc:name "Slide switch SPDT, 2.54 mm (through-hole) housing")
+  (body:bounds "-5000000 -1250000 -3000000 5000000 1250000 6400000")
+  (body:kind "model")
+  (body:model "sha256:82871aebb0d2a6687be7dd59dcee4049db2c2e89f2ea97f9795fe5badfc1ed96")
+  (doc:name "sw-slide-spdt-p2.54.step")
   (geom
    (path
     (m -5000000 -1250000)
     (l 5000000 -1250000)
     (l 5000000 1250000)
     (l -5000000 1250000)
-    (z))))
- (obj 22439 24 body
-  (parent 22439 0 "}#.#Xd%")
-  (body:color 3628350719)
-  (body:height 6400000)
-  (body:kind "extruded")
-  (body:standoff 5000000)
-  (doc:name "Slide switch SPDT, 2.54 mm (through-hole) actuator")
-  (geom
-   (path
-    (m -1800000 -500000)
-    (l 300000 -500000)
-    (l 300000 500000)
-    (l -1800000 500000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

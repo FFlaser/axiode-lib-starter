@@ -114,45 +114,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 17 body
   (parent 22439 0 "}#-#Xd%")
-  (body:color 3451357951)
-  (body:height 2500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "R_Axial_0207_P10.16mm body")
+  (body:bounds "-5380000 -1250000 -3000000 5380000 1250000 2500000")
+  (body:kind "model")
+  (body:model "sha256:704be75dbd1857f0993b202ba43ac9142ee5344e8bdaa2bcb8d7d884723ddf59")
+  (doc:name "r-axial-0207-p10.16.step")
   (geom
    (path
-    (m -3150000 -1250000)
-    (l 3150000 -1250000)
-    (l 3150000 1250000)
-    (l -3150000 1250000)
-    (z))))
- (obj 22439 18 body
-  (parent 22439 0 "}#.#Xd%")
-  (body:color 3368600831)
-  (body:height 1500000)
-  (body:kind "extruded")
-  (body:standoff 1000000)
-  (doc:name "R_Axial_0207_P10.16mm lead 1")
-  (geom
-   (path
-    (m -5080000 -250000)
-    (l -3150000 -250000)
-    (l -3150000 250000)
-    (l -5080000 250000)
-    (z))))
- (obj 22439 19 body
-  (parent 22439 0 "}#/#Xd%")
-  (body:color 3368600831)
-  (body:height 1500000)
-  (body:kind "extruded")
-  (body:standoff 1000000)
-  (doc:name "R_Axial_0207_P10.16mm lead 2")
-  (geom
-   (path
-    (m 3150000 -250000)
-    (l 5080000 -250000)
-    (l 5080000 250000)
-    (l 3150000 250000)
+    (m -5380000 -1250000)
+    (l 5380000 -1250000)
+    (l 5380000 1250000)
+    (l -5380000 1250000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

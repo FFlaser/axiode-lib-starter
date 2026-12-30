@@ -287,15 +287,14 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 54 body
   (parent 22439 0 "}#A#Xd%")
-  (body:color 3099378431)
-  (body:height 3160000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "USB-C receptacle 16 pins (SMD) shell")
+  (body:bounds "-4470000 30000 -960000 4470000 7830000 3200000")
+  (body:kind "model")
+  (body:model "sha256:cdf8c6401326f6f851b8eae9947001a162ce8fd954e5e2264fe586ff4b797611")
+  (doc:name "usb-c-16pin-smd.step")
   (geom
    (path
-    (m -4470000 -7330000)
-    (l 4470000 -7330000)
+    (m -4470000 -7830000)
+    (l 4470000 -7830000)
     (l 4470000 -30000)
     (l -4470000 -30000)
     (z))))

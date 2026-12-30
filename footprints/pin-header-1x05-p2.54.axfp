@@ -115,87 +115,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 23 body
   (parent 22439 0 "}#-#Xd%")
-  (body:color 724249599)
-  (body:height 2500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Pin header 1x05, 2.54 mm housing")
+  (body:bounds "-1270000 -6350000 -3000000 1270000 6350000 8540000")
+  (body:kind "model")
+  (body:model "sha256:8824a94cf84d95152c7c524750c175d6a24752b08c6ea9a8fdc9652490c78ffd")
+  (doc:name "pin-header-1x05-p2.54.step")
   (geom
    (path
     (m -1270000 -6350000)
     (l 1270000 -6350000)
     (l 1270000 6350000)
     (l -1270000 6350000)
-    (z))))
- (obj 22439 24 body
-  (parent 22439 0 "}#.#Xd%")
-  (body:color 3568252927)
-  (body:height 8500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Pin header 1x05, 2.54 mm pin 1")
-  (geom
-   (path
-    (m -320000 -5400000)
-    (l 320000 -5400000)
-    (l 320000 -4760000)
-    (l -320000 -4760000)
-    (z))))
- (obj 22439 25 body
-  (parent 22439 0 "}#/#Xd%")
-  (body:color 3568252927)
-  (body:height 8500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Pin header 1x05, 2.54 mm pin 2")
-  (geom
-   (path
-    (m -320000 -2860000)
-    (l 320000 -2860000)
-    (l 320000 -2220000)
-    (l -320000 -2220000)
-    (z))))
- (obj 22439 26 body
-  (parent 22439 0 "}#0#Xd%")
-  (body:color 3568252927)
-  (body:height 8500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Pin header 1x05, 2.54 mm pin 3")
-  (geom
-   (path
-    (m -320000 -320000)
-    (l 320000 -320000)
-    (l 320000 320000)
-    (l -320000 320000)
-    (z))))
- (obj 22439 27 body
-  (parent 22439 0 "}#1#Xd%")
-  (body:color 3568252927)
-  (body:height 8500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Pin header 1x05, 2.54 mm pin 4")
-  (geom
-   (path
-    (m -320000 2220000)
-    (l 320000 2220000)
-    (l 320000 2860000)
-    (l -320000 2860000)
-    (z))))
- (obj 22439 28 body
-  (parent 22439 0 "}#2#Xd%")
-  (body:color 3568252927)
-  (body:height 8500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Pin header 1x05, 2.54 mm pin 5")
-  (geom
-   (path
-    (m -320000 4760000)
-    (l 320000 4760000)
-    (l 320000 5400000)
-    (l -320000 5400000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

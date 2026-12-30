@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-sw-push-6x6-smd-md")
+ (name "Tactile switch 6x6 mm (SMD)")
+ (tag "TS04-66-73-BK-160-SMT")
+ (tag "axiode-starter")
+ (category "SMD/Switches")
+ (model-key "sha256:71c43ad45b87d946f2ad9ac7f928b6d564bc52119f8cc67fea5084d470c1c27d")
+ (model-file "sw-push-6x6-smd.step"))

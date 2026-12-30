@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-jst-ph-1x07-vertical-md")
+ (name "JST PH 7 pins, 2.0 mm (vertical)")
+ (tag "JST_PH_B7B-PH-K_1x07_P2.00mm_Vertical")
+ (tag "axiode-starter")
+ (category "THT/Connectors")
+ (model-key "sha256:bfff3ca6cffebf3c6a1a25558a642ae7275af90d0d9cd93e0be5f94d9d05bfb3")
+ (model-file "jst-ph-1x07-vertical.step"))

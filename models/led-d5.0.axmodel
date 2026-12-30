@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-led-d5.0-md")
+ (name "LED 5 mm")
+ (tag "LED_D5.0mm")
+ (tag "axiode-starter")
+ (category "THT/LEDs")
+ (model-key "sha256:77b4664477485e6426b2546aab16dac7b2665f78db30d305b58eb04f67aa4f27")
+ (model-file "led-d5.0.step"))

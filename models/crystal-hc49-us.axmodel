@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-crystal-hc49-us-md")
+ (name "Crystal HC-49/US")
+ (tag "Crystal_HC49-US")
+ (tag "axiode-starter")
+ (category "THT/Crystals")
+ (model-key "sha256:d22643e274ad73f9d005e24309f58dabd29b3ef455f4013666759e6443d9a87b")
+ (model-file "crystal-hc49-us.step"))

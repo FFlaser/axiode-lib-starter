@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-d-do-35-p7.62-md")
+ (name "Diode DO-35 (pitch 7.62 mm)")
+ (tag "D_DO-35_P7.62mm")
+ (tag "axiode-starter")
+ (category "THT/Axial")
+ (model-key "sha256:355b0dac83af7ac41298668a50de4af276013f8a36f1277e2477c18312caa5da")
+ (model-file "d-do-35-p7.62.step"))

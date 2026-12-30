@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-barrel-jack-2.0mm-tht-md")
+ (name "DC barrel jack 2.0 mm pin (through-hole)")
+ (tag "PJ-002A")
+ (tag "axiode-starter")
+ (category "THT/Connectors")
+ (model-key "sha256:e0dbcab1c106dbebb4ee411cd8e4bc7dfdc7e067929a33b9f4b83a5ef45aea79")
+ (model-file "barrel-jack-2.0mm-tht.step"))

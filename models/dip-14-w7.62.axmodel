@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-dip-14-w7.62-md")
+ (name "DIP-14 (7.62 mm)")
+ (tag "DIP-14_W7.62mm")
+ (tag "axiode-starter")
+ (category "THT/DIP")
+ (model-key "sha256:f5c546fc0021c7ae229b7648860493977545d9678b8f80ae6847745177885343")
+ (model-file "dip-14-w7.62.step"))

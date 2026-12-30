@@ -118,31 +118,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 15 body
   (parent 22439 0 "}#-#Xd%")
-  (body:color 4076007167)
-  (body:height 300000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Crystal_SMD_3225-4Pin_3.2x2.5mm base")
+  (body:bounds "-1600000 -1250000 0 1600000 1250000 750000")
+  (body:kind "model")
+  (body:model "sha256:fdae9389fd9c90ab939bacc2e6c1823e1056d5e3dff52976066aadf694929f88")
+  (doc:name "crystal-smd-3225-4pin.step")
   (geom
    (path
     (m -1600000 -1250000)
     (l 1600000 -1250000)
     (l 1600000 1250000)
     (l -1600000 1250000)
-    (z))))
- (obj 22439 16 body
-  (parent 22439 0 "}#.#Xd%")
-  (body:color 3099378431)
-  (body:height 800000)
-  (body:kind "extruded")
-  (body:standoff 300000)
-  (doc:name "Crystal_SMD_3225-4Pin_3.2x2.5mm lid")
-  (geom
-   (path
-    (m -1450000 -1100000)
-    (l 1450000 -1100000)
-    (l 1450000 1100000)
-    (l -1450000 1100000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

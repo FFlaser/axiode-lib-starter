@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-buzzer-12x9.5-p7.6-md")
+ (name "Buzzer 12 mm (pitch 7.6 mm)")
+ (tag "Buzzer_12x9.5RM7.6")
+ (tag "axiode-starter")
+ (category "THT/Audio")
+ (model-key "sha256:4ebbb8db4610247d9f6391cd77bcadb053f318e40bd9f4cded77f6a9f06e0057")
+ (model-file "buzzer-12x9.5-p7.6.step"))

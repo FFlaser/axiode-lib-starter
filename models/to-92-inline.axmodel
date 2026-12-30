@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-to-92-inline-md")
+ (name "TO-92 (inline)")
+ (tag "TO-92_Inline")
+ (tag "axiode-starter")
+ (category "THT/Transistors")
+ (model-key "sha256:8eeb633b63c7b479b05ddadb0d8cf1f942c9406d6de1e8bda25ae0376a7f75f8")
+ (model-file "to-92-inline.step"))

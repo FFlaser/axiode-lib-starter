@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-esop-8-3.9x4.9-p1.27-ep-md")
+ (name "ESOP-8 (3.9 mm, pitch 1.27 mm, exposed pad)")
+ (tag "SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.71x3.4mm")
+ (tag "axiode-starter")
+ (category "SMD/SOIC")
+ (model-key "sha256:8cc7c15ff13005badd71dd69d7a2006b81c2821894d44adbd4e576bc0a584087")
+ (model-file "esop-8-3.9x4.9-p1.27-ep.step"))

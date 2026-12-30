@@ -87,45 +87,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 12 body
   (parent 22439 0 "}#*#Xd%")
-  (body:color 3368600831)
-  (body:height 450000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "R 0603 (1608 metric) terminal 1")
+  (body:bounds "-800000 -412500 0 800000 412500 450000")
+  (body:kind "model")
+  (body:model "sha256:3e63e806eaad068a2a15139509b6a776c410161d053c72e1734e72a708ec1a64")
+  (doc:name "r-0603.step")
   (geom
    (path
     (m -800000 -412500)
-    (l -525000 -412500)
-    (l -525000 412500)
-    (l -800000 412500)
-    (z))))
- (obj 22439 13 body
-  (parent 22439 0 "}#+#Xd%")
-  (body:color 505290495)
-  (body:height 450000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "R 0603 (1608 metric) body")
-  (geom
-   (path
-    (m -525000 -412500)
-    (l 525000 -412500)
-    (l 525000 412500)
-    (l -525000 412500)
-    (z))))
- (obj 22439 14 body
-  (parent 22439 0 "}#,#Xd%")
-  (body:color 3368600831)
-  (body:height 450000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "R 0603 (1608 metric) terminal 2")
-  (geom
-   (path
-    (m 525000 -412500)
     (l 800000 -412500)
     (l 800000 412500)
-    (l 525000 412500)
+    (l -800000 412500)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

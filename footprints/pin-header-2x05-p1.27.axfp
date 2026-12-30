@@ -187,157 +187,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 31 body
   (parent 22439 0 "}#5#Xd%")
-  (body:color 724249599)
-  (body:height 4000000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SWD header 2x05, 1.27 mm housing")
+  (body:bounds "-1715000 -3175000 -2290000 1715000 3175000 5560000")
+  (body:kind "model")
+  (body:model "sha256:8ab3db4461f8dd6aac67b92e7ea873f0867eb435b6dea9c12f98b71c597f06aa")
+  (doc:name "pin-header-2x05-p1.27.step")
   (geom
    (path
-    (m -2159000 -3475000)
-    (l 2159000 -3475000)
-    (l 2159000 3475000)
-    (l -2159000 3475000)
-    (z))))
- (obj 22439 32 body
-  (parent 22439 0 "}#6#Xd%")
-  (body:color 3568252927)
-  (body:height 5900000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SWD header 2x05, 1.27 mm pin 1")
-  (geom
-   (path
-    (m -835000 -2740000)
-    (l -435000 -2740000)
-    (l -435000 -2340000)
-    (l -835000 -2340000)
-    (z))))
- (obj 22439 33 body
-  (parent 22439 0 "}#7#Xd%")
-  (body:color 3568252927)
-  (body:height 5900000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SWD header 2x05, 1.27 mm pin 2")
-  (geom
-   (path
-    (m 435000 -2740000)
-    (l 835000 -2740000)
-    (l 835000 -2340000)
-    (l 435000 -2340000)
-    (z))))
- (obj 22439 34 body
-  (parent 22439 0 "}#8#Xd%")
-  (body:color 3568252927)
-  (body:height 5900000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SWD header 2x05, 1.27 mm pin 3")
-  (geom
-   (path
-    (m -835000 -1470000)
-    (l -435000 -1470000)
-    (l -435000 -1070000)
-    (l -835000 -1070000)
-    (z))))
- (obj 22439 35 body
-  (parent 22439 0 "}#9#Xd%")
-  (body:color 3568252927)
-  (body:height 5900000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SWD header 2x05, 1.27 mm pin 4")
-  (geom
-   (path
-    (m 435000 -1470000)
-    (l 835000 -1470000)
-    (l 835000 -1070000)
-    (l 435000 -1070000)
-    (z))))
- (obj 22439 36 body
-  (parent 22439 0 "}#:#Xd%")
-  (body:color 3568252927)
-  (body:height 5900000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SWD header 2x05, 1.27 mm pin 5")
-  (geom
-   (path
-    (m -835000 -200000)
-    (l -435000 -200000)
-    (l -435000 200000)
-    (l -835000 200000)
-    (z))))
- (obj 22439 37 body
-  (parent 22439 0 "}#;#Xd%")
-  (body:color 3568252927)
-  (body:height 5900000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SWD header 2x05, 1.27 mm pin 6")
-  (geom
-   (path
-    (m 435000 -200000)
-    (l 835000 -200000)
-    (l 835000 200000)
-    (l 435000 200000)
-    (z))))
- (obj 22439 38 body
-  (parent 22439 0 "}#<#Xd%")
-  (body:color 3568252927)
-  (body:height 5900000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SWD header 2x05, 1.27 mm pin 7")
-  (geom
-   (path
-    (m -835000 1070000)
-    (l -435000 1070000)
-    (l -435000 1470000)
-    (l -835000 1470000)
-    (z))))
- (obj 22439 39 body
-  (parent 22439 0 "}#=#Xd%")
-  (body:color 3568252927)
-  (body:height 5900000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SWD header 2x05, 1.27 mm pin 8")
-  (geom
-   (path
-    (m 435000 1070000)
-    (l 835000 1070000)
-    (l 835000 1470000)
-    (l 435000 1470000)
-    (z))))
- (obj 22439 40 body
-  (parent 22439 0 "}#>#Xd%")
-  (body:color 3568252927)
-  (body:height 5900000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SWD header 2x05, 1.27 mm pin 9")
-  (geom
-   (path
-    (m -835000 2340000)
-    (l -435000 2340000)
-    (l -435000 2740000)
-    (l -835000 2740000)
-    (z))))
- (obj 22439 41 body
-  (parent 22439 0 "}#?#Xd%")
-  (body:color 3568252927)
-  (body:height 5900000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "SWD header 2x05, 1.27 mm pin 10")
-  (geom
-   (path
-    (m 435000 2340000)
-    (l 835000 2340000)
-    (l 835000 2740000)
-    (l 435000 2740000)
+    (m -1715000 -3175000)
+    (l 1715000 -3175000)
+    (l 1715000 3175000)
+    (l -1715000 3175000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

@@ -90,45 +90,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 20 body
   (parent 22439 0 "}#*#Xd%")
-  (body:color 724249599)
-  (body:height 2500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Pin header 1x02, 2.54 mm housing")
+  (body:bounds "-1270000 -2540000 -3000000 1270000 2540000 8540000")
+  (body:kind "model")
+  (body:model "sha256:10bacf203095ac9fdd6c7fb947d40e79c188b98c48a2b03104dfa9ee27921a8f")
+  (doc:name "pin-header-1x02-p2.54.step")
   (geom
    (path
     (m -1270000 -2540000)
     (l 1270000 -2540000)
     (l 1270000 2540000)
     (l -1270000 2540000)
-    (z))))
- (obj 22439 21 body
-  (parent 22439 0 "}#+#Xd%")
-  (body:color 3568252927)
-  (body:height 8500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Pin header 1x02, 2.54 mm pin 1")
-  (geom
-   (path
-    (m -320000 -1590000)
-    (l 320000 -1590000)
-    (l 320000 -950000)
-    (l -320000 -950000)
-    (z))))
- (obj 22439 22 body
-  (parent 22439 0 "}#,#Xd%")
-  (body:color 3568252927)
-  (body:height 8500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Pin header 1x02, 2.54 mm pin 2")
-  (geom
-   (path
-    (m -320000 950000)
-    (l 320000 950000)
-    (l 320000 1590000)
-    (l -320000 1590000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

@@ -136,101 +136,16 @@
    (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
  (obj 22439 29 body
   (parent 22439 0 "}#0#Xd%")
-  (body:color 724249599)
-  (body:height 1500000)
-  (body:kind "extruded")
-  (body:standoff 0)
-  (doc:name "Battery holder 2xAA (through-hole) floor")
+  (body:bounds "-29400000 -16400000 -3000000 29400000 16400000 15900000")
+  (body:kind "model")
+  (body:model "sha256:4433dc289b09079e9f1cb73d64ed4ee8369d857abf4468f8b07c35be4d3a66d9")
+  (doc:name "battery-holder-2xaa-tht.step")
   (geom
    (path
     (m -29400000 -16400000)
     (l 29400000 -16400000)
     (l 29400000 16400000)
     (l -29400000 16400000)
-    (z))))
- (obj 22439 30 body
-  (parent 22439 0 "}#1#Xd%")
-  (body:color 724249599)
-  (body:height 15500000)
-  (body:kind "extruded")
-  (body:standoff 1500000)
-  (doc:name "Battery holder 2xAA (through-hole) left wall")
-  (geom
-   (path
-    (m -29400000 -16400000)
-    (l -28200000 -16400000)
-    (l -28200000 16400000)
-    (l -29400000 16400000)
-    (z))))
- (obj 22439 31 body
-  (parent 22439 0 "}#2#Xd%")
-  (body:color 724249599)
-  (body:height 15500000)
-  (body:kind "extruded")
-  (body:standoff 1500000)
-  (doc:name "Battery holder 2xAA (through-hole) right wall")
-  (geom
-   (path
-    (m 28200000 -16400000)
-    (l 29400000 -16400000)
-    (l 29400000 16400000)
-    (l 28200000 16400000)
-    (z))))
- (obj 22439 32 body
-  (parent 22439 0 "}#3#Xd%")
-  (body:color 724249599)
-  (body:height 15500000)
-  (body:kind "extruded")
-  (body:standoff 1500000)
-  (doc:name "Battery holder 2xAA (through-hole) top wall")
-  (geom
-   (path
-    (m -29400000 -16400000)
-    (l 29400000 -16400000)
-    (l 29400000 -15200000)
-    (l -29400000 -15200000)
-    (z))))
- (obj 22439 33 body
-  (parent 22439 0 "}#4#Xd%")
-  (body:color 724249599)
-  (body:height 15500000)
-  (body:kind "extruded")
-  (body:standoff 1500000)
-  (doc:name "Battery holder 2xAA (through-hole) bottom wall")
-  (geom
-   (path
-    (m -29400000 15200000)
-    (l 29400000 15200000)
-    (l 29400000 16400000)
-    (l -29400000 16400000)
-    (z))))
- (obj 22439 34 body
-  (parent 22439 0 "}#5#Xd%")
-  (body:color 725243391)
-  (body:height 16500000)
-  (body:kind "extruded")
-  (body:standoff 2000000)
-  (doc:name "Battery holder 2xAA (through-hole) cell 1")
-  (geom
-   (path
-    (m -25250000 -14750000)
-    (l 25250000 -14750000)
-    (l 25250000 -250000)
-    (l -25250000 -250000)
-    (z))))
- (obj 22439 35 body
-  (parent 22439 0 "}#6#Xd%")
-  (body:color 725243391)
-  (body:height 16500000)
-  (body:kind "extruded")
-  (body:standoff 2000000)
-  (doc:name "Battery holder 2xAA (through-hole) cell 2")
-  (geom
-   (path
-    (m -25250000 250000)
-    (l 25250000 250000)
-    (l 25250000 14750000)
-    (l -25250000 14750000)
     (z))))
  (obj 22439 1 symbol
   (parent 0 0 "}#$#Xd%")

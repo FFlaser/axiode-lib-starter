@@ -1,0 +1,9 @@
+(axmodel
+ (format axmodel 1)
+ (model "starter-esp32-c3-mini-1-md")
+ (name "ESP32-C3-MINI-1 module")
+ (tag "ESP32-C3-MINI-1")
+ (tag "axiode-starter")
+ (category "Modules/Wireless")
+ (model-key "sha256:5ce22c899cb449d36522c25db3f8f50a784faa6a6534f02e867a19183e09a788")
+ (model-file "esp32-c3-mini-1.step"))
